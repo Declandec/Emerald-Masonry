@@ -3732,6 +3732,30 @@
       "publishDate": "2026-11-24",
       "image": "/images/after-residential-3.jpg",
       "competitorInformed": false
+    },
+    {
+      "slug": "brick-replacement-tinley-park-il",
+      "title": "Brick Replacement in Tinley Park, IL — Matching Brick That Isn't Made Anymore",
+      "primaryKeyword": "brick replacement Tinley Park IL",
+      "city": "Tinley Park, IL",
+      "service": "Brick Replacement",
+      "serviceSlug": "brick-replacement",
+      "pageType": "location",
+      "publishDate": "2026-11-29",
+      "image": "/images/after-brick-repair.jpg",
+      "competitorInformed": true
+    },
+    {
+      "slug": "foundation-masonry-repair-orland-park-il",
+      "title": "Foundation Masonry Repair in Orland Park, IL — Block Walls, Brick Ledges and the Grade Line",
+      "primaryKeyword": "foundation masonry repair Orland Park IL",
+      "city": "Orland Park, IL",
+      "service": "Foundation Masonry Repair",
+      "serviceSlug": "foundation-masonry-repair",
+      "pageType": "location",
+      "publishDate": "2026-11-29",
+      "image": "/images/after-residential-3.jpg",
+      "competitorInformed": false
     }
   ],
   "blogPosts": [
@@ -5331,6 +5355,16 @@
       "publishDate": "2026-11-24",
       "image": "/images/after-chimney-2.jpg",
       "intent": "informational"
+    },
+    {
+      "slug": "ice-dams-icicles-brick-chimney-damage-chicago",
+      "title": "Ice Dams, Icicles and Your Brick: How Roof Ice Damages Masonry Walls and Chimneys in Chicago Homes",
+      "primaryKeyword": "ice dam damage to brick",
+      "service": "Brick Repair",
+      "serviceSlug": "brick-repair",
+      "publishDate": "2026-11-29",
+      "image": "/images/after-residential.jpg",
+      "intent": "informational"
     }
   ],
   "coveredCities": [
@@ -5473,10 +5507,6 @@
   ],
   "competitorIntentsUsed": [
     {
-      "intent": "commercial masonry restoration Oak Brook IL / facade repair Oak Brook — SERP splits three ways: (1) long-established institutional restoration firms, one operating since 1938 and another since 1993 with BOMA/SWRI/ABC/EIMA/Dryvit affiliations, marketing sealant, masonry, EIFS, coatings and parking-structure repair across four states to manufacturing, logistics, retail, multi-unit and institutional clients; (2) cloned chimney-franchise location pages templated across 60+ cities that dangle consumer teaser prices ($299 and $199 inspections) on a page nominally about commercial masonry; (3) directory aggregators (Procore, Landmarks Illinois). Gaps across the entire set: NO FAQ anywhere, NO cost or budgeting guidance, NO step-by-step process, NO facade condition-assessment methodology, NO phasing or reserve-planning content for property managers, no timelines, no warranty detail, and — despite one firm serving four states — zero Oak Brook or DuPage-specific content. Ours refuses the premise the institutional firms sell: their marketing rests on historic and landmark credentials, but Oak Brook's commercial stock is not historic masonry. It is 1970s-1990s corporate office-park construction — cavity-wall brick veneer on a steel or concrete frame, with shelf angles at the floor lines, through-wall flashing frequently omitted or mislapped, and movement joints either never installed at correct spacing or since mortared shut. On that stock the most misdiagnosed condition is movement-joint and shelf-angle failure presenting as tired mortar, which is why buildings get repointed every decade and crack in exactly the same places. We publish the crack-pattern diagnostic (what a crack's position relative to floor lines, corners and openings actually means), the irreversible moisture-expansion mechanism behind repeat cracking, a real assessment and repair process, cost drivers led by access, occupied-building staging, reserve-year phasing for boards, and an explicit statement of when a large institutional restoration firm is the RIGHT call instead of us. Deliberately distinct from the Elgin commercial page (institutional-scale field, underserved small owners, parapet/through-wall-flashing misdiagnosis) and the Melrose Park and Plainfield commercial pages.",
-      "date": "2026-08-24"
-    },
-    {
       "intent": "commercial masonry restoration Joliet IL / facade restoration Joliet — the SERP splits between bid-directory aggregators, regional full-service contractors running templated service-area pages (one leads on '24+ years' and a seven-service list), and brick-repair shops with a commercial tab bolted on. The strongest local page does carry three FAQs and names Joliet landmark limestone and Cathedral Area bungalows, but every result omits: cost drivers, tenant-occupancy phasing, overhead protection over public sidewalks, staging and access constraints, a risk-ranked priority framework, repair-vs-rebuild criteria for parapets, project timelines, and — most notably in a city built from its own quarries — any mention that dolomitic limestone requires soft lime-rich mortar and gentle cleaning rather than a hard modern mix",
       "date": "2026-08-25"
     },
@@ -5591,6 +5621,10 @@
     {
       "intent": "tuckpointing Frankfort IL (residential, Will) — SERP is HomeAdvisor/Angi tloc lists, roofing companies that list tuckpointing, BBB category pages, a Blue Book profile and a cloned doorway page; nobody tells a Frankfort homeowner that a 20-40-year-old house usually needs partial, not whole-house, repointing. Beat with a where-it-fails-first table (chimney, garage corners, under sills, weather wall, base, sheltered walls), wall-by-wall scoping and estimate, mortar matching checked dry, historic downtown lime-mortar note, permit FAQ (check village), 7 FAQs.",
       "date": "2026-11-24"
+    },
+    {
+      "intent": "brick replacement Tinley Park IL — SERP is lead-gen only (HomeAdvisor/Angi tloc brick siding and wall repair pages, Angi cost average, Thumbtack directory); no local page explains matching discontinued brick. Beat with matching method (size/color/texture/weathering/mortar), salvage + harvesting from hidden walls, Brementowne vs Brookside Glen brick eras, fix-the-cause failure spots, 6 FAQs.",
+      "date": "2026-11-29"
     }
   ],
   "coveredKeywords": [
@@ -8671,7 +8705,10 @@
     "orphaned water heater chimney",
     "high-efficiency furnace chimney condensation",
     "chimney condensation damage",
-    "chimney crumbling after furnace replacement"
+    "chimney crumbling after furnace replacement",
+    "brick replacement Tinley Park IL",
+    "foundation masonry repair Orland Park IL",
+    "ice dam damage to brick"
   ],
   "visibilityRuns": [
     {
@@ -8919,5 +8956,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-11-24"
+  "lastUpdated": "2026-11-29"
 }

@@ -3471,3 +3471,24 @@ Photorealistic photograph composed to contain both methods at once: a small surv
 
 **Prompt:**
 > Documentary photo of the upper part of a 1950s brick bungalow chimney in the Chicago area, white efflorescence streaks and spalled brick faces on the top courses, a cracked mortar crown and a metal cap, and below on the brick side wall of the house two white PVC furnace vent pipes, overcast winter daylight with light frost on the roof shingles, photorealistic, no people, no text, no logos, no CGI.
+
+## Brick Replacement in Tinley Park, IL (location) — 2026-11-29
+**Intended path:** `public/images/locations/brick-replacement-tinley-park-il.jpg`
+**Alt text:** Mason setting a matched replacement brick into a garage corner on a brick home in Tinley Park, Illinois
+
+**Prompt:**
+> Close documentary photo of a mason in safety glasses and gloves setting a replacement brick into an opening at the outside corner of an attached garage on a 1970s red-brick ranch home in the Chicago suburbs, a few spalled old bricks on a drop cloth below, a pallet of salvaged brick in the driveway, fresh mortar on a trowel, overcast daylight, photorealistic, no text, no logos, no CGI.
+
+## Foundation Masonry Repair in Orland Park, IL (location) — 2026-11-29
+**Intended path:** `public/images/locations/foundation-masonry-repair-orland-park-il.jpg`
+**Alt text:** Fresh parging and repaired concrete block foundation below the brick ledge of a home in Orland Park, Illinois
+
+**Prompt:**
+> Documentary photo at ground level of the exposed concrete block foundation of a brick split-level home in the Chicago suburbs, a freshly re-parged section next to old flaking parging, a repaired step crack, the brick veneer resting on the foundation ledge above, a metal window well to one side, mulch bed and autumn leaves, overcast daylight, photorealistic, no people, no text, no logos, no CGI.
+
+## Ice Dams, Icicles and Your Brick (blog) — 2026-11-29
+**Intended path:** `public/images/blog/ice-dams-icicles-brick-chimney-damage-chicago.jpg`
+**Alt text:** Icicles hanging from an overflowing gutter over a brick wall with white efflorescence and flaking brick on a Chicago-area home
+
+**Prompt:**
+> Documentary photo of the upper wall and eave of a 1950s Chicago brick bungalow in winter, a thick ice dam along the roof edge, long icicles hanging from an overflowing aluminum gutter, white efflorescence streaks and a few spalled brick faces in a band below the gutter, snow on the roof, overcast daylight, photorealistic, no people, no text, no logos, no CGI.
