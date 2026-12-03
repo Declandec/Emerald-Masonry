@@ -3492,3 +3492,24 @@ Photorealistic photograph composed to contain both methods at once: a small surv
 
 **Prompt:**
 > Documentary photo of the upper wall and eave of a 1950s Chicago brick bungalow in winter, a thick ice dam along the roof edge, long icicles hanging from an overflowing aluminum gutter, white efflorescence streaks and a few spalled brick faces in a band below the gutter, snow on the roof, overcast daylight, photorealistic, no people, no text, no logos, no CGI.
+
+## Masonry Sealing in Hinsdale, IL — 2026-12-03
+**Intended path:** `public/images/locations/masonry-sealing-hinsdale-il.jpg`
+**Alt text:** Mason applying a clear breathable water repellent to a repointed brick wall on a home in Hinsdale, Illinois
+
+**Prompt:**
+> Documentary photo of a mason in safety glasses, gloves and a respirator applying a clear penetrating water repellent with a low-pressure sprayer to a freshly repointed red-brown brick wall on a 1920s Tudor-style home in a leafy Chicago suburb, limestone window trim masked with plastic, darker wet band where the product has just been applied, mature trees and late-autumn light, photorealistic, no text, no logos, no CGI.
+
+## Residential Masonry Restoration in Palos Park, IL — 2026-12-03
+**Intended path:** `public/images/locations/residential-masonry-restoration-palos-park-il.jpg`
+**Alt text:** Brick and fieldstone home on a wooded, sloped lot in Palos Park, Illinois after masonry restoration
+
+**Prompt:**
+> Documentary photo of a mid-century brick and fieldstone ranch with a walkout basement on a sloped, heavily wooded lot in the southwest Chicago suburbs, freshly repointed brick and stone joints, a rebuilt brick chimney above the roofline, restored brick front steps following the grade, oak trees and fallen leaves, overcast daylight, photorealistic, no people, no text, no logos, no CGI.
+
+## Water Stains and Peeling Paint Inside a Brick Wall (blog) — 2026-12-03
+**Intended path:** `public/images/blog/water-stains-peeling-paint-inside-brick-wall-leak-or-condensation-chicago.jpg`
+**Alt text:** Brown water stain and bubbling paint on interior plaster below a window on the outside wall of a Chicago brick bungalow
+
+**Prompt:**
+> Documentary interior photo of a plaster wall below a double-hung window in a 1920s Chicago brick bungalow, a brown tide-line water stain spreading under the sill, bubbling and peeling paint with faint white salt crystals, wood trim and radiator below, soft daylight from the window, photorealistic, no people, no text, no logos, no CGI.

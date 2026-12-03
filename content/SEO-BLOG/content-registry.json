@@ -3756,6 +3756,30 @@
       "publishDate": "2026-11-29",
       "image": "/images/after-residential-3.jpg",
       "competitorInformed": false
+    },
+    {
+      "slug": "masonry-sealing-hinsdale-il",
+      "title": "Masonry Sealing in Hinsdale, IL — When to Seal Brick, When Not To, and Which Sealer",
+      "primaryKeyword": "masonry sealing Hinsdale IL",
+      "city": "Hinsdale, IL",
+      "service": "Masonry Sealing & Water Repellents",
+      "serviceSlug": "masonry-sealing",
+      "pageType": "location",
+      "publishDate": "2026-12-03",
+      "image": "/images/after-brick-repair.jpg",
+      "competitorInformed": true
+    },
+    {
+      "slug": "residential-masonry-restoration-palos-park-il",
+      "title": "Residential Masonry Restoration in Palos Park, IL — Brick and Stone Homes on Wooded, Sloped Lots",
+      "primaryKeyword": "residential masonry restoration Palos Park IL",
+      "city": "Palos Park, IL",
+      "service": "Residential Masonry Restoration",
+      "serviceSlug": "residential-masonry-restoration",
+      "pageType": "location",
+      "publishDate": "2026-12-03",
+      "image": "/images/after-residential-2.jpg",
+      "competitorInformed": false
     }
   ],
   "blogPosts": [
@@ -5365,6 +5389,16 @@
       "publishDate": "2026-11-29",
       "image": "/images/after-residential.jpg",
       "intent": "informational"
+    },
+    {
+      "slug": "water-stains-peeling-paint-inside-brick-wall-leak-or-condensation-chicago",
+      "title": "Water Stains and Peeling Paint on the Inside of a Brick Wall: Leak, Condensation or Rising Damp?",
+      "primaryKeyword": "water stains on inside of brick wall",
+      "service": "Tuckpointing",
+      "serviceSlug": "tuckpointing",
+      "publishDate": "2026-12-03",
+      "image": "/images/after-residential-3.jpg",
+      "intent": "informational"
     }
   ],
   "coveredCities": [
@@ -5507,10 +5541,6 @@
   ],
   "competitorIntentsUsed": [
     {
-      "intent": "commercial masonry restoration Joliet IL / facade restoration Joliet — the SERP splits between bid-directory aggregators, regional full-service contractors running templated service-area pages (one leads on '24+ years' and a seven-service list), and brick-repair shops with a commercial tab bolted on. The strongest local page does carry three FAQs and names Joliet landmark limestone and Cathedral Area bungalows, but every result omits: cost drivers, tenant-occupancy phasing, overhead protection over public sidewalks, staging and access constraints, a risk-ranked priority framework, repair-vs-rebuild criteria for parapets, project timelines, and — most notably in a city built from its own quarries — any mention that dolomitic limestone requires soft lime-rich mortar and gentle cleaning rather than a hard modern mix",
-      "date": "2026-08-25"
-    },
-    {
       "intent": "commercial masonry restoration Cicero IL / industrial facade repair Cicero — the field is a long-established local firm with 50+ years and a Cicero-specific commercial page, a Cicero-based tuckpointing shop, and regional Chicago restoration companies. The strongest result names building types served (townhome/condo associations, churches, schools, industrial), lists facade materials, and uniquely mentions correcting municipal code violations and failed inspections — but carries no FAQs, no cost drivers, no timelines, no phasing or tenant-occupancy planning, no overhead protection or staging discussion, and no repair-vs-rebuild framework. Neither competitor addresses the constraint that actually governs a Cicero job: zero-lot-line buildings, alley-only access, party walls, and sidewalks directly beneath the work — nor the front face brick vs side common brick mortar-hardness split on the local housing stock",
       "date": "2026-08-26"
     },
@@ -5625,6 +5655,10 @@
     {
       "intent": "brick replacement Tinley Park IL — SERP is lead-gen only (HomeAdvisor/Angi tloc brick siding and wall repair pages, Angi cost average, Thumbtack directory); no local page explains matching discontinued brick. Beat with matching method (size/color/texture/weathering/mortar), salvage + harvesting from hidden walls, Brementowne vs Brookside Glen brick eras, fix-the-cause failure spots, 6 FAQs.",
       "date": "2026-11-29"
+    },
+    {
+      "intent": "masonry sealing Hinsdale IL (residential, DuPage/Cook) — SERP is Thumbtack/Angi/HomeAdvisor directories, BBB 'brick preservative' categories, paver/driveway sealers and basement waterproofing firms; nobody explains when a house should NOT be sealed. Beat with a seal/don't-seal decision table, breathable vs film-forming product table, repair-first sequence + test patch, soft historic brick vs teardown-era veneer context, 6 FAQs. Emerald anchors: established 2024, career masons, (708) 288-1696.",
+      "date": "2026-12-03"
     }
   ],
   "coveredKeywords": [
@@ -8708,7 +8742,18 @@
     "chimney crumbling after furnace replacement",
     "brick replacement Tinley Park IL",
     "foundation masonry repair Orland Park IL",
-    "ice dam damage to brick"
+    "ice dam damage to brick",
+    "masonry sealing Hinsdale IL",
+    "brick sealing Hinsdale",
+    "breathable silane siloxane water repellent",
+    "residential masonry restoration Palos Park IL",
+    "brick home restoration Palos Park",
+    "stone house masonry repair Palos Park IL",
+    "water stains on inside of brick wall",
+    "peeling paint on interior brick wall",
+    "brick wall leak or condensation",
+    "rising damp brick wall",
+    "bubbling plaster brick house"
   ],
   "visibilityRuns": [
     {
@@ -8956,5 +9001,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-11-29"
+  "lastUpdated": "2026-12-03"
 }
