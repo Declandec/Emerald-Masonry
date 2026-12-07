@@ -3513,3 +3513,24 @@ Photorealistic photograph composed to contain both methods at once: a small surv
 
 **Prompt:**
 > Documentary interior photo of a plaster wall below a double-hung window in a 1920s Chicago brick bungalow, a brown tide-line water stain spreading under the sill, bubbling and peeling paint with faint white salt crystals, wood trim and radiator below, soft daylight from the window, photorealistic, no people, no text, no logos, no CGI.
+
+## Brick Repair in Palos Hills, IL — 2026-12-07
+**Intended path:** `public/images/locations/brick-repair-palos-hills-il.jpg`
+**Alt text:** Mason rebuilding cracked brick above a garage door on a raised ranch home in Palos Hills, Illinois
+
+**Prompt:**
+> Documentary photo of a mason in safety glasses and gloves relaying brick above a two-car garage door on a 1970s brown-brick raised ranch in the southwest Chicago suburbs, a new coated steel lintel and black flashing visible at the opening, a few courses removed and stacked salvaged brick on a plank, sloping driveway, overcast daylight, photorealistic, no text, no logos, no CGI.
+
+## Residential Masonry Restoration in Naperville, IL — 2026-12-07
+**Intended path:** `public/images/locations/residential-masonry-restoration-naperville-il.jpg`
+**Alt text:** Rebuilt brick front stoop and repaired window sills on a brick-front subdivision home in Naperville, Illinois
+
+**Prompt:**
+> Documentary photo of a 1990s two-storey suburban home with a red brick front and beige siding on the sides, a freshly rebuilt brick front stoop with clean new joints, repaired precast window sills, a masonry fireplace chimney with a new crown, young landscaping and a concrete walk, late-autumn overcast light, photorealistic, no people, no text, no logos, no CGI.
+
+## Brick-Front Houses: Where Brick Meets Siding (blog) — 2026-12-07
+**Intended path:** `public/images/blog/brick-front-house-where-brick-meets-siding-leaks-repair-chicago-suburbs.jpg`
+**Alt text:** Close-up of the corner return where a brick veneer front meets vinyl siding, with new flashing, weep vents and sealed trim
+
+**Prompt:**
+> Documentary close-up of the front corner of a suburban brick-front house where the brick veneer returns about two feet and meets vinyl siding at a white corner trim board, a strip of new black through-wall flashing with a metal drip edge at the base of the brick, small weep vents in the bottom course, mulch pulled back below the weeps, clean sealant at the trim, overcast daylight, photorealistic, no people, no text, no logos, no CGI.

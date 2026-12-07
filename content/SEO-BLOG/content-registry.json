@@ -3780,6 +3780,30 @@
       "publishDate": "2026-12-03",
       "image": "/images/after-residential-2.jpg",
       "competitorInformed": false
+    },
+    {
+      "slug": "brick-repair-palos-hills-il",
+      "title": "Brick Repair in Palos Hills, IL — Raised Ranches, Split-Levels and Hillside Lots",
+      "primaryKeyword": "brick repair Palos Hills IL",
+      "city": "Palos Hills, IL",
+      "service": "Brick Repair",
+      "serviceSlug": "brick-repair",
+      "pageType": "location",
+      "publishDate": "2026-12-07",
+      "image": "/images/after-brick-repair.jpg",
+      "competitorInformed": true
+    },
+    {
+      "slug": "residential-masonry-restoration-naperville-il",
+      "title": "Residential Masonry Restoration in Naperville, IL — Brick-Front Subdivision Homes Reaching 25–40 Years",
+      "primaryKeyword": "residential masonry restoration Naperville IL",
+      "city": "Naperville, IL",
+      "service": "Residential Masonry Restoration",
+      "serviceSlug": "residential-masonry-restoration",
+      "pageType": "location",
+      "publishDate": "2026-12-07",
+      "image": "/images/after-residential.jpg",
+      "competitorInformed": false
     }
   ],
   "blogPosts": [
@@ -5399,6 +5423,16 @@
       "publishDate": "2026-12-03",
       "image": "/images/after-residential-3.jpg",
       "intent": "informational"
+    },
+    {
+      "slug": "brick-front-house-where-brick-meets-siding-leaks-repair-chicago-suburbs",
+      "title": "Brick-Front Houses: Where the Brick Meets the Siding, Why It Leaks and How to Fix It",
+      "primaryKeyword": "brick front house leaks",
+      "service": "Brick Repair",
+      "serviceSlug": "brick-repair",
+      "publishDate": "2026-12-07",
+      "image": "/images/after-residential-2.jpg",
+      "intent": "informational"
     }
   ],
   "coveredCities": [
@@ -5541,10 +5575,6 @@
   ],
   "competitorIntentsUsed": [
     {
-      "intent": "commercial masonry restoration Cicero IL / industrial facade repair Cicero — the field is a long-established local firm with 50+ years and a Cicero-specific commercial page, a Cicero-based tuckpointing shop, and regional Chicago restoration companies. The strongest result names building types served (townhome/condo associations, churches, schools, industrial), lists facade materials, and uniquely mentions correcting municipal code violations and failed inspections — but carries no FAQs, no cost drivers, no timelines, no phasing or tenant-occupancy planning, no overhead protection or staging discussion, and no repair-vs-rebuild framework. Neither competitor addresses the constraint that actually governs a Cicero job: zero-lot-line buildings, alley-only access, party walls, and sidewalks directly beneath the work — nor the front face brick vs side common brick mortar-hardness split on the local housing stock",
-      "date": "2026-08-26"
-    },
-    {
       "intent": "commercial tuckpointing Oak Lawn IL / apartment and multi-unit repointing — the local field is residential-configured: two Oak Lawn tuckpointing firms plus regional Chicago restoration companies. The strongest local page is genuinely educational (what tuckpointing is, freeze-thaw mechanism, cold-weather temperature limits and 72-hour cure) and even carries informal FAQs, but commercial content is a single passing phrase about 'much larger commercial projects'. Across the field there is no written-scope deliverable, no cost drivers, no phasing or tenant-occupancy planning, no overhead protection or staging discussion, no COI/W-9/lien-waiver documentation, no board or property-manager approval workflow, no quantity or cut-out-depth specification, and no bid-comparability framing — which is the entire buying process for the association and multi-tenant work Emerald targets",
       "date": "2026-08-27"
     },
@@ -5659,6 +5689,10 @@
     {
       "intent": "masonry sealing Hinsdale IL (residential, DuPage/Cook) — SERP is Thumbtack/Angi/HomeAdvisor directories, BBB 'brick preservative' categories, paver/driveway sealers and basement waterproofing firms; nobody explains when a house should NOT be sealed. Beat with a seal/don't-seal decision table, breathable vs film-forming product table, repair-first sequence + test patch, soft historic brick vs teardown-era veneer context, 6 FAQs. Emerald anchors: established 2024, career masons, (708) 288-1696.",
       "date": "2026-12-03"
+    },
+    {
+      "intent": "brick repair Palos Hills IL (residential, Cook) — SERP is Thumbtack/Angi/HomeGuide directories, MapQest/Blue Book listings, a preservation resource directory and cost averages borrowed from other towns; nothing explains Palos Hills house types. Beat with a raised-ranch/split-level failure-location table (garage-door lintel, downhill-corner settlement, under-sill, brick ledge, chimney, steps), cause-first repair process, brick matching incl. harvesting, hillside-lot context, 6 FAQs. Emerald anchors: established 2024, career masons, (708) 288-1696.",
+      "date": "2026-12-07"
     }
   ],
   "coveredKeywords": [
@@ -8753,7 +8787,17 @@
     "peeling paint on interior brick wall",
     "brick wall leak or condensation",
     "rising damp brick wall",
-    "bubbling plaster brick house"
+    "bubbling plaster brick house",
+    "brick repair Palos Hills IL",
+    "brick repair raised ranch Palos Hills",
+    "cracked brick over garage door",
+    "residential masonry restoration Naperville IL",
+    "brick front house repair Naperville IL",
+    "brick front house leaks",
+    "where brick meets siding",
+    "brick wainscot flashing",
+    "brick return corner leak",
+    "water behind brick veneer"
   ],
   "visibilityRuns": [
     {
@@ -9001,5 +9045,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-03"
+  "lastUpdated": "2026-12-07"
 }
