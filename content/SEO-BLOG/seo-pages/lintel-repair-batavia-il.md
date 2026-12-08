@@ -92,7 +92,7 @@ Batavia sits right along the **Fox River in Kane County**, and that setting shap
 
 Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential, and historic masonry restoration. Free on-site estimates — call (708) 288-1696.
 
-Four decades in the trade means we have seen every stage of lintel failure, and we fix it right the first time — proper shoring, correctly sized steel and a brick rebuild that matches your wall.
+Our career masons have decades of hands-on Chicagoland experience, so we have seen every stage of lintel failure, and we fix it right the first time — proper shoring, correctly sized steel and a brick rebuild that matches your wall.
 
 ## Related masonry services
 
