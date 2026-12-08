@@ -46,13 +46,21 @@ export default function Hero() {
           sizes="100vw"
           className="object-cover object-center"
         />
-        <div className="absolute inset-0 bg-black/55" />
-        {/* Left fade for text readability */}
+        <div className="absolute inset-0 bg-black/20" />
+        {/* Soft left fade for text readability — lighter so the brick shows through */}
         <div
           className="absolute inset-0"
           style={{
             background:
-              "linear-gradient(to right, rgba(12,16,24,0.97) 0%, rgba(12,16,24,0.80) 40%, rgba(12,16,24,0.30) 70%, rgba(12,16,24,0.15) 100%)",
+              "linear-gradient(to right, rgba(12,16,24,0.78) 0%, rgba(12,16,24,0.55) 40%, rgba(12,16,24,0.15) 70%, rgba(12,16,24,0) 100%)",
+          }}
+        />
+        {/* Subtle bottom vignette for depth */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              "linear-gradient(to top, rgba(12,16,24,0.45) 0%, rgba(12,16,24,0) 35%)",
           }}
         />
       </div>
@@ -62,7 +70,7 @@ export default function Hero() {
 
         {/* LEFT: headline + copy + CTAs */}
         <div className="flex flex-col justify-center w-full lg:w-[55%]">
-          <p className="text-[11px] tracking-[0.5em] uppercase text-[var(--color-emerald)] font-semibold mb-5">
+          <p className="text-[11px] tracking-[0.5em] uppercase text-[var(--color-emerald)] font-semibold mb-5" style={{ textShadow: "0 1px 8px rgba(0,0,0,0.9)" }}>
             Commercial Masonry Restoration · Chicagoland
           </p>
 
@@ -71,7 +79,7 @@ export default function Hero() {
             style={{
               fontFamily: "var(--font-uncial)",
               color: "#F2D472",
-              textShadow: "0 2px 20px rgba(0,0,0,0.7)",
+              textShadow: "0 2px 24px rgba(0,0,0,0.85)",
             }}
           >
             We don&apos;t cut<br className="hidden sm:block" /> corners —{" "}
@@ -82,7 +90,7 @@ export default function Hero() {
             Tuckpointing, façade restoration and structural brick repair for
             commercial and institutional buildings.
           </p>
-          <p className="text-sm text-white/55 mb-10 leading-relaxed max-w-md">
+          <p className="text-sm text-white/80 mb-10 leading-relaxed max-w-md">
             Property managers, HOAs and condo associations, churches, schools,
             general contractors, and insurance carriers across greater Chicago.
             Licensed, bonded &amp; insured.
@@ -103,7 +111,7 @@ export default function Hero() {
             </a>
           </div>
 
-          <div className="mt-10 flex flex-wrap gap-x-5 gap-y-2 text-white/40 text-[10px] uppercase tracking-widest">
+          <div className="mt-10 flex flex-wrap gap-x-5 gap-y-2 text-white/75 text-[10px] uppercase tracking-widest">
             <span>Licensed &amp; Bonded</span>
             <span className="text-[var(--color-emerald)]/50">·</span>
             <span>Career Masons</span>
