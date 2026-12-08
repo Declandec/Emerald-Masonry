@@ -127,7 +127,7 @@ Villa Park sits in DuPage County with no lake moderation, taking the full region
 
 Mature tree canopy over the older streets keeps shaded elevations damp long after storms, and heavy leaf load overwhelms gutters — the most common water source behind local spalling.
 
-We work throughout 60181, and also serve neighboring [Lombard](/locations/chimney-repair-lombard-il), [Elmhurst](/locations/efflorescence-waterproofing-elmhurst-il), [Addison](/locations/brick-repair-addison-il) and [Glen Ellyn](/locations/brick-repair-glen-ellyn-il). Villa Park owners frequently pair replacement with [chimney repair](/locations/chimney-repair-villa-park-il).
+We work throughout 60181, and also serve neighboring [Lombard](/locations/chimney-repair-lombard-il), [Elmhurst](/locations/efflorescence-waterproofing-elmhurst-il), [Addison](/locations/brick-repair-addison-il) and [Glen Ellyn](/locations/brick-repair-glen-ellyn-il). Villa Park owners frequently pair replacement with [chimney repair](/services/chimney-repair).
 
 Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential and historic masonry restoration. Free on-site estimates — call (708) 288-1696.
 

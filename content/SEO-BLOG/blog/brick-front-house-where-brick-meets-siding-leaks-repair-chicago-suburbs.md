@@ -89,7 +89,7 @@ Siding works on a similar "drain and lap" idea. The problem is the **transition*
 | **Veneer ties** | Hold brick to the frame | Corroded or too few, brick bowing |
 | **Caulk at transitions** | Backup seal at trim and frames | Dried out, cracked, or sealing the wrong gaps |
 
-For more on the hidden parts, see [brick veneer ties, shelf angles and hidden steel](/blog/brick-veneer-ties-shelf-angles-hidden-steel) and [solid masonry vs brick veneer](/blog/solid-masonry-vs-brick-veneer-repair).
+For more on the hidden parts, see [brick veneer ties, shelf angles and hidden steel](/blog/solid-masonry-vs-brick-veneer-repair) and [solid masonry vs brick veneer](/blog/solid-masonry-vs-brick-veneer-repair).
 
 ## Where brick-front homes leak
 
@@ -163,7 +163,7 @@ Because brick veneer hides the wall behind it, damage tends to be **bigger than 
 - **Matched face brick**, often salvaged or harvested from a hidden spot on subdivision homes with discontinued colors
 - **Type N mortar** for veneer repairs and repointing, color-blended to match
 - **Sloped caps** on wainscots: rowlock brick, limestone or precast
-- **Flexible sealant** over backer rod at trim, frames and the brick-to-siding joint — see [tuckpointing vs caulking](/blog/tuckpointing-vs-caulking-masonry)
+- **Flexible sealant** over backer rod at trim, frames and the brick-to-siding joint — see [tuckpointing vs caulking](/blog/masonry-sealants-silicone-urethane-hybrid-caulk)
 
 ## What drives the cost
 

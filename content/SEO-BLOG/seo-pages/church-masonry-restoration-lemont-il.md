@@ -111,7 +111,7 @@ Parish masonry is usually approved by a **finance council** or building committe
 2. **Deterioration items** that will cost more next year
 3. **Appearance and long-term items** that can be phased across budget years or capital campaigns
 
-Each phase is priced on its own with quantities, so the council can approve phase one against real numbers. [Tuckpointing for churches and institutions](/blog/tuckpointing-church-institutional-masonry) covers how to keep later phases consistent.
+Each phase is priced on its own with quantities, so the council can approve phase one against real numbers. [Tuckpointing for churches and institutions](/blog/church-steeple-bell-tower-masonry-restoration) covers how to keep later phases consistent.
 
 ## What drives the cost
 
@@ -127,7 +127,7 @@ Emerald Masonry LLC is a family-owned commercial masonry contractor serving Chic
 
 ## Church masonry restoration in Lemont and nearby
 
-We also work across the canal corridor and the Palos area: [tuckpointing in Lemont](/locations/tuckpointing-lemont-il), [tuckpointing in Homer Glen](/locations/tuckpointing-homer-glen-il), [tuckpointing in Palos Park](/locations/tuckpointing-palos-park-il) and [church masonry restoration in Oak Lawn](/locations/church-masonry-restoration-oak-lawn-il). Services: [historic masonry restoration](/services/historic-masonry-restoration), [limestone sill repair](/services/limestone-sill-repair) and [tuckpointing](/services/tuckpointing). For parishes, schools and institutions: [churches and schools](/churches-schools). Background reading: [the Athens Marble limestone guide](/blog/athens-marble-chicagoland-limestone-guide).
+We also work across the canal corridor and the Palos area: [tuckpointing in Lemont](/locations/commercial-tuckpointing-lemont-il), [tuckpointing in Homer Glen](/locations/tuckpointing-homer-glen-il), [tuckpointing in Palos Park](/locations/tuckpointing-palos-park-il) and [church masonry restoration in Oak Lawn](/locations/church-masonry-restoration-oak-lawn-il). Services: [historic masonry restoration](/services/historic-masonry-restoration), [limestone sill repair](/services/limestone-sill-repair) and [tuckpointing](/services/tuckpointing). For parishes, schools and institutions: [churches and schools](/churches-schools). Background reading: [the Athens Marble limestone guide](/blog/athens-marble-chicagoland-limestone-guide).
 
 ## Request a parish assessment
 

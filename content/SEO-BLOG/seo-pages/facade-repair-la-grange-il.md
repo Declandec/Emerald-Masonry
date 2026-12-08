@@ -85,7 +85,7 @@ Specifically, we find water entering at:
 
 La Grange's downtown commercial stock is mostly **solid masonry with soft brick and lime-rich mortar**. On that wall the joint is designed to be the sacrificial part — *softer than the brick it holds* — so moisture, salt and movement relieve through the mortar, which can be replaced, instead of through the brick face, which cannot.
 
-Repoint it with a hard modern Portland-heavy mix and that relief path closes. Within a few freeze-thaw seasons the brick faces begin popping off around joints that still look perfect. It is the most common and most avoidable damage on this building type. [Lime versus Portland mortar](/blog/lime-vs-portland-mortar) covers the building science, and [what makes historic masonry preservation different](/blog/historic-masonry-preservation-what-makes-it-different) covers the wider discipline.
+Repoint it with a hard modern Portland-heavy mix and that relief path closes. Within a few freeze-thaw seasons the brick faces begin popping off around joints that still look perfect. It is the most common and most avoidable damage on this building type. [Lime versus Portland mortar](/blog/lime-vs-portland-mortar) covers the building science, and [what makes historic masonry preservation different](/services/historic-masonry-restoration) covers the wider discipline.
 
 Two related rules on this stock: **never sandblast** — it removes the fired skin of the brick and makes it permanently absorbent ([why sandblasting damages brick](/blog/why-sandblasting-damages-brick)) — and treat painted brick as a case-by-case decision rather than an automatic strip.
 
@@ -98,7 +98,7 @@ Most downtown La Grange buildings have retail or a restaurant at grade and offic
 
 And the whole elevation sits directly above a **public sidewalk**, which means overhead protection is not a line item to negotiate — it is how the job gets done at all. We resolve staging, pedestrian protection and working hours at the assessment and write them into the scope, because that is exactly where two façade bids stop being comparable.
 
-Permits, and in some cases design review, are worth confirming with the Village of La Grange before the scope is finalised — [masonry repair permits in the Chicago suburbs](/blog/masonry-repair-permits-chicago-suburbs) covers the general shape, and the village is the authority on its own downtown.
+Permits, and in some cases design review, are worth confirming with the Village of La Grange before the scope is finalised — [masonry repair permits in the Chicago suburbs](/blog/how-long-do-masonry-repairs-take-timelines) covers the general shape, and the village is the authority on its own downtown.
 
 ## How we scope it
 
@@ -114,7 +114,7 @@ Emerald Masonry LLC is a family-owned commercial masonry contractor serving Chic
 
 ## La Grange and the surrounding villages
 
-We work this stock across the near-west suburbs: [façade repair in Hinsdale](/locations/facade-repair-hinsdale-il), [limestone and sill repair in La Grange](/locations/limestone-sill-repair-la-grange-il), [limestone and sill repair in La Grange Park](/locations/limestone-sill-repair-la-grange-park-il), [brick repair in La Grange](/locations/brick-repair-la-grange-il), [residential masonry restoration in La Grange](/locations/residential-masonry-restoration-la-grange-il) and [tuckpointing in Brookfield](/locations/tuckpointing-brookfield-il). Related services: [commercial masonry restoration](/services/commercial-masonry-restoration), [historic masonry restoration](/services/historic-masonry-restoration), [limestone and sill repair](/services/limestone-sill-repair), [tuckpointing and repointing](/services/tuckpointing) and [caulking and joint sealant](/services/caulking). For owners and managers, our [commercial masonry](/commercial) and [property managers](/property-managers) pages set out how we scope, phase and document work.
+We work this stock across the near-west suburbs: [façade repair in Hinsdale](/locations/facade-repair-hinsdale-il), [limestone and sill repair in La Grange](/locations/limestone-sill-repair-la-grange-il), [limestone and sill repair in La Grange Park](/locations/limestone-sill-repair-la-grange-park-il), [brick repair in La Grange](/locations/brick-repair-la-grange-il), [residential masonry restoration in La Grange](/locations/residential-masonry-restoration-la-grange-il) and [tuckpointing in Brookfield](/services/tuckpointing). Related services: [commercial masonry restoration](/services/commercial-masonry-restoration), [historic masonry restoration](/services/historic-masonry-restoration), [limestone and sill repair](/services/limestone-sill-repair), [tuckpointing and repointing](/services/tuckpointing) and [caulking and joint sealant](/services/caulking). For owners and managers, our [commercial masonry](/commercial) and [property managers](/property-managers) pages set out how we scope, phase and document work.
 
 ## Start with the building's history
 

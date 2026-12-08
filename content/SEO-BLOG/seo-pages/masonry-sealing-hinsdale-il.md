@@ -58,7 +58,7 @@ Emerald Masonry LLC provides **masonry sealing in Hinsdale, IL**: breathable **s
 | **Paint or elastomeric coating** | Opaque film | Only as a deliberate finish choice, never as a waterproofing fix |
 | **Crown coatings** | Elastomeric on a chimney crown | Yes — on the crown only, not the brick |
 
-Read more in [breathable vs film-forming brick sealers](/blog/breathable-vs-film-forming-brick-sealers).
+Read more in [breathable vs film-forming brick sealers](/blog/how-often-should-you-seal-brick).
 
 ## Masonry sealing in Hinsdale: what most search results miss
 
@@ -74,7 +74,7 @@ Here's the decision we walk Hinsdale homeowners through:
 | Chimney soaking wet, crown cracked | **Crown first** | Repair crown and cap, then consider repellent on the chimney |
 | Hard, sound brick soaking up wind-driven rain on one exposed wall | **Yes**, after a test | Breathable repellent on that elevation |
 | Soft, older brick with lime mortar | **Usually no** | Repairs, drainage, gutters — let it breathe |
-| Painted brick | **No** | Different problem — see [painted brick](/blog/painted-brick-traps-moisture-masonry-repair-chicagoland-il) |
+| Painted brick | **No** | Different problem — see [painted brick](/blog/how-often-should-you-seal-brick) |
 
 ## Signs a wall might need sealing
 
@@ -117,7 +117,7 @@ We give a written estimate after a free on-site look — and if sealing isn't ne
 
 Hinsdale has one of the richest stocks of older brick and stone homes in DuPage County — 1910s–1930s Tudors, Georgians and Colonials with **softer brick, limestone trim and lime-based mortars** — alongside many newer homes built on teardown lots, usually with **brick veneer** over a drainage cavity. Those two wall types behave differently. Veneer walls are designed to let some water through and drain it out at the weeps, so a sealer is rarely the answer. Solid older walls need to breathe. Mature trees keep many Hinsdale walls shaded and slow to dry, which is why moss, staining and efflorescence show up on north walls.
 
-Nearby we handle [tuckpointing in Hinsdale](/locations/tuckpointing-hinsdale-il), [brick repair in Hinsdale](/locations/brick-repair-hinsdale-il), [chimney repair in Hinsdale](/locations/chimney-repair-hinsdale-il) and [historic masonry restoration in Hinsdale](/locations/historic-masonry-restoration-hinsdale-il), plus [tuckpointing in Western Springs](/locations/tuckpointing-western-springs-il) and [Clarendon Hills](/locations/tuckpointing-clarendon-hills-il).
+Nearby we handle [tuckpointing in Hinsdale](/locations/tuckpointing-hinsdale-il), [brick repair in Hinsdale](/locations/brick-repair-hinsdale-il), [chimney repair in Hinsdale](/locations/chimney-repair-hinsdale-il) and [historic masonry restoration in Hinsdale](/locations/historic-masonry-restoration-hinsdale-il), plus [tuckpointing in Western Springs](/services/tuckpointing) and [Clarendon Hills](/services/tuckpointing).
 
 ## Why Hinsdale homeowners call Emerald Masonry
 

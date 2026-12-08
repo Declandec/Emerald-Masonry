@@ -12,7 +12,7 @@ import WhyChooseSection from "@/components/sections/WhyChooseSection";
 import CtaBanner from "@/components/sections/CtaBanner";
 import ContactSection from "@/components/sections/ContactSection";
 import Footer from "@/components/sections/Footer";
-import SeoKeywords from "@/components/sections/SeoKeywords";
+import HomeFaq from "@/components/sections/HomeFaq";
 
 export default function Home() {
   return (
@@ -28,10 +28,10 @@ export default function Home() {
       <EditorialBreak />
       <GallerySection />
       <WhyChooseSection />
+      <HomeFaq />
       <CtaBanner />
       <ContactSection />
       <Footer />
-      <SeoKeywords />
     </>
   );
 }

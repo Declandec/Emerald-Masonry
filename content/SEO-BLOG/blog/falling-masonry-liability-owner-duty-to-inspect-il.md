@@ -72,11 +72,11 @@ It is worth being specific, because the elements that fall are not the ones owne
 
 **Spalled brick faces.** A brick that has taken on water and frozen loses its face in a plate. On a wall, that plate lets go and drops. It is the most common falling-masonry event and the most consistently ignored, because a spalled brick looks cosmetic from the ground.
 
-**Coping and cap stones.** Stone, precast or terra-cotta copings sit on top of a parapet, bedded in mortar that is eighty years old and exposed on every face. When the bed joint fails they are held by friction. They are heavy, they sit at the highest point on the building, and they are invisible from the sidewalk. [Parapet wall failure signs on commercial buildings](/blog/parapet-wall-failure-signs-commercial-buildings) covers what to look for from the roof.
+**Coping and cap stones.** Stone, precast or terra-cotta copings sit on top of a parapet, bedded in mortar that is eighty years old and exposed on every face. When the bed joint fails they are held by friction. They are heavy, they sit at the highest point on the building, and they are invisible from the sidewalk. [Parapet wall failure signs on commercial buildings](/services/parapet-wall-repair) covers what to look for from the roof.
 
 **Cornice and ornament.** Projecting terra cotta, cast stone and pressed metal cornices are attached with concealed steel anchors that have been corroding since installation. When the anchor goes, the whole unit goes. See [terra cotta and cast stone façade repair](/blog/terra-cotta-cast-stone-facade-repair-chicago).
 
-**Veneer panels.** On a cavity-wall building, the brick veneer is held to the backup by wall ties. Corroded ties let the veneer bow, and a bowed veneer panel can shed a substantial area at once rather than a unit at a time. [Ties, shelf angles and hidden steel](/blog/brick-veneer-ties-shelf-angles-hidden-steel) covers how to read it.
+**Veneer panels.** On a cavity-wall building, the brick veneer is held to the backup by wall ties. Corroded ties let the veneer bow, and a bowed veneer panel can shed a substantial area at once rather than a unit at a time. [Ties, shelf angles and hidden steel](/blog/solid-masonry-vs-brick-veneer-repair) covers how to read it.
 
 **Brick above a failing lintel.** A corroding steel lintel over a storefront or window rust-jacks the courses above it and eventually loses support for them.
 
@@ -94,7 +94,7 @@ That framing has three useful consequences for anyone managing a masonry buildin
 
 **Second, "we didn't know" is a weak position and is getting weaker.** Façade condition is a documented, inspectable, well-understood engineering subject. Not knowing is a choice about inspection frequency, and it reads that way afterwards.
 
-**Third, documentation of a problem is protective, not incriminating.** Owners resist writing down conditions they cannot immediately fund. That instinct is backwards. An undocumented hazard is still a hazard; a documented hazard with protection in place and a funded phase plan is an owner behaving reasonably. Our note on [how to read a masonry assessment report](/blog/how-to-read-masonry-assessment-report) covers what that record should look like.
+**Third, documentation of a problem is protective, not incriminating.** Owners resist writing down conditions they cannot immediately fund. That instinct is backwards. An undocumented hazard is still a hazard; a documented hazard with protection in place and a funded phase plan is an owner behaving reasonably. Our note on [how to read a masonry assessment report](/blog/how-to-read-masonry-scope-of-work) covers what that record should look like.
 
 ## What an inspection has to involve to count
 
@@ -110,7 +110,7 @@ A walk around the building is a screening, not an inspection. For falling-hazard
 
 All of which means access — a lift or staging on the elevation. The honest version of the cost conversation is this: a close-up examination of a commercial elevation costs a fraction of one incident's deductible, and it is the only method that finds the conditions that cause incidents.
 
-Between close-up examinations, a disciplined visual cadence still has real value. Annual walk-arounds, documented and photographed. A [post-storm masonry inspection](/blog/post-storm-masonry-inspection-checklist) after any severe wind, hail or hard freeze-thaw swing. And a standing instruction to site staff that fallen debris of any size gets reported and photographed the same day, never swept up.
+Between close-up examinations, a disciplined visual cadence still has real value. Annual walk-arounds, documented and photographed. A [post-storm masonry inspection](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim) after any severe wind, hail or hard freeze-thaw swing. And a standing instruction to site staff that fallen debris of any size gets reported and photographed the same day, never swept up.
 
 ### A reasonable cadence by building type
 
@@ -130,7 +130,7 @@ Move everything up a bracket for any elevation directly above a sidewalk, entran
 
 In the City of Chicago, exterior wall condition for buildings above certain heights and construction types is a **regulated compliance matter** administered by the Department of Buildings, with periodic examination obligations and a reporting mechanism — which means deferred façade condition can generate enforcement independently of anyone being hurt. Our guide to the [Chicago façade inspection ordinance](/blog/chicago-facade-inspection-ordinance-masonry) covers the shape of it, and your counsel should confirm what applies to your specific building.
 
-In the suburbs the picture is different: there is generally no equivalent periodic examination regime, but municipal building departments do act on unsafe conditions, and a complaint or an observed hazard can produce an order quickly. Permits for the repair itself are a separate matter — see [masonry repair permits in the Chicago suburbs](/blog/masonry-repair-permits-chicago-suburbs).
+In the suburbs the picture is different: there is generally no equivalent periodic examination regime, but municipal building departments do act on unsafe conditions, and a complaint or an observed hazard can produce an order quickly. Permits for the repair itself are a separate matter — see [masonry repair permits in the Chicago suburbs](/blog/how-long-do-masonry-repairs-take-timelines).
 
 The practical upshot: **suburban owners often have less regulatory prompting and exactly the same physical exposure.** The absence of a mandated inspection cycle is not the absence of a reason to inspect.
 

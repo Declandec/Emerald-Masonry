@@ -78,7 +78,7 @@ So the honest sequence on a New Lenox house is:
 3. **Let new mortar cure**
 4. **Then apply a breathable repellent** to sound wall
 
-Whether sealing should follow a repointing job at all is covered in [waterproofing after tuckpointing](/blog/waterproofing-after-tuckpointing).
+Whether sealing should follow a repointing job at all is covered in [waterproofing after tuckpointing](/blog/how-often-should-you-seal-brick).
 
 ## Breathable vs. Film-Forming
 
@@ -90,7 +90,7 @@ Whether sealing should follow a repointing job at all is covered in [waterproofi
 | Appearance | No gloss, no colour change | Glossy, darkens brick, can cloud |
 | How it fails | Wears gradually, reapplied | Peels, blisters, spalls the brick face |
 
-Brick walls are not meant to be airtight; they are meant to shed water and dry out. Anything preventing that is working against the wall, and in Will County's freeze-thaw cycling trapped moisture is precisely what pops brick faces off. The full comparison is in [breathable vs. film-forming brick sealers](/blog/breathable-vs-film-forming-brick-sealers).
+Brick walls are not meant to be airtight; they are meant to shed water and dry out. Anything preventing that is working against the wall, and in Will County's freeze-thaw cycling trapped moisture is precisely what pops brick faces off. The full comparison is in [breathable vs. film-forming brick sealers](/blog/how-often-should-you-seal-brick).
 
 ## New Lenox: Two Kinds of Wall
 

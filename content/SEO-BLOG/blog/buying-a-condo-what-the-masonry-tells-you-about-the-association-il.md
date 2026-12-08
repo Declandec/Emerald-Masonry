@@ -101,7 +101,7 @@ This is the expensive one, and it is routinely misread.
 
 A level crack running horizontally along an elevation at a consistent height — often at a floor line — is usually **not settlement.** It is the steel shelf angle that carries the veneer at that floor corroding, expanding, and lifting the brick course above it. Rust occupies more volume than the steel it came from, so it jacks the masonry apart. Look for rust staining nearby to confirm.
 
-The repair is not repointing. It involves taking masonry down to reach the steel. [Brick veneer ties, shelf angles and hidden steel](/blog/brick-veneer-ties-shelf-angles-hidden-steel) covers it.
+The repair is not repointing. It involves taking masonry down to reach the steel. [Brick veneer ties, shelf angles and hidden steel](/blog/solid-masonry-vs-brick-veneer-repair) covers it.
 
 ### 4. The bottom three courses
 
@@ -109,11 +109,11 @@ Splashing rain, piled snow and de-icing salt concentrate at the base of the wall
 
 ### 5. Efflorescence
 
-White, powdery salt bloom on the brick means water has moved through the wall and evaporated at the surface, leaving the salts behind. It is not structural in itself — it is a **receipt for water**, telling you there is an unresolved path in. Persistent, recurring efflorescence on an association building means somebody has been painting over the symptom. [Efflorescence, spalling and staining diagnosis](/blog/efflorescence-spalling-staining-brick-diagnosis) covers reading it.
+White, powdery salt bloom on the brick means water has moved through the wall and evaporated at the surface, leaving the salts behind. It is not structural in itself — it is a **receipt for water**, telling you there is an unresolved path in. Persistent, recurring efflorescence on an association building means somebody has been painting over the symptom. [Efflorescence, spalling and staining diagnosis](/blog/why-efflorescence-keeps-coming-back) covers reading it.
 
 ### 6. Bowing or bulging
 
-Sight along a long elevation from the corner. A veneer that has gone wavy or bulges outward has lost its **wall ties** to corrosion, and it is no longer reliably connected to the building behind it. This is the condition that precedes veneer coming off in areas rather than units. [Why brick walls bow and bulge](/blog/why-brick-walls-bow-and-bulge).
+Sight along a long elevation from the corner. A veneer that has gone wavy or bulges outward has lost its **wall ties** to corrosion, and it is no longer reliably connected to the building behind it. This is the condition that precedes veneer coming off in areas rather than units. [Why brick walls bow and bulge](/blog/when-masonry-needs-a-structural-engineer-il).
 
 ### 7. Coping at the roof edge
 
@@ -143,7 +143,7 @@ Now put the walk-around next to the paperwork.
 | Balconies sealed repeatedly | Is balcony work funded, deferred, or absent from the plan? |
 | Nothing visibly wrong | Is the maintenance documented, or just lucky so far? |
 
-The key thing to understand about a reserve study masonry line is that it is a **planning placeholder** — generally built from an assumed service life and an assumed unit cost, not from anyone opening a wall on that property. It is the right tool for funding and the wrong tool for bidding, and it can be off by a wide margin in either direction. [HOA masonry maintenance budgets](/blog/hoa-masonry-maintenance-budgets) covers how boards convert it into something real, and [a multi-year phased programme](/blog/multi-year-masonry-program-associations-portfolios-il) covers what a board that has done so looks like.
+The key thing to understand about a reserve study masonry line is that it is a **planning placeholder** — generally built from an assumed service life and an assumed unit cost, not from anyone opening a wall on that property. It is the right tool for funding and the wrong tool for bidding, and it can be off by a wide margin in either direction. [HOA masonry maintenance budgets](/blog/multi-year-masonry-program-associations-portfolios-il) covers how boards convert it into something real, and [a multi-year phased programme](/blog/multi-year-masonry-program-associations-portfolios-il) covers what a board that has done so looks like.
 
 ## Building age changes what to look for
 
@@ -179,7 +179,7 @@ Emerald Masonry LLC is a family-owned commercial masonry contractor serving Chic
 
 We assess association and multi-family masonry across Chicagoland and will give you a plain written read: what condition the exterior is actually in, what the likely near-term scope is, and whether what you are looking at is a maintained building or a deferred one. Established 2024, family-owned, licensed, bonded and insured.
 
-Related services: [tuckpointing and repointing](/services/tuckpointing), [brick repair](/services/brick-repair), [parapet wall repair](/services/parapet-wall-repair) and [commercial masonry restoration](/services/commercial-masonry-restoration). If you end up on the board, our [HOA and condo associations](/hoa-condo-associations) page sets out how we scope and phase work — and [masonry maintenance on multi-family buildings](/blog/masonry-maintenance-multi-family-buildings) is where to start.
+Related services: [tuckpointing and repointing](/services/tuckpointing), [brick repair](/services/brick-repair), [parapet wall repair](/services/parapet-wall-repair) and [commercial masonry restoration](/services/commercial-masonry-restoration). If you end up on the board, our [HOA and condo associations](/hoa-condo-associations) page sets out how we scope and phase work — and [masonry maintenance on multi-family buildings](/blog/courtyard-apartment-building-masonry-repair-chicago-il) is where to start.
 
 ## Twenty minutes in the parking lot
 

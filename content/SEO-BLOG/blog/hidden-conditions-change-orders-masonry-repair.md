@@ -166,11 +166,11 @@ Three regional factors make masonry scope uncertainty worse here than in most ma
 
 **The stock is old and has been repaired repeatedly.** Chicago's bungalows, two-flats, three-flats, greystones and courtyard buildings have a century of accumulated repairs, some of them invisible until opened, many of them done in mortar far too hard for the brick.
 
-**Freeze-thaw drives damage inward.** Water gets into a joint or a unit, freezes, expands roughly nine percent, and forces the masonry apart — dozens of times each winter. That means the damage is not confined to the surface where you can see it, a mechanism laid out in [freeze-thaw masonry damage in Chicago](/blog/freeze-thaw-masonry-damage-chicago).
+**Freeze-thaw drives damage inward.** Water gets into a joint or a unit, freezes, expands roughly nine percent, and forces the masonry apart — dozens of times each winter. That means the damage is not confined to the surface where you can see it, a mechanism laid out in [freeze-thaw masonry damage in Chicago](/blog/chicago-freeze-thaw-vs-national-averages).
 
 **Face brick and common brick behave differently on the same house.** Many Chicago houses are hard face brick on the street elevation and softer common brick on the sides. A scope written from the front elevation systematically underestimates the sides.
 
-For property managers and HOA boards this is why masonry budgets carry contingency as a matter of routine, and why bid comparison has to be about assumptions rather than bottom-line totals — the subject of [why commercial masonry bids vary](/blog/why-commercial-masonry-bids-vary).
+For property managers and HOA boards this is why masonry budgets carry contingency as a matter of routine, and why bid comparison has to be about assumptions rather than bottom-line totals — the subject of [why commercial masonry bids vary](/blog/how-to-evaluate-masonry-contractor-bid).
 
 ## DIY vs. Hiring a Pro — The Estimating Angle
 

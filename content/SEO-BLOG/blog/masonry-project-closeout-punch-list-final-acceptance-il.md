@@ -76,7 +76,7 @@ These two get used interchangeably and they carry different consequences.
 
 **Final acceptance** is the point at which the punch list is closed and the owner agrees the contract has been fulfilled.
 
-Why it matters: **warranty periods, retention release and the owner's own maintenance obligations usually key off one of those two dates**, and a punch list that takes four months to close makes the gap between them substantial. A warranty that begins at substantial completion is materially shorter than one beginning at final acceptance. Settle which applies in the contract, not in the final email. [What a masonry warranty should cover](/blog/what-a-masonry-warranty-should-cover) covers what else belongs in that document.
+Why it matters: **warranty periods, retention release and the owner's own maintenance obligations usually key off one of those two dates**, and a punch list that takes four months to close makes the gap between them substantial. A warranty that begins at substantial completion is materially shorter than one beginning at final acceptance. Settle which applies in the contract, not in the final email. [What a masonry warranty should cover](/blog/what-a-masonry-estimate-should-include) covers what else belongs in that document.
 
 ## The walk-through: inspect against the panel, not against opinion
 

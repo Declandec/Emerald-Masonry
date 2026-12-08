@@ -101,7 +101,7 @@ You get a written, itemised estimate after a free on-site assessment. We do not 
 
 ## Palos Hills local context
 
-Palos Hills runs along Roberts Road, 103rd and 111th Streets and the Moraine Valley area, with the Palos forest preserves to the west. Its housing is mostly post-war and 1960s–80s brick: ranches, raised ranches, split-levels and walk-outs, along with the town's many brick condo and apartment buildings. Our office in Palos Heights is minutes away, so assessments and follow-up visits are easy to schedule. Nearby, see how we handle [tuckpointing in Palos Park](/locations/tuckpointing-palos-park-il) on wooded lots and [tuckpointing in Hickory Hills](/locations/tuckpointing-hickory-hills-il). If your chimney is the main concern, start with our [Palos Hills chimney repair](/locations/chimney-repair-palos-hills-il) page.
+Palos Hills runs along Roberts Road, 103rd and 111th Streets and the Moraine Valley area, with the Palos forest preserves to the west. Its housing is mostly post-war and 1960s–80s brick: ranches, raised ranches, split-levels and walk-outs, along with the town's many brick condo and apartment buildings. Our office in Palos Heights is minutes away, so assessments and follow-up visits are easy to schedule. Nearby, see how we handle [tuckpointing in Palos Park](/locations/tuckpointing-palos-park-il) on wooded lots and [tuckpointing in Hickory Hills](/services/tuckpointing). If your chimney is the main concern, start with our [Palos Hills chimney repair](/locations/chimney-repair-palos-hills-il) page.
 
 ## Why Palos Hills homeowners call Emerald
 

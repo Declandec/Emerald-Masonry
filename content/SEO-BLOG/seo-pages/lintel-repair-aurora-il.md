@@ -88,7 +88,7 @@ The honest part of that table is the top two rows. A lintel with surface corrosi
 
 **Twentieth-century steel-headed openings.** The bungalows, ranches, split-levels and postwar homes across the rest of the city, plus the storefronts and multi-tenant buildings along the commercial corridors, are the bare-angle stock. Wide spans are where it shows first — **attached garage headers and mid-century picture windows** carry more brick over longer spans and deflect more, which is why they consistently fail before narrower openings on the same house.
 
-On commercial and multi-tenant buildings the same failure runs at larger scale, and the sequencing is different — see [lintel replacement on commercial buildings](/blog/lintel-replacement-commercial-buildings).
+On commercial and multi-tenant buildings the same failure runs at larger scale, and the sequencing is different — see [lintel replacement on commercial buildings](/services/lintel-repair).
 
 ## Our Repair Process
 

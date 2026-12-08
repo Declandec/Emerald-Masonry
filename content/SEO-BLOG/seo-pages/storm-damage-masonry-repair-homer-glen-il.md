@@ -85,7 +85,7 @@ A mason reading a wall for a claim is looking for **whether the failure surface 
 - **Impact evidence.** Bark, abrasion, paint transfer, crushed arrises, a scar on the coping.
 - **What the rest of the elevation looks like.** If the whole wall is spalling and one area is displaced, both stories are true — part of the loss is the event and part is not. Saying so plainly is more credible than claiming everything.
 
-Our guide to [separating storm damage from pre-existing deterioration on a masonry claim](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim) goes through this in detail, and [masonry insurance claims in Illinois](/blog/masonry-insurance-claims-illinois) covers the wider process.
+Our guide to [separating storm damage from pre-existing deterioration on a masonry claim](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim) goes through this in detail, and [masonry insurance claims in Illinois](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim) covers the wider process.
 
 ## The first hour matters more than the first week
 
@@ -96,7 +96,7 @@ Our guide to [separating storm damage from pre-existing deterioration on a mason
 5. **Get a mason out** the same day if anyone walks beneath the damage. Day one is about hazard, not repair.
 6. **Then stabilise** — hazard removal and protection, which on masonry is not a tarp.
 
-[What to do when a brick falls off a house](/blog/emergency-masonry-brick-fell-off-house) and the [post-storm masonry inspection checklist](/blog/post-storm-masonry-inspection-checklist) cover the walk-around, including the damage that is not visible from the ground.
+[What to do when a brick falls off a house](/blog/emergency-masonry-brick-fell-off-house) and the [post-storm masonry inspection checklist](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim) cover the walk-around, including the damage that is not visible from the ground.
 
 ## Matching is a sourcing problem, not a purchase
 

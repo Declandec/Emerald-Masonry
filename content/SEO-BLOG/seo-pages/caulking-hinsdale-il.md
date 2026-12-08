@@ -73,7 +73,7 @@ The prevention is simple and non-negotiable: **on limestone, cast stone, terra c
 
 **Legitimate sealant joints** are window and door perimeters, expansion joints in brick veneer, control joints in block, dissimilar-material transitions, coping and cap joints, and penetrations for vents, conduit and light fixtures.
 
-**Mortar joints are never among them.** Caulk in a mortar joint is flexible where the wall needs rigidity and impermeable where the wall needs to dry, and it conceals deteriorating mortar instead of replacing it. When we find caulked mortar joints on a Hinsdale house — and we find them regularly — the caulk has to come out before the wall can be repointed properly. The distinction is covered further in [tuckpointing vs. caulking](/blog/tuckpointing-vs-caulking-masonry).
+**Mortar joints are never among them.** Caulk in a mortar joint is flexible where the wall needs rigidity and impermeable where the wall needs to dry, and it conceals deteriorating mortar instead of replacing it. When we find caulked mortar joints on a Hinsdale house — and we find them regularly — the caulk has to come out before the wall can be repointed properly. The distinction is covered further in [tuckpointing vs. caulking](/blog/masonry-sealants-silicone-urethane-hybrid-caulk).
 
 ## Hinsdale's Two Sealant Situations
 

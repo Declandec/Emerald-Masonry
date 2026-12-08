@@ -75,7 +75,7 @@ The fix is to have the scope written **once**, with quantities, before anybody p
 - The access and staging assumption
 - What is deliberately excluded, and what is being deferred to a later phase
 
-Now three bids are three prices for one job. Our guide to [how to write a masonry scope for bid](/blog/how-to-write-masonry-scope-for-bid) and [why commercial masonry bids vary](/blog/why-commercial-masonry-bids-vary) cover the mechanics; [how to evaluate a masonry bid](/blog/how-to-evaluate-masonry-contractor-bid) covers what to read once they arrive.
+Now three bids are three prices for one job. Our guide to [how to write a masonry scope for bid](/blog/how-to-write-masonry-scope-for-bid) and [why commercial masonry bids vary](/blog/how-to-evaluate-masonry-contractor-bid) cover the mechanics; [how to evaluate a masonry bid](/blog/how-to-evaluate-masonry-contractor-bid) covers what to read once they arrive.
 
 ## Read your declaration before you solicit bids
 
@@ -104,7 +104,7 @@ For a self-managed Mokena association that means:
 
 Small associations carry a specific risk that large ones do not: **a single unbudgeted building can be the whole reserve.** With eight to thirty units there is very little room between "we can fund this" and "this is a special assessment."
 
-That makes ranking and phasing more important here, not less. A properly ranked scope lets a board fund the elevation that is actually admitting water this year and hold the sheltered elevations with real numbers attached — which is a decision, on the record, rather than a gap. [HOA masonry maintenance budgets](/blog/hoa-masonry-maintenance-budgets) covers the budgeting side, and [a multi-year phased programme](/blog/multi-year-masonry-program-associations-portfolios-il) covers how to keep later phases matching the first.
+That makes ranking and phasing more important here, not less. A properly ranked scope lets a board fund the elevation that is actually admitting water this year and hold the sheltered elevations with real numbers attached — which is a decision, on the record, rather than a gap. [HOA masonry maintenance budgets](/blog/multi-year-masonry-program-associations-portfolios-il) covers the budgeting side, and [a multi-year phased programme](/blog/multi-year-masonry-program-associations-portfolios-il) covers how to keep later phases matching the first.
 
 One thing worth saying plainly: if the honest answer is that something cannot safely wait — a chimney shedding material over a walk, for instance — we will say so, and talk about protection as a first phase rather than pretending a deferral is safe.
 

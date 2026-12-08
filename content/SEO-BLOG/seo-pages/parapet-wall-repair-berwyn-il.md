@@ -118,7 +118,7 @@ Berwyn was built out largely between the 1900s and the 1930s, dense and close to
 
 Matched and salvaged **replacement brick**; **Type N and lime-modified mortars** appropriate to pre-1940 masonry; **limestone, cast stone and clay-tile coping**, reset or replaced; **stainless steel and copper through-wall flashing** with end dams; **backer rod and elastomeric sealant** at coping and movement joints; **breathable sealers** where sealing is warranted.
 
-Related services: [parapet wall repair](/services/parapet-wall-repair), [commercial masonry restoration](/services/commercial-masonry-restoration), [tuckpointing](/services/tuckpointing), [brick replacement](/services/brick-replacement), [limestone and sill repair](/services/limestone-sill-repair), [caulking and joint sealant](/services/caulking) and [masonry sealing](/services/masonry-sealing). Also useful: [parapet wall failure signs on commercial buildings](/blog/parapet-wall-failure-signs-commercial-buildings) and [coping and roofline masonry leaks](/blog/coping-roofline-masonry-leaks).
+Related services: [parapet wall repair](/services/parapet-wall-repair), [commercial masonry restoration](/services/commercial-masonry-restoration), [tuckpointing](/services/tuckpointing), [brick replacement](/services/brick-replacement), [limestone and sill repair](/services/limestone-sill-repair), [caulking and joint sealant](/services/caulking) and [masonry sealing](/services/masonry-sealing). Also useful: [parapet wall failure signs on commercial buildings](/services/parapet-wall-repair) and [coping and roofline masonry leaks](/blog/masonry-vs-roofing-sequencing-parapet-coping-membrane-il).
 
 ## What Drives the Cost
 
@@ -131,7 +131,7 @@ Related services: [parapet wall repair](/services/parapet-wall-repair), [commerc
 - **Roof coordination**, if membrane or counter flashing work overlaps.
 - **Overhead protection and permits** where sidewalk access is affected.
 
-For property managers and boards: we itemize by section so a scope can be phased across budget years, with the sections that pose a hazard or an active leak identified as the ones that cannot wait. Related reading: [HOA masonry maintenance budgets](/blog/hoa-masonry-maintenance-budgets) and [why commercial masonry bids vary](/blog/why-commercial-masonry-bids-vary).
+For property managers and boards: we itemize by section so a scope can be phased across budget years, with the sections that pose a hazard or an active leak identified as the ones that cannot wait. Related reading: [HOA masonry maintenance budgets](/blog/multi-year-masonry-program-associations-portfolios-il) and [why commercial masonry bids vary](/blog/how-to-evaluate-masonry-contractor-bid).
 
 ## The Cost of Waiting
 
@@ -143,7 +143,7 @@ Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor s
 
 ## Serving Berwyn and the Near West Suburbs
 
-We work throughout 60402 — the Roosevelt Road and Cermak commercial corridors, the Depot District, the bungalow and two-flat blocks, and the apartment and institutional properties across the city — plus neighboring [Cicero](/locations/parapet-wall-repair-cicero-il), [Riverside](/locations/tuckpointing-riverside-il), [Brookfield](/locations/tuckpointing-brookfield-il) and [Forest Park](/locations/brick-replacement-forest-park-il). Berwyn owners often pair parapet work with [tuckpointing](/locations/tuckpointing-berwyn-il), [lintel repair](/locations/lintel-repair-berwyn-il) or [foundation masonry repair](/locations/foundation-masonry-repair-berwyn-il).
+We work throughout 60402 — the Roosevelt Road and Cermak commercial corridors, the Depot District, the bungalow and two-flat blocks, and the apartment and institutional properties across the city — plus neighboring [Cicero](/locations/parapet-wall-repair-cicero-il), [Riverside](/locations/tuckpointing-riverside-il), [Brookfield](/services/tuckpointing) and [Forest Park](/locations/brick-replacement-forest-park-il). Berwyn owners often pair parapet work with [tuckpointing](/locations/tuckpointing-berwyn-il), [lintel repair](/services/lintel-repair) or [foundation masonry repair](/locations/foundation-masonry-repair-berwyn-il).
 
 ## Get a Free Parapet Assessment in Berwyn
 

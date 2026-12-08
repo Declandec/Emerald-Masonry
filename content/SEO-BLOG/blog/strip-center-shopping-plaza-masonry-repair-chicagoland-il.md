@@ -101,7 +101,7 @@ Warning signs:
 - **Loose hollow-metal door frames** or cracked block at the jambs
 - Paint peeling and **efflorescence** at the base, where snow sits against the wall and salt is pushed into it
 
-Repair is usually cut-out and replacement of damaged units, repointing, and resetting or re-anchoring door frames — followed by the part owners skip: **protection.** Bollards, wheel stops or corner guards at the spots where strikes keep happening are cheaper than repeating the repair. [CMU versus brick repair](/blog/cmu-vs-brick-repair-differences) covers how block repair differs from brick.
+Repair is usually cut-out and replacement of damaged units, repointing, and resetting or re-anchoring door frames — followed by the part owners skip: **protection.** Bollards, wheel stops or corner guards at the spots where strikes keep happening are cheaper than repeating the repair. [CMU versus brick repair](/services/brick-repair) covers how block repair differs from brick.
 
 ### Dumpster and trash enclosures
 
@@ -111,7 +111,7 @@ When an enclosure is merely chipped, units can be replaced. When it **leans, has
 
 ### Parapets and coping above tenant signage
 
-The front parapet on a strip center is doing three jobs: hiding the roof, terminating the membrane and carrying every tenant's sign. Its coping joints and the roof-side face are invisible from the lot, and it is exposed on both faces with nowhere warm to dry toward. [Parapet wall failure signs on commercial buildings](/blog/parapet-wall-failure-signs-commercial-buildings) covers how to read it; [coping and roofline leaks](/blog/coping-roofline-masonry-leaks) covers the water paths.
+The front parapet on a strip center is doing three jobs: hiding the roof, terminating the membrane and carrying every tenant's sign. Its coping joints and the roof-side face are invisible from the lot, and it is exposed on both faces with nowhere warm to dry toward. [Parapet wall failure signs on commercial buildings](/services/parapet-wall-repair) covers how to read it; [coping and roofline leaks](/blog/masonry-vs-roofing-sequencing-parapet-coping-membrane-il) covers the water paths.
 
 The tell on a plaza is a tenant reporting a stained ceiling tile **near the front wall** after a roof replacement. That is almost always the parapet, not the membrane.
 
@@ -190,17 +190,17 @@ Nobody can price a plaza from the parking lot. The factors are consistent:
 - **Phasing** — more mobilisations cost more than one, but can fit a budget better
 - **Coordination** with a roofer, sign contractor or canopy contractor
 
-[Why commercial masonry bids vary](/blog/why-commercial-masonry-bids-vary) explains most of the spread you will see between proposals.
+[Why commercial masonry bids vary](/blog/how-to-evaluate-masonry-contractor-bid) explains most of the spread you will see between proposals.
 
 ## In-house maintenance versus a masonry contractor
 
 A maintenance team can do a lot: keep scuppers and drains clear, report vehicle strikes the day they happen, keep snow piles off the walls, reseal small sign holes after a tenant leaves, and walk the roof after storms.
 
-Bring in a mason when units are cracked through or displaced, a wall or enclosure leans, a parapet has open coping joints or spalled units, there is staining inside a tenant space, or anything is loose above a walk. Patching block with a bag of premixed mortar or caulking over cracked coping usually hides the condition until it is worse — [why masonry repairs fail](/blog/why-masonry-repairs-fail-contractor-shortcuts) covers the common shortcuts.
+Bring in a mason when units are cracked through or displaced, a wall or enclosure leans, a parapet has open coping joints or spalled units, there is staining inside a tenant space, or anything is loose above a walk. Patching block with a bag of premixed mortar or caulking over cracked coping usually hides the condition until it is worse — [why masonry repairs fail](/blog/how-to-spot-bad-tuckpointing-job-chicago) covers the common shortcuts.
 
 ## Strip center masonry repair in the Chicagoland climate
 
-Chicagoland retail centers take a specific beating. **Freeze-thaw cycling** drives water held in open joints and saturated block apart every winter. **De-icing salt** is spread heavily on walks and lots and ploughed straight against piers and rear walls. Long, open parking fields expose the front elevation to wind-driven rain. And the region's strip centers span decades — from older brick commercial strips along arterial roads to block-and-split-face plazas built from the 1970s onward — so the right mortar and repair method differs from one center to the next. [Freeze-thaw masonry damage in Chicago](/blog/freeze-thaw-masonry-damage-chicago) explains the mechanism.
+Chicagoland retail centers take a specific beating. **Freeze-thaw cycling** drives water held in open joints and saturated block apart every winter. **De-icing salt** is spread heavily on walks and lots and ploughed straight against piers and rear walls. Long, open parking fields expose the front elevation to wind-driven rain. And the region's strip centers span decades — from older brick commercial strips along arterial roads to block-and-split-face plazas built from the 1970s onward — so the right mortar and repair method differs from one center to the next. [Freeze-thaw masonry damage in Chicago](/blog/chicago-freeze-thaw-vs-national-averages) explains the mechanism.
 
 ## Maintenance and prevention for a multi-tenant plaza
 

@@ -166,7 +166,7 @@ A useful scope for bid includes:
 - **Unit prices** for quantities that will only be known once joints are open
 - **Documentation** — COI naming the owner and management company as additional insured, W-9, lien waivers with each payment, warranty terms
 
-Our guides on [how to write a masonry scope for bid](/blog/how-to-write-masonry-scope-for-bid), [unit price versus lump sum](/blog/unit-price-vs-lump-sum-masonry-contract) and [why commercial masonry bids vary](/blog/why-commercial-masonry-bids-vary) go further.
+Our guides on [how to write a masonry scope for bid](/blog/how-to-write-masonry-scope-for-bid), [unit price versus lump sum](/blog/unit-price-vs-lump-sum-masonry-contract) and [why commercial masonry bids vary](/blog/how-to-evaluate-masonry-contractor-bid) go further.
 
 ## What drives the cost — and why bidding early helps
 
@@ -203,7 +203,7 @@ Once a building has a written assessment, the planning gets easier every year:
 - **Multi-year program** — phase repointing, sealant and lintel work against the reserve study instead of reacting to leaks
 - **Gutter, downspout and roof-drain maintenance** so water stays off the masonry
 
-Our [HOA masonry maintenance budget guide](/blog/hoa-masonry-maintenance-budgets) and [multi-year masonry program for associations and portfolios](/blog/multi-year-masonry-program-associations-portfolios-il) show how to turn one project into a plan.
+Our [HOA masonry maintenance budget guide](/blog/multi-year-masonry-program-associations-portfolios-il) and [multi-year masonry program for associations and portfolios](/blog/multi-year-masonry-program-associations-portfolios-il) show how to turn one project into a plan.
 
 ## Related services
 

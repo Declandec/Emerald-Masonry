@@ -64,7 +64,7 @@ A quick walk-around tells you a lot. Look above every opening:
 - **Likely still cosmetic / early:** light rust staining, tight mortar joints, no movement in the brick. Worth addressing soon, but not an emergency.
 - **Crossing into structural:** a horizontal crack at the lintel line, stair-step cracks above the opening, brick faces flaking off, gaps opening at the lintel ends, or any visible sag or bow in the courses above the window or door.
 
-Diagonal cracks *away* from openings are more often settlement-related than lintel-related — see our guide to [hairline vs. structural cracks in brick](/blog/hairline-vs-structural-cracks-brick) to sort one from the other. When the cracking is concentrated within a few courses directly above an opening and paired with rust staining, the lintel is almost always the cause.
+Diagonal cracks *away* from openings are more often settlement-related than lintel-related — see our guide to [hairline vs. structural cracks in brick](/blog/step-cracks-in-brick-walls-chicago) to sort one from the other. When the cracking is concentrated within a few courses directly above an opening and paired with rust staining, the lintel is almost always the cause.
 
 ## Why Painting or Sealing Over It Doesn't Work
 

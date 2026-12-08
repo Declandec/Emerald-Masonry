@@ -120,7 +120,7 @@ We do not quote brick repair sight unseen. Free on-site estimate, written scope,
 
 New Lenox sits in Will County with no lake buffer, taking the full regional freeze-thaw swing. We work throughout 60451 — the subdivisions off Route 30, Cedar Road and Laraway, the older homes near the original village center and the Metra station, the newer construction on the south and west edges, and the churches, schools and commercial properties along the main corridors.
 
-We also serve neighboring [Mokena](/locations/masonry-restoration-mokena-il), [Frankfort](/locations/brick-repair-frankfort-il), [Homer Glen](/locations/tuckpointing-homer-glen-il) and [Manhattan](/locations/tuckpointing-manhattan-il). New Lenox owners frequently pair brick work with [chimney repair](/locations/chimney-repair-new-lenox-il) or [masonry restoration](/locations/masonry-restoration-new-lenox-il).
+We also serve neighboring [Mokena](/locations/masonry-restoration-mokena-il), [Frankfort](/locations/brick-repair-frankfort-il), [Homer Glen](/locations/tuckpointing-homer-glen-il) and [Manhattan](/services/tuckpointing). New Lenox owners frequently pair brick work with [chimney repair](/locations/chimney-repair-new-lenox-il) or [masonry restoration](/locations/masonry-restoration-new-lenox-il).
 
 Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential and historic masonry restoration. Free on-site estimates — call (708) 288-1696.
 

@@ -102,7 +102,7 @@ Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor s
 
 Brick replacement often goes hand in hand with related work. If your mortar joints are failing across the wall, see our [tuckpointing and repointing services](/services/tuckpointing); for damaged-but-not-failed brick and mortar, our [brick repair services](/services/brick-repair) cover it; and if the brick above a window or door is cracked and sagging, that's often a [lintel repair](/services/lintel-repair) issue. Full details on this service are on our [brick replacement page](/services/brick-replacement).
 
-We work throughout DuPage County and nearby, including [chimney repair in Wheaton](/locations/chimney-repair-wheaton-il), [tuckpointing in neighboring Glen Ellyn](/locations/tuckpointing-glen-ellyn-il), and [brick repair in Schaumburg](/locations/brick-repair-schaumburg-il).
+We work throughout DuPage County and nearby, including [chimney repair in Wheaton](/services/chimney-repair), [tuckpointing in neighboring Glen Ellyn](/services/tuckpointing), and [brick repair in Schaumburg](/locations/brick-repair-schaumburg-il).
 
 ## Get a Free Brick Replacement Estimate in Wheaton, IL
 

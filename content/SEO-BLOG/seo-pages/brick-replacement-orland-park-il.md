@@ -116,7 +116,7 @@ We give a written, itemized estimate after a free on-site assessment.
 
 Orland Park grew fast from the 1970s through the 2000s, so most of its homes are brick-front or full-brick ranches, raised ranches and two-storeys with builder brick blends that are often no longer made. Older homes near the Old Orland historic district are a different story, with softer brick and lime-based mortar. Large lots mean sprinkler systems, and wide driveways mean plenty of salt against the garage piers. Those two things cause most of the spalling we replace here.
 
-If the mortar is the bigger issue, see our [Orland Park tuckpointing](/locations/tuckpointing-orland-park-il) and [Orland Park brick repair](/locations/brick-repair-orland-park-il) pages. We also replace brick in [New Lenox](/locations/brick-replacement-new-lenox-il) and repair brick in [Homer Glen](/locations/brick-repair-homer-glen-il).
+If the mortar is the bigger issue, see our [Orland Park tuckpointing](/locations/commercial-tuckpointing-orland-park-il) and [Orland Park brick repair](/locations/brick-repair-orland-park-il) pages. We also replace brick in [New Lenox](/locations/brick-replacement-new-lenox-il) and repair brick in [Homer Glen](/locations/brick-repair-homer-glen-il).
 
 ## Why Orland Park homeowners call Emerald
 

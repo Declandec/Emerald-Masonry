@@ -135,7 +135,7 @@ When a board receives three masonry proposals spanning a wide range, the differe
 - **Different exclusions** — one number includes lintels and sealant, another does not
 - **Different structures** — a lump sum being compared to a unit price with no estimated quantity is not a comparison at all
 
-The fix is procedural: **make every bidder price the same written scope with the same stated quantities and the same unit-price items.** Our guides to [writing a masonry scope for bid](/blog/how-to-write-masonry-scope-for-bid) and [why commercial masonry bids vary](/blog/why-commercial-masonry-bids-vary) go through the mechanics.
+The fix is procedural: **make every bidder price the same written scope with the same stated quantities and the same unit-price items.** Our guides to [writing a masonry scope for bid](/blog/how-to-write-masonry-scope-for-bid) and [why commercial masonry bids vary](/blog/how-to-evaluate-masonry-contractor-bid) go through the mechanics.
 
 ## Verifying quantities without becoming a full-time inspector
 
@@ -175,7 +175,7 @@ Structure has particular value here.
 
 **Phase by access, not by category.** The expensive part of upper-elevation work is getting up there. Two items on the same elevation done in one mobilisation cost meaningfully less than the same two items done in different years.
 
-**Phase by priority, not by convenience.** Overhead and structural first, active water entry second, deterioration third, appearance last. A plan that defers the urgent items because the cosmetic ones are easier to explain to a board is not a plan. See [HOA masonry maintenance budgets](/blog/hoa-masonry-maintenance-budgets).
+**Phase by priority, not by convenience.** Overhead and structural first, active water entry second, deterioration third, appearance last. A plan that defers the urgent items because the cosmetic ones are easier to explain to a board is not a plan. See [HOA masonry maintenance budgets](/blog/multi-year-masonry-program-associations-portfolios-il).
 
 ## Where prevailing wage changes the calculus
 

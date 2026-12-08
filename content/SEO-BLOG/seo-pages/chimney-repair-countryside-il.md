@@ -119,7 +119,7 @@ You get an itemized number after a free on-site look. No pressure, no sales pitc
 
 Countryside sits in the I-55 / Joliet Road / LaGrange Road corridor and was largely built out in the postwar 1950s and 60s. That means a lot of **brick ranches and split-levels with short, squat, fully exposed chimneys** — stacks that catch weather from every direction with very little roof mass sheltering them. On homes of that era we consistently find thin mortar-wash crowns that cracked decades ago, missing or rusted-through caps, and mortar that has failed first on the north and west faces where the weather hits hardest. Along the Joliet Road and Route 12/20/45 commercial frontage, we handle chimney and stack masonry on retail and mixed-use buildings as well.
 
-We work throughout the surrounding west suburbs too — see our [tuckpointing in La Grange, IL](/locations/tuckpointing-lagrange-il), [tuckpointing in Western Springs, IL](/locations/tuckpointing-western-springs-il), and [tuckpointing in Brookfield, IL](/locations/tuckpointing-brookfield-il) pages — and we serve Hodgkins, Indian Head Park, La Grange Park, and Willow Springs from the same crews.
+We work throughout the surrounding west suburbs too — see our [tuckpointing in La Grange, IL](/locations/tuckpointing-lagrange-il), [tuckpointing in Western Springs, IL](/services/tuckpointing), and [tuckpointing in Brookfield, IL](/services/tuckpointing) pages — and we serve Hodgkins, Indian Head Park, La Grange Park, and Willow Springs from the same crews.
 
 ## Why Countryside Homeowners Call Emerald
 

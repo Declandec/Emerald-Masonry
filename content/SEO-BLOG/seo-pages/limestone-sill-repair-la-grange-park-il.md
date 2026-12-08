@@ -114,7 +114,7 @@ You get an itemized, exact number after we've actually looked at it. **The on-si
 
 ## Working in La Grange Park
 
-La Grange Park sits in a pocket of the west suburbs — bordered by La Grange, Brookfield, Western Springs, and Riverside — where the housing stock is old enough to have real stone detailing and well-kept enough that homeowners want it preserved rather than stripped off. That's our favorite kind of work. We do the same across the village line in [La Grange](/locations/tuckpointing-lagrange-il), [Western Springs](/locations/tuckpointing-western-springs-il), and [Brookfield](/locations/tuckpointing-brookfield-il).
+La Grange Park sits in a pocket of the west suburbs — bordered by La Grange, Brookfield, Western Springs, and Riverside — where the housing stock is old enough to have real stone detailing and well-kept enough that homeowners want it preserved rather than stripped off. That's our favorite kind of work. We do the same across the village line in [La Grange](/locations/tuckpointing-lagrange-il), [Western Springs](/services/tuckpointing), and [Brookfield](/services/tuckpointing).
 
 Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving La Grange Park, Chicago, and the Chicagoland suburbs led by career masons with decades of hands-on experience in [limestone and sill repair](/services/limestone-sill-repair), [tuckpointing and repointing](/services/tuckpointing), chimney repair, brick repair and replacement, lintel and parapet repair, foundation repair, caulking, sealing, and [historic masonry restoration](/services/historic-masonry-restoration). We work for homeowners, property managers, HOAs, churches, and insurance companies. Free on-site estimates — call **(708) 288-1696**.
 

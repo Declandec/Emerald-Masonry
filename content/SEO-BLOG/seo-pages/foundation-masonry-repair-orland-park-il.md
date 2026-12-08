@@ -109,7 +109,7 @@ The main cost factors are the **type and length of cracks**, how much **block** 
 
 ## Orland Park local context
 
-Orland Park's clay-heavy soils hold water and expand when they freeze, which puts real pressure on foundation walls. Many lots in the newer subdivisions were graded flat, so water pools against the house unless downspouts and grading move it away. The same issues show up in neighboring **Tinley Park** and **Orland Hills**. If the brick above your foundation is also cracking, see our [brick repair in Orland Park](/locations/brick-repair-orland-park-il) page and our [tuckpointing in Orland Park](/locations/tuckpointing-orland-park-il) service.
+Orland Park's clay-heavy soils hold water and expand when they freeze, which puts real pressure on foundation walls. Many lots in the newer subdivisions were graded flat, so water pools against the house unless downspouts and grading move it away. The same issues show up in neighboring **Tinley Park** and **Orland Hills**. If the brick above your foundation is also cracking, see our [brick repair in Orland Park](/locations/brick-repair-orland-park-il) page and our [tuckpointing in Orland Park](/locations/commercial-tuckpointing-orland-park-il) service.
 
 ## Why Orland Park homeowners call Emerald Masonry
 

@@ -105,7 +105,7 @@ Plainfield holds two very different building stocks, and they fail in different 
 
 **The DuPage River corridor** runs through the village, and the lower-lying properties near it carry more ground moisture at the base of the wall.
 
-**Will County freeze-thaw** does the rest. Dozens of freezing crossings each winter, and every one that catches a saturated brick expands the water inside it and takes a little more of the face. The mechanism is explained in [freeze-thaw masonry damage in Chicago](/blog/freeze-thaw-masonry-damage-chicago) and [what causes brick to spall in Illinois](/blog/what-causes-brick-to-spall-illinois).
+**Will County freeze-thaw** does the rest. Dozens of freezing crossings each winter, and every one that catches a saturated brick expands the water inside it and takes a little more of the face. The mechanism is explained in [freeze-thaw masonry damage in Chicago](/blog/chicago-freeze-thaw-vs-national-averages) and [what causes brick to spall in Illinois](/blog/what-causes-brick-to-spall-illinois).
 
 A note on the housing stock: a meaningful share of Plainfield's homes date from the rebuilding that followed the 1990 tornado, which puts a large, consistent cohort of masonry at a similar age and a similar stage of wear.
 
@@ -150,7 +150,7 @@ Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor s
 
 ## Serving Plainfield and Will County
 
-We work throughout 60544 and 60586 — the subdivisions north and south of Route 126, the historic village core along Lockport Street, and the commercial properties along Route 59 — plus neighboring [Shorewood](/locations/brick-replacement-shorewood-il), [Joliet](/locations/tuckpointing-joliet-il), [Romeoville](/locations/cmu-block-repair-romeoville-il) and [Naperville](/locations/masonry-sealing-naperville-il). Plainfield owners often pair brick replacement with [commercial masonry restoration](/locations/commercial-masonry-restoration-plainfield-il) or [tuckpointing](/locations/tuckpointing-plainfield-il).
+We work throughout 60544 and 60586 — the subdivisions north and south of Route 126, the historic village core along Lockport Street, and the commercial properties along Route 59 — plus neighboring [Shorewood](/locations/brick-replacement-shorewood-il), [Joliet](/services/tuckpointing), [Romeoville](/locations/cmu-block-repair-romeoville-il) and [Naperville](/locations/masonry-sealing-naperville-il). Plainfield owners often pair brick replacement with [commercial masonry restoration](/services/commercial-masonry-restoration) or [tuckpointing](/services/tuckpointing).
 
 ## Get a Free Brick Assessment in Plainfield
 

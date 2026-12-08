@@ -163,7 +163,7 @@ The gain is mostly administrative, and it is substantial. One vetting exercise, 
 
 Most association masonry programs start life as a reserve study line. That line is a **planning placeholder** built from an assumed service life and an assumed unit cost — useful for funding, useless for bidding, and frequently off by a wide margin in either direction.
 
-The right sequence is to survey once, get real quantities, and then let the program pricing **update the reserve line** rather than trying to squeeze a scope into the placeholder. [HOA masonry maintenance budgets](/blog/hoa-masonry-maintenance-budgets) covers that conversion, and [how to prioritise masonry repairs on a budget](/blog/how-to-prioritize-masonry-repairs-on-a-budget-chicagoland-il) covers the ranking that drives the phase order.
+The right sequence is to survey once, get real quantities, and then let the program pricing **update the reserve line** rather than trying to squeeze a scope into the placeholder. HOA masonry maintenance budgets covers that conversion, and [how to prioritise masonry repairs on a budget](/blog/how-to-prioritize-masonry-repairs-on-a-budget-chicagoland-il) covers the ranking that drives the phase order.
 
 ## Red flags in a proposed multi-year agreement
 

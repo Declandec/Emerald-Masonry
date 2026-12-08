@@ -206,7 +206,7 @@ The region makes this discipline unusually valuable.
 - [Tuckpointing and repointing](/services/tuckpointing) — where colour, sand and profile matter most
 - [Historic masonry restoration](/services/historic-masonry-restoration) — soft-mortar work and salvage matching
 - [Brick replacement](/services/brick-replacement) — unit match approval
-- Further reading: [mortar colour matching in tuckpointing](/blog/mortar-color-matching-tuckpointing), [mortar joint profiles](/blog/mortar-joint-profiles-concave-v-weathered), and [how to write a masonry scope that gets comparable bids](/blog/how-to-write-masonry-scope-for-bid)
+- Further reading: [mortar colour matching in tuckpointing](/blog/how-to-spot-bad-tuckpointing-job-chicago), [mortar joint profiles](/services/tuckpointing), and [how to write a masonry scope that gets comparable bids](/blog/how-to-write-masonry-scope-for-bid)
 
 ## The short version
 

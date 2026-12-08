@@ -65,7 +65,7 @@ That split is not standard. It genuinely varies building to building, and it is 
 
 **Mortar joints on the weather elevations.** South and west walls run years ahead of north and east on the same building — which is why a sensible plan often treats two elevations now and two later rather than wrapping every building at once.
 
-**Lintels and shelf angles.** The steel above windows, doors and garage openings corrodes, expands, and lifts the masonry it carries. On brick-veneer buildings from the 1970s onward, a continuous **shelf angle** behind the wall does the same thing invisibly. See [brick veneer ties and shelf angles](/blog/brick-veneer-ties-shelf-angles-hidden-steel).
+**Lintels and shelf angles.** The steel above windows, doors and garage openings corrodes, expands, and lifts the masonry it carries. On brick-veneer buildings from the 1970s onward, a continuous **shelf angle** behind the wall does the same thing invisibly. See [brick veneer ties and shelf angles](/blog/solid-masonry-vs-brick-veneer-repair).
 
 **Balcony slab edges and guardrail anchorage.** Overhead, load-bearing on people, and deteriorating from the inside out as embedded steel corrodes. This outranks everything cosmetic. Our guide to [balcony, walkway and guardrail masonry](/blog/balcony-walkway-masonry-condo-multifamily-chicago) goes through the inspection.
 
@@ -108,7 +108,7 @@ Most boards arrive with a reserve study that carries a masonry or tuckpointing l
 
 It is better understood as a **planning placeholder**. Reserve studies generally estimate from building age, square footage, and typical service lives — not from a condition survey of your actual walls. The real scope, and more importantly the real *sequence*, comes from looking at the buildings.
 
-Sometimes the study is high and the work can be staged further out. Sometimes it is low because a lintel condition nobody had catalogued moved a whole elevation up the priority list. Either way, an assessment before the money is committed is worth considerably more than it costs, which is nothing. See [HOA masonry maintenance budgets](/blog/hoa-masonry-maintenance-budgets).
+Sometimes the study is high and the work can be staged further out. Sometimes it is low because a lintel condition nobody had catalogued moved a whole elevation up the priority list. Either way, an assessment before the money is committed is worth considerably more than it costs, which is nothing. See [HOA masonry maintenance budgets](/blog/multi-year-masonry-program-associations-portfolios-il).
 
 ## Materials and technique
 

@@ -130,7 +130,7 @@ Crest Hill sits in Will County with no lake buffer, taking the full regional fre
 
 The city's building mix runs from **post-war residential brick** through the subdivisions to **concrete block and mixed masonry** on the commercial, industrial and institutional properties along the main corridors — which is why the substrate question comes up here more than in a purely residential town.
 
-We work throughout 60403 and also serve neighboring [Joliet](/locations/foundation-masonry-repair-joliet-il), [Lockport](/locations/efflorescence-waterproofing-lockport-il), [Romeoville](/locations/cmu-block-repair-romeoville-il) and [Shorewood](/locations/brick-replacement-shorewood-il). Crest Hill owners frequently pair sealing with [CMU block repair](/locations/cmu-block-repair-crest-hill-il).
+We work throughout 60403 and also serve neighboring [Joliet](/locations/foundation-masonry-repair-joliet-il), [Lockport](/services/waterproofing), [Romeoville](/locations/cmu-block-repair-romeoville-il) and [Shorewood](/locations/brick-replacement-shorewood-il). Crest Hill owners frequently pair sealing with [CMU block repair](/locations/cmu-block-repair-crest-hill-il).
 
 Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential and historic masonry restoration. Free on-site estimates — call (708) 288-1696.
 

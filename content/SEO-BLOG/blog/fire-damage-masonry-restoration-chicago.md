@@ -157,7 +157,7 @@ Lintels, shelf angles, ties and beams. Steel loses strength dramatically at fire
 - **Soot cleaning** extent and the method the substrate requires
 - **Season**, because mortar needs above-freezing conditions to cure and an open wall cannot always wait
 
-Emerald Masonry does not price fire damage over the phone. The on-site assessment is free and written, formatted so it can go straight to an adjuster or a property manager. Our overview of [masonry insurance claims in Illinois](/blog/masonry-insurance-claims-illinois) covers how that documentation is typically used.
+Emerald Masonry does not price fire damage over the phone. The on-site assessment is free and written, formatted so it can go straight to an adjuster or a property manager. Our overview of [masonry insurance claims in Illinois](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim) covers how that documentation is typically used.
 
 ## DIY vs. Hiring a Restoration Mason
 

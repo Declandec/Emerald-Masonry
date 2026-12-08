@@ -78,7 +78,7 @@ Three things go wrong on this stock:
 2. **Joints mortared solid by a prior repair crew** who read a designed gap as a defect. The wall then has no relief at all.
 3. **Sealant long past service life**, so the joint no longer keeps water out even though it still moves.
 
-The result is cracking that returns at the same vertical lines a few years after every repair. Repointing that crack without restoring the joint is buying the same repair again. Our guide to [masonry expansion and movement joints](/blog/masonry-expansion-joints-why-brick-buildings-need-them) covers the mechanism, and [CMU versus brick repair differences](/blog/cmu-vs-brick-repair-differences) covers why block behaves differently from brick.
+The result is cracking that returns at the same vertical lines a few years after every repair. Repointing that crack without restoring the joint is buying the same repair again. Our guide to [masonry expansion and movement joints](/blog/masonry-sealants-silicone-urethane-hybrid-caulk) covers the mechanism, and [CMU versus brick repair differences](/services/brick-repair) covers why block behaves differently from brick.
 
 ## The bottom eight feet
 
@@ -125,7 +125,7 @@ Related reading: [masonry work in occupied buildings](/blog/masonry-work-in-occu
 
 ## Bolingbrook and the Will County corridor
 
-We work the same stock nearby: [CMU block repair in Bolingbrook](/locations/cmu-block-repair-bolingbrook-il), [parapet wall repair in Bolingbrook](/locations/parapet-wall-repair-bolingbrook-il), [lintel replacement in Bolingbrook](/locations/lintel-replacement-bolingbrook-il), [brick repair in Bolingbrook](/locations/brick-repair-bolingbrook-il), [CMU block repair in Romeoville](/locations/cmu-block-repair-romeoville-il) and [commercial masonry restoration in Plainfield](/locations/commercial-masonry-restoration-plainfield-il). Related services: [commercial masonry restoration](/services/commercial-masonry-restoration), [caulking and joint sealant](/services/caulking), [lintel repair](/services/lintel-repair), [parapet wall repair](/services/parapet-wall-repair) and [tuckpointing and repointing](/services/tuckpointing). For owners and managers: [commercial masonry](/commercial) and [property managers](/property-managers).
+We work the same stock nearby: [CMU block repair in Bolingbrook](/locations/cmu-block-repair-bolingbrook-il), [parapet wall repair in Bolingbrook](/locations/parapet-wall-repair-bolingbrook-il), [lintel replacement in Bolingbrook](/locations/lintel-replacement-bolingbrook-il), [brick repair in Bolingbrook](/locations/brick-repair-bolingbrook-il), [CMU block repair in Romeoville](/locations/cmu-block-repair-romeoville-il) and [commercial masonry restoration in Plainfield](/services/commercial-masonry-restoration). Related services: [commercial masonry restoration](/services/commercial-masonry-restoration), [caulking and joint sealant](/services/caulking), [lintel repair](/services/lintel-repair), [parapet wall repair](/services/parapet-wall-repair) and [tuckpointing and repointing](/services/tuckpointing). For owners and managers: [commercial masonry](/commercial) and [property managers](/property-managers).
 
 ## Get a scope that matches how the building is used
 

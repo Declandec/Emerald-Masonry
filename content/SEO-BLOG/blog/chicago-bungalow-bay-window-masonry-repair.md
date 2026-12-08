@@ -66,7 +66,7 @@ The projecting front bay is what makes a Chicago bungalow look like a Chicago bu
 
 > The front bay is a small building stuck to the front of a bigger one. It has its own roof, its own windows, often its own foundation — and its own masonry problems.
 
-This guide is about that early-era bungalow. If your house went up after the Second World War, see our guide to [masonry problems in post-WWII brick bungalows](/blog/post-wwii-brick-bungalows-masonry-problems) instead; the brick, mortar and detailing are different.
+This guide is about that early-era bungalow. If your house went up after the Second World War, see our guide to masonry problems in post-WWII brick bungalows instead; the brick, mortar and detailing are different.
 
 ## How the Chicago bungalow front bay is built
 

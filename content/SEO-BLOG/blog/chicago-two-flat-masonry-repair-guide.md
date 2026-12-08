@@ -115,7 +115,7 @@ This is where we find the most damage. Side walls are tall, plain, built in comm
 - **Spalling brick** with faces flaked off, often worst in the lower courses and near downspouts.
 - **White efflorescence** in bands and patches.
 - **Step cracks** following the joints, especially at window openings.
-- **Bowing or bulging** areas where the outer wythe has separated. That needs prompt attention. Read [why brick walls bow and bulge](/blog/why-brick-walls-bow-and-bulge).
+- **Bowing or bulging** areas where the outer wythe has separated. That needs prompt attention. Read [why brick walls bow and bulge](/blog/when-masonry-needs-a-structural-engineer-il).
 
 Side walls usually need **full tuckpointing** of the worst elevation, plus brick replacement where faces have spalled. Access is the main cost driver. Gangway work often needs narrow staging and sometimes an access agreement with the neighbour.
 
@@ -193,7 +193,7 @@ For general ranges and how pricing is built, see [how much tuckpointing costs in
 
 ## DIY vs hiring a pro on a two-flat
 
-Small jobs, like clearing a gutter or caulking a window perimeter, are fine for an owner. Masonry repair on a two-flat is not. Wall heights mean ladder and staging work two and three storeys up. Mortar on old common brick has to be softer than the brick, and a hardware-store mix is usually too hard. Cutting out joints badly widens them and chips brick edges for good. And a bad repair on a rental building is your liability. Our guide to [why masonry repairs fail](/blog/why-masonry-repairs-fail-contractor-shortcuts) explains what goes wrong.
+Small jobs, like clearing a gutter or caulking a window perimeter, are fine for an owner. Masonry repair on a two-flat is not. Wall heights mean ladder and staging work two and three storeys up. Mortar on old common brick has to be softer than the brick, and a hardware-store mix is usually too hard. Cutting out joints badly widens them and chips brick edges for good. And a bad repair on a rental building is your liability. Our guide to [why masonry repairs fail](/blog/how-to-spot-bad-tuckpointing-job-chicago) explains what goes wrong.
 
 ## Chicago context: why two-flats age the way they do
 

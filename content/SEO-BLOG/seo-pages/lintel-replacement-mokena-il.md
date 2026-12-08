@@ -91,7 +91,7 @@ Mokena is a Will County village with three distinct building stocks, and lintels
 
 **The LaPorte Road, Wolf Road, and 191st Street commercial corridors.** Mid-century and later retail, service, and light-industrial buildings with wide storefront glass, overhead doors, and dock openings — the highest-volume lintel work in the village.
 
-**The subdivisions and multi-family from the 1990s onward.** Brick and stone **veneer over frame**, where the relevant steel is often a **shelf angle** as much as a lintel — a continuous support carrying the veneer, running behind the wall, and corroding out of sight. Our guide to [brick veneer ties and shelf angles](/blog/brick-veneer-ties-shelf-angles-hidden-steel) covers that hidden steel in detail.
+**The subdivisions and multi-family from the 1990s onward.** Brick and stone **veneer over frame**, where the relevant steel is often a **shelf angle** as much as a lintel — a continuous support carrying the veneer, running behind the wall, and corroding out of sight. Our guide to [brick veneer ties and shelf angles](/blog/solid-masonry-vs-brick-veneer-repair) covers that hidden steel in detail.
 
 Will County weather does the rest: dozens of freeze-thaw cycles a season working on steel that has been wet more often than dry for decades.
 
@@ -128,7 +128,7 @@ Emerald Masonry LLC is family-owned, established 2024 and led by career masons w
 
 Related services: [lintel repair and replacement](/services/lintel-repair), [brick repair](/services/brick-repair), [brick replacement](/services/brick-replacement), [tuckpointing and repointing](/services/tuckpointing), and [commercial masonry restoration](/services/commercial-masonry-restoration).
 
-For the commercial-scale version of this work, see [lintel replacement on commercial buildings](/blog/lintel-replacement-commercial-buildings).
+For the commercial-scale version of this work, see [lintel replacement on commercial buildings](/services/lintel-repair).
 
 ## Have the elevation looked at, not just the crack
 

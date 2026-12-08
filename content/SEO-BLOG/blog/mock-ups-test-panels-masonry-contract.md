@@ -89,11 +89,11 @@ And it is **approved in writing** before the crew moves on.
 
 The most common source of dissatisfaction in repointing, and the least recoverable. Mortar is a mix of cement, lime, and sand, and **the sand does most of the colour work.** Change the sand source and the joint changes colour, even with identical cement and lime.
 
-Critically: **wet mortar is always darker than cured mortar.** A panel approved while damp will read noticeably lighter once it cures, and by then it is on the wall. A mock-up that is left to cure and dry before approval is the only reliable way to judge this. Our guide to [mortar colour matching in tuckpointing](/blog/mortar-color-matching-tuckpointing) covers the variables.
+Critically: **wet mortar is always darker than cured mortar.** A panel approved while damp will read noticeably lighter once it cures, and by then it is on the wall. A mock-up that is left to cure and dry before approval is the only reliable way to judge this. Our guide to [mortar colour matching in tuckpointing](/blog/how-to-spot-bad-tuckpointing-job-chicago) covers the variables.
 
 ### 2. Joint profile
 
-A concave joint and a weathered joint are different buildings. The tooling shadow changes how the entire elevation reads from the street, and it is a defining characteristic on historic masonry. A panel makes the choice visible instead of assumed. See [mortar joint profiles: concave versus weathered](/blog/mortar-joint-profiles-concave-v-weathered).
+A concave joint and a weathered joint are different buildings. The tooling shadow changes how the entire elevation reads from the street, and it is a defining characteristic on historic masonry. A panel makes the choice visible instead of assumed. See [mortar joint profiles: concave versus weathered](/services/tuckpointing).
 
 ### 3. Brick or stone match
 
@@ -103,13 +103,13 @@ Matching an existing wall is genuinely hard. Chicagoland brick from the 1920s ha
 
 This is where mock-ups prevent **permanent** damage rather than mere disappointment.
 
-Aggressive cleaning strips the hard, weather-resistant outer skin from brick, terra cotta, and stone, exposing a soft, porous interior that then absorbs water and deteriorates rapidly. That damage does not grow back. Testing the method on a panel — and looking at it a few days later — is how you find out that a proposed approach is too harsh while it is still a few square feet rather than a façade. See [why sandblasting damages brick](/blog/why-sandblasting-damages-brick) and [power washing versus soft washing](/blog/power-washing-vs-soft-washing-brick).
+Aggressive cleaning strips the hard, weather-resistant outer skin from brick, terra cotta, and stone, exposing a soft, porous interior that then absorbs water and deteriorates rapidly. That damage does not grow back. Testing the method on a panel — and looking at it a few days later — is how you find out that a proposed approach is too harsh while it is still a few square feet rather than a façade. See [why sandblasting damages brick](/blog/why-sandblasting-damages-brick) and [power washing versus soft washing](/blog/how-to-clean-brick-without-damaging-it).
 
 ### 5. Preparation depth
 
 The invisible one, and the one that decides whether the repointing lasts.
 
-Mortar joints must be cut back to a depth that lets the new mortar key in — typically a multiple of the joint width. Skim over a shallow, dirty joint and the new pointing sheets off in a few seasons regardless of how good it looks on day one. A mock-up inspected **before it is filled** is the only practical moment an owner can see this. Our post on [why masonry repairs fail](/blog/why-masonry-repairs-fail-contractor-shortcuts) covers what shortcut pointing looks like.
+Mortar joints must be cut back to a depth that lets the new mortar key in — typically a multiple of the joint width. Skim over a shallow, dirty joint and the new pointing sheets off in a few seasons regardless of how good it looks on day one. A mock-up inspected **before it is filled** is the only practical moment an owner can see this. Our post on [why masonry repairs fail](/blog/how-to-spot-bad-tuckpointing-job-chicago) covers what shortcut pointing looks like.
 
 ## Why this matters more on institutional and association work
 
@@ -195,7 +195,7 @@ There is a secondary benefit worth understanding.
 
 Requiring a mock-up in the scope tells every bidder that **the finished appearance will be judged against a standard**. That has a quiet filtering effect: contractors intending to cut joint preparation, use whatever mortar is on the truck, or clean aggressively tend not to be enthusiastic about a panel that will be inspected before they can proceed.
 
-It also normalises the bids. When every bidder is pricing the same requirement, the numbers become more comparable — which is the perennial problem in this trade. Our guides to [writing a masonry scope for bid](/blog/how-to-write-masonry-scope-for-bid) and [why commercial masonry bids vary](/blog/why-commercial-masonry-bids-vary) cover the rest of that exercise.
+It also normalises the bids. When every bidder is pricing the same requirement, the numbers become more comparable — which is the perennial problem in this trade. Our guides to [writing a masonry scope for bid](/blog/how-to-write-masonry-scope-for-bid) and [why commercial masonry bids vary](/blog/how-to-evaluate-masonry-contractor-bid) cover the rest of that exercise.
 
 ## What drives the cost of the work itself
 

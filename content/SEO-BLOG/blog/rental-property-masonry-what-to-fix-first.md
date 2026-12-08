@@ -203,7 +203,7 @@ The masonry itself is specialized, and the failure mode of getting it wrong is e
 
 ## Related Services
 
-Rental and multi-unit work usually spans [parapet wall repair](/services/parapet-wall-repair), [tuckpointing](/services/tuckpointing), [lintel repair](/services/lintel-repair), [brick repair](/services/brick-repair) and [brick replacement](/services/brick-replacement), [chimney repair](/services/chimney-repair), [caulking and joint sealant](/services/caulking) and [commercial masonry restoration](/services/commercial-masonry-restoration). Related reading: [HOA masonry maintenance budgets](/blog/hoa-masonry-maintenance-budgets) and [what a masonry estimate should include](/blog/what-a-masonry-estimate-should-include).
+Rental and multi-unit work usually spans [parapet wall repair](/services/parapet-wall-repair), [tuckpointing](/services/tuckpointing), [lintel repair](/services/lintel-repair), [brick repair](/services/brick-repair) and [brick replacement](/services/brick-replacement), [chimney repair](/services/chimney-repair), [caulking and joint sealant](/services/caulking) and [commercial masonry restoration](/services/commercial-masonry-restoration). Related reading: [HOA masonry maintenance budgets](/blog/multi-year-masonry-program-associations-portfolios-il) and [what a masonry estimate should include](/blog/what-a-masonry-estimate-should-include).
 
 ## The Bottom Line
 

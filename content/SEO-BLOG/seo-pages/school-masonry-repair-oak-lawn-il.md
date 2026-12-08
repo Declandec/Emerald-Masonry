@@ -105,7 +105,7 @@ Elevation area and the true percentage of failed joints and units · lintel and 
 
 ## Serving Oak Lawn and the southwest suburbs
 
-We work on schools, parish buildings and municipal masonry throughout Oak Lawn's 60453 and across Cook, Will and DuPage County. Related scopes on the same campus often include [commercial tuckpointing in Oak Lawn](/locations/commercial-tuckpointing-oak-lawn-il), [lintel repair in Oak Lawn](/locations/lintel-repair-oak-lawn-il), [brick repair in Oak Lawn](/locations/brick-repair-oak-lawn-il) and [masonry sealing in Oak Lawn](/locations/masonry-sealing-oak-lawn-il). We do the same work in Evergreen Park, Chicago Ridge, Burbank and Palos Heights — see our practice for [churches and schools](/churches-schools) and our [commercial masonry work](/commercial).
+We work on schools, parish buildings and municipal masonry throughout Oak Lawn's 60453 and across Cook, Will and DuPage County. Related scopes on the same campus often include [commercial tuckpointing in Oak Lawn](/locations/commercial-tuckpointing-oak-lawn-il), [lintel repair in Oak Lawn](/locations/lintel-repair-oak-lawn-il), [brick repair in Oak Lawn](/locations/brick-repair-oak-lawn-il) and [masonry sealing in Oak Lawn](/services/masonry-sealing). We do the same work in Evergreen Park, Chicago Ridge, Burbank and Palos Heights — see our practice for [churches and schools](/churches-schools) and our [commercial masonry work](/commercial).
 
 ## Why Oak Lawn districts and parishes call Emerald
 

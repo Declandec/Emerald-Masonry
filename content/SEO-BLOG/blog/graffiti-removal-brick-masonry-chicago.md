@@ -135,7 +135,7 @@ For repeat-target walls — alley elevations, viaducts, corridor-facing storefro
 
 **Permanent (non-sacrificial) coatings** are urethane- or fluoropolymer-based and survive repeated cleanings. Advantages: multiple removals without reapplication. Trade-offs: they generally alter appearance more, they are less forgiving to install, and **breathability is the make-or-break specification**.
 
-That last point is not a detail. A masonry wall has to dry outward. Put a non-breathable film on it and the moisture already in the wall — and there always is some — has nowhere to go, which spalls the brick face from behind. It is the same failure that ruins painted masonry, covered in [why painted brick traps moisture](/blog/painted-brick-traps-moisture-masonry-repair-chicagoland-il).
+That last point is not a detail. A masonry wall has to dry outward. Put a non-breathable film on it and the moisture already in the wall — and there always is some — has nowhere to go, which spalls the brick face from behind. It is the same failure that ruins painted masonry, covered in [why painted brick traps moisture](/blog/how-often-should-you-seal-brick).
 
 **Whatever the product, require a test patch.** Coatings change how masonry looks, and finding that out across an entire facade is an expensive way to learn it.
 
@@ -157,7 +157,7 @@ The buildings most often tagged here are also, unhelpfully, the ones least able 
 
 **Storefronts, viaducts and alley elevations** in the older commercial corridors take repeat hits, which is where sacrificial coatings genuinely pay for themselves.
 
-**And the climate does the rest.** A wall whose face has been opened by aggressive cleaning absorbs more water, holds it longer, and goes through dozens of freeze-thaw cycles a season. Spalling that would have taken decades arrives in a few winters — the mechanism laid out in [freeze-thaw masonry damage in Chicago](/blog/freeze-thaw-masonry-damage-chicago).
+**And the climate does the rest.** A wall whose face has been opened by aggressive cleaning absorbs more water, holds it longer, and goes through dozens of freeze-thaw cycles a season. Spalling that would have taken decades arrives in a few winters — the mechanism laid out in [freeze-thaw masonry damage in Chicago](/blog/chicago-freeze-thaw-vs-national-averages).
 
 ## What Drives the Cost
 

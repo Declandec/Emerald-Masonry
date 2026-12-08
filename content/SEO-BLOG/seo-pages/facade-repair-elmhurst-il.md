@@ -79,7 +79,7 @@ The largest single length of sealant on the building, at the most exposed juncti
 
 ### 2. Horizontal cracking at a floor line
 
-A level crack at a consistent height is usually the **shelf angle** corroding and rust-jacking the course above it — not settlement. Rust occupies more volume than the steel it came from, so it lifts masonry. The repair reaches the steel, which means taking courses down. [Brick veneer ties, shelf angles and hidden steel](/blog/brick-veneer-ties-shelf-angles-hidden-steel) covers how to read it.
+A level crack at a consistent height is usually the **shelf angle** corroding and rust-jacking the course above it — not settlement. Rust occupies more volume than the steel it came from, so it lifts masonry. The repair reaches the steel, which means taking courses down. [Brick veneer ties, shelf angles and hidden steel](/blog/solid-masonry-vs-brick-veneer-repair) covers how to read it.
 
 ### 3. Blocked or absent drainage
 
@@ -118,7 +118,7 @@ That means overhead protection over the public walk, staging one elevation at a 
 
 ## Elmhurst and the surrounding towns
 
-We work both halves of this stock across the county: [historic masonry restoration in Elmhurst](/locations/historic-masonry-restoration-elmhurst-il), [tuckpointing in Elmhurst](/locations/tuckpointing-elmhurst-il), [efflorescence and waterproofing in Elmhurst](/locations/efflorescence-waterproofing-elmhurst-il), [chimney repair in Elmhurst](/locations/chimney-repair-elmhurst-il), [commercial masonry restoration in Lombard](/locations/commercial-masonry-restoration-lombard-il) and [parapet wall repair in Wood Dale](/locations/parapet-wall-repair-wood-dale-il). Related services: [commercial masonry restoration](/services/commercial-masonry-restoration), [caulking and joint sealant](/services/caulking), [tuckpointing and repointing](/services/tuckpointing), [brick replacement](/services/brick-replacement) and [masonry sealing](/services/masonry-sealing). For owners and managers: [commercial masonry](/commercial), [property managers](/property-managers) and [HOA and condo associations](/hoa-condo-associations).
+We work both halves of this stock across the county: [historic masonry restoration in Elmhurst](/locations/historic-masonry-restoration-elmhurst-il), [tuckpointing in Elmhurst](/services/tuckpointing), [efflorescence and waterproofing in Elmhurst](/locations/efflorescence-waterproofing-elmhurst-il), [chimney repair in Elmhurst](/locations/chimney-repair-elmhurst-il), [commercial masonry restoration in Lombard](/locations/commercial-masonry-restoration-lombard-il) and [parapet wall repair in Wood Dale](/services/parapet-wall-repair). Related services: [commercial masonry restoration](/services/commercial-masonry-restoration), [caulking and joint sealant](/services/caulking), [tuckpointing and repointing](/services/tuckpointing), [brick replacement](/services/brick-replacement) and [masonry sealing](/services/masonry-sealing). For owners and managers: [commercial masonry](/commercial), [property managers](/property-managers) and [HOA and condo associations](/hoa-condo-associations).
 
 ## Establish the wall type first
 

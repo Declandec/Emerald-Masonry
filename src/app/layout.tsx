@@ -16,10 +16,13 @@ const uncialAntiqua = Uncial_Antiqua({
 });
 
 export const metadata: Metadata = {
-  title: "Emerald Masonry LLC | Commercial Masonry Chicagoland",
+  title: "Emerald Masonry LLC | Tuckpointing & Masonry Repair Chicagoland",
   description:
-    "Commercial masonry contractor serving Chicagoland. Tuckpointing, façade and parapet restoration, lintel replacement, and structural brick repair for property managers, HOAs, churches, schools, general contractors, and insurance carriers. Family-owned, established 2024, led by career masons. Licensed, bonded & insured. Call (708) 288-1696.",
+    "Tuckpointing, chimney repair and brick restoration for Chicagoland homes and commercial buildings. Family-owned, led by career masons. Licensed, bonded & insured. Free estimates: (708) 288-1696.",
   keywords: [
+    "masonry contractor Chicago suburbs",
+    "chimney repair Chicagoland",
+    "residential tuckpointing Chicago",
     "commercial masonry contractor Chicago",
     "tuckpointing Chicago IL",
     "insurance restoration masonry Chicago",
@@ -47,9 +50,9 @@ export const metadata: Metadata = {
     canonical: "https://emeraldmasonryil.com",
   },
   openGraph: {
-    title: "Emerald Masonry LLC | Commercial Masonry Chicagoland",
+    title: "Emerald Masonry LLC | Tuckpointing & Masonry Repair Chicagoland",
     description:
-      "Commercial masonry restoration across Chicagoland — tuckpointing, façade and parapet repair, lintel replacement, and structural brick work for property managers, HOAs, churches, schools, and insurance carriers.",
+      "Tuckpointing, chimney repair and brick restoration across Chicagoland — for homeowners, property managers, HOAs, churches and schools. Family-owned, licensed, bonded & insured.",
     type: "website",
     locale: "en_US",
     url: "https://emeraldmasonryil.com",

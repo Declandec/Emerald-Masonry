@@ -125,7 +125,7 @@ We do not quote by the square foot sight unseen. Free on-site estimate, written 
 
 We work throughout 60491 — the subdivisions off 143rd and 151st, the large-lot properties along Bell and Parker Road, the older homes on the historic corridors, and the churches and commercial properties on the main routes.
 
-We also serve neighboring [Lockport](/locations/foundation-masonry-repair-lockport-il), [Orland Park](/locations/tuckpointing-orland-park-il), [Mokena](/locations/masonry-restoration-mokena-il) and [New Lenox](/locations/chimney-repair-new-lenox-il). Homer Glen owners frequently pair repointing with [chimney repair](/locations/chimney-repair-homer-glen-il), [lintel repair](/locations/lintel-repair-homer-glen-il) or [foundation masonry repair](/locations/foundation-masonry-repair-homer-glen-il).
+We also serve neighboring [Lockport](/locations/foundation-masonry-repair-lockport-il), [Orland Park](/locations/commercial-tuckpointing-orland-park-il), [Mokena](/locations/masonry-restoration-mokena-il) and [New Lenox](/locations/chimney-repair-new-lenox-il). Homer Glen owners frequently pair repointing with [chimney repair](/locations/chimney-repair-homer-glen-il), [lintel repair](/locations/lintel-repair-homer-glen-il) or [foundation masonry repair](/locations/foundation-masonry-repair-homer-glen-il).
 
 Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential and historic masonry restoration. Free on-site estimates — call (708) 288-1696.
 

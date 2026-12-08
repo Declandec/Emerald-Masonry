@@ -126,7 +126,7 @@ We provide free written assessments and can phase work by elevation so an owner 
 
 Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential, and historic masonry restoration. Free on-site estimates — call **(708) 288-1696**.
 
-We work throughout Blue Island and neighbouring [Alsip](/locations/commercial-masonry-alsip-il), [Midlothian](/locations/tuckpointing-midlothian-il), [Oak Forest](/locations/chimney-repair-oak-forest-il) and [Evergreen Park](/locations/brick-repair-evergreen-park-il), for property managers, building owners, HOAs, churches and insurance companies. $5,000 project minimum.
+We work throughout Blue Island and neighbouring [Alsip](/services/commercial), [Midlothian](/locations/tuckpointing-midlothian-il), [Oak Forest](/locations/chimney-repair-oak-forest-il) and [Evergreen Park](/locations/brick-repair-evergreen-park-il), for property managers, building owners, HOAs, churches and insurance companies. $5,000 project minimum.
 
 ## Get a Free Blue Island Parapet Assessment
 

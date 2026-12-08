@@ -93,7 +93,7 @@ The tuck-under garage is the defining feature of the type, and it means a **long
 | Interior walls | Drywall on wood studs | Plaster directly on masonry or furring |
 | Era | Mostly 1950s onward | Mostly pre-1950 |
 
-Knowing which you have changes what the right repair is — see our guide to [post-WWII brick bungalow masonry problems](/blog/post-wwii-brick-bungalows-masonry-problems) for the solid-wall version of this story.
+Knowing which you have changes what the right repair is — see our guide to [post-WWII brick bungalow masonry problems](/blog/chicago-bungalow-bay-window-masonry-repair) for the solid-wall version of this story.
 
 ## The most common raised ranch and split-level masonry problems
 
@@ -119,7 +119,7 @@ Moisture and minor cracking are masonry work; movement needs an engineer first. 
 
 ### 4. Settling front stoops, steps and planter boxes
 
-Raised ranches typically have a **brick or concrete stoop with brick-faced steps** and often a **brick planter box** beside the entry. Stoops built on shallow footings or backfill settle away from the house, crack at the joint with the foundation and channel water toward it. Planters are worse: they are a box of wet soil held by a single wythe of brick, so they spall, crack and push outward from freeze-thaw. We compare the options in [brick steps and stoops: repair vs rebuild](/blog/brick-steps-stoops-repair-vs-rebuild).
+Raised ranches typically have a **brick or concrete stoop with brick-faced steps** and often a **brick planter box** beside the entry. Stoops built on shallow footings or backfill settle away from the house, crack at the joint with the foundation and channel water toward it. Planters are worse: they are a box of wet soil held by a single wythe of brick, so they spall, crack and push outward from freeze-thaw. We compare the options in [brick steps and stoops: repair vs rebuild](/blog/brick-patios-walkways-driveways-flatwork-repair).
 
 ### 5. Brick-to-siding and brick-to-roof transitions
 

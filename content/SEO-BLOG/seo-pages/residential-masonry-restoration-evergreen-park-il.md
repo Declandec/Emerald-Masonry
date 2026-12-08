@@ -91,7 +91,7 @@ Most Evergreen Park homeowners are quoted a whole-house number and reasonably de
 | Last | Cosmetic matching and cleaning | Do it once the wall is sound |
 | Only after the above | Breathable sealing | Sealing a leaking wall traps the water in |
 
-[How to prioritise masonry repairs on a budget](/blog/how-to-prioritize-masonry-repairs-on-a-budget-chicagoland-il) covers the reasoning, and [what to expect on a residential masonry repair project](/blog/what-to-expect-residential-masonry-repair-project) covers how the work actually runs at your house.
+[How to prioritise masonry repairs on a budget](/blog/how-to-prioritize-masonry-repairs-on-a-budget-chicagoland-il) covers the reasoning, and [what to expect on a residential masonry repair project](/blog/how-long-do-masonry-repairs-take-timelines) covers how the work actually runs at your house.
 
 ## Mortar, matching and the thing to insist on
 
@@ -107,7 +107,7 @@ At your house that means walking all four elevations, probing joints rather than
 
 ## Evergreen Park and nearby
 
-We work the same post-war stock across the area: [brick repair in Evergreen Park](/locations/brick-repair-evergreen-park-il), [chimney repair in Evergreen Park](/locations/chimney-repair-evergreen-park-il), [lintel repair in Evergreen Park](/locations/lintel-repair-evergreen-park-il), [residential masonry restoration in Beverly](/locations/residential-masonry-restoration-beverly-chicago-il), [residential masonry restoration in Oak Forest](/locations/residential-masonry-restoration-oak-forest-il) and [tuckpointing in Oak Lawn](/locations/tuckpointing-oak-lawn-il). Related services: [residential masonry restoration](/services/residential-masonry-restoration), [tuckpointing and repointing](/services/tuckpointing), [limestone and sill repair](/services/limestone-sill-repair), [lintel repair](/services/lintel-repair), [chimney repair](/services/chimney-repair) and [brick replacement](/services/brick-replacement). Our guide to [post-war brick bungalow masonry problems](/blog/post-wwii-brick-bungalows-masonry-problems) is written for exactly this house.
+We work the same post-war stock across the area: [brick repair in Evergreen Park](/locations/brick-repair-evergreen-park-il), [chimney repair in Evergreen Park](/locations/chimney-repair-evergreen-park-il), [lintel repair in Evergreen Park](/locations/lintel-repair-evergreen-park-il), [residential masonry restoration in Beverly](/locations/residential-masonry-restoration-beverly-chicago-il), [residential masonry restoration in Oak Forest](/locations/residential-masonry-restoration-oak-forest-il) and [tuckpointing in Oak Lawn](/locations/tuckpointing-oak-lawn-il). Related services: [residential masonry restoration](/services/residential-masonry-restoration), [tuckpointing and repointing](/services/tuckpointing), [limestone and sill repair](/services/limestone-sill-repair), [lintel repair](/services/lintel-repair), [chimney repair](/services/chimney-repair) and [brick replacement](/services/brick-replacement). Our guide to [post-war brick bungalow masonry problems](/blog/chicago-bungalow-bay-window-masonry-repair) is written for exactly this house.
 
 ## A ranked list, not a sales pitch
 

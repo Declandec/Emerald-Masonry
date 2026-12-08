@@ -146,7 +146,7 @@ Mark the ends of the crack with a pencil and the date. Check it in March. If it 
 
 ### Sealing
 
-A breathable penetrating water repellent can be a sensible measure on a sound wall — but **never over open joints or wet brick**. Sealing a damaged wall before winter traps water inside it and makes freeze-thaw worse. Repair first, seal second, and usually in spring. [How often should you seal brick](/blog/how-often-should-you-seal-brick) and [breathable vs. film-forming sealers](/blog/breathable-vs-film-forming-brick-sealers) explain the products.
+A breathable penetrating water repellent can be a sensible measure on a sound wall — but **never over open joints or wet brick**. Sealing a damaged wall before winter traps water inside it and makes freeze-thaw worse. Repair first, seal second, and usually in spring. [How often should you seal brick](/blog/how-often-should-you-seal-brick) and [breathable vs. film-forming sealers](/blog/how-often-should-you-seal-brick) explain the products.
 
 ## The temperature rule for fall masonry work
 
@@ -201,7 +201,7 @@ The cheapest outcome is almost always the one where water is stopped before the 
 
 There are pre-winter tasks a homeowner should do: clean gutters, extend downspouts, clear leaves from window wells and against foundations, and look at the chimney from the street with binoculars.
 
-Roof-level chimney work, resetting loose brick and repointing are not good DIY tasks. The mortar has to be matched in strength and colour to the existing wall, the joints have to be raked to proper depth, and the work happens at height. A hardware-store mix of the wrong strength can spall the brick around it within a few winters — see [why masonry repairs fail](/blog/why-masonry-repairs-fail-contractor-shortcuts).
+Roof-level chimney work, resetting loose brick and repointing are not good DIY tasks. The mortar has to be matched in strength and colour to the existing wall, the joints have to be raked to proper depth, and the work happens at height. A hardware-store mix of the wrong strength can spall the brick around it within a few winters — see [why masonry repairs fail](/blog/how-to-spot-bad-tuckpointing-job-chicago).
 
 ## The Chicagoland context
 
@@ -212,7 +212,7 @@ Chicagoland's housing stock makes the fall triage more urgent than in most of th
 - **Every fall:** look at the chimney crown, cap and flashing; clean gutters; check for loose brick above entries.
 - **Every spring:** walk the exterior for new spalling, cracks and efflorescence after the freeze-thaw season.
 - **Every few years:** a professional masonry inspection, especially on older homes.
-- **After severe storms:** see our [post-storm masonry inspection checklist](/blog/post-storm-masonry-inspection-checklist).
+- **After severe storms:** see our [post-storm masonry inspection checklist](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim).
 
 ## Related services
 

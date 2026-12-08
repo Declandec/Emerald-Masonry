@@ -67,7 +67,7 @@ Emerald Masonry LLC is a family-owned commercial masonry contractor serving Chic
 
 Masonry emergencies in Chicagoland are not random. They cluster.
 
-**Parapet and coping material.** The most exposed masonry on any flat-roofed building, weathered on three surfaces with no heated space behind it, standing directly over sidewalks and entries. This is the most common source of falling material. See [parapet wall failure signs](/blog/parapet-wall-failure-signs-commercial-buildings).
+**Parapet and coping material.** The most exposed masonry on any flat-roofed building, weathered on three surfaces with no heated space behind it, standing directly over sidewalks and entries. This is the most common source of falling material. See [parapet wall failure signs](/services/parapet-wall-repair).
 
 **Brick above an opening.** A corroded lintel expands, lifts the masonry it carries, and eventually a displaced unit lets go — over a door people use every day.
 

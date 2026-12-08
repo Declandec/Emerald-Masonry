@@ -148,7 +148,7 @@ Once the venting question is settled, the masonry repair follows a standard sequ
 | **Cap** | Metal cap sized to the flue | Keeps rain, snow and animals out |
 | **Sealer** | Breathable water repellent only where appropriate | A film sealer traps moisture in a chimney that's already wet inside |
 
-See [chimney crown vs chimney cap](/blog/chimney-crown-vs-chimney-cap) and [breathable vs film-forming brick sealers](/blog/breathable-vs-film-forming-brick-sealers).
+See [chimney crown vs chimney cap](/blog/chimney-crown-vs-chimney-cap) and [breathable vs film-forming brick sealers](/blog/how-often-should-you-seal-brick).
 
 ## What drives the cost of chimney repair
 
@@ -194,7 +194,7 @@ If your house fits that pattern and your chimney has started to change, it's wor
 - [Tuckpointing](/services/tuckpointing) — repointing failing mortar joints
 - [Brick replacement](/services/brick-replacement) — replacing spalled and broken brick
 - [Masonry sealing](/services/masonry-sealing) — breathable water repellents where they help
-- [Signs of chimney damage](/blog/signs-of-chimney-damage-chicago) — a checklist for homeowners
+- [Signs of chimney damage](/blog/why-the-top-of-your-chimney-fails-first) — a checklist for homeowners
 
 ## The bottom line
 

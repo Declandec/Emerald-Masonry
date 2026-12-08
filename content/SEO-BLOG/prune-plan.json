@@ -1,121 +1,8 @@
 {
   "generated": "2026-10-03",
   "source": "Google Search Console, Performance > Pages, last 3 months (Web), pulled 2026-10-03",
-  "rule": "Pages published 90+ days ago with ZERO impressions in the last 3 months are noindexed (follow kept). They stay live and linked; nothing is deleted. Re-check monthly: if a noindexed page is upgraded or a matching query appears, remove it from this list. SEO skill must not recreate these slugs.",
-  "noindex": [
-    "/blog/breathable-vs-film-forming-brick-sealers",
-    "/blog/brick-foundation-vs-block-foundation-masonry-repair",
-    "/blog/brick-retaining-garden-wall-failure-signs",
-    "/blog/brick-steps-stoops-repair-vs-rebuild",
-    "/blog/brick-veneer-ties-shelf-angles-hidden-steel",
-    "/blog/choosing-masonry-contractor-older-brick-home",
-    "/blog/church-tuckpointing-chicago-example",
-    "/blog/cmu-vs-brick-repair-differences",
-    "/blog/concrete-vs-masonry-difference-who-fixes-what-chicagoland-il",
-    "/blog/coping-roofline-masonry-leaks",
-    "/blog/efflorescence-spalling-staining-brick-diagnosis",
-    "/blog/failing-brick-retaining-walls-planters-chicago",
-    "/blog/freeze-thaw-masonry-damage-chicago",
-    "/blog/garage-shed-detached-masonry-repair-chicago",
-    "/blog/glass-block-window-masonry-leaks-repair",
-    "/blog/hairline-vs-structural-cracks-brick",
-    "/blog/historic-masonry-preservation-what-makes-it-different",
-    "/blog/hoa-masonry-maintenance-budgets",
-    "/blog/how-masonry-condition-affects-home-resale-value-chicagoland-il",
-    "/blog/how-to-read-masonry-assessment-report",
-    "/blog/lintel-replacement-commercial-buildings",
-    "/blog/masonry-expansion-joints-why-brick-buildings-need-them",
-    "/blog/masonry-insurance-claims-illinois",
-    "/blog/masonry-maintenance-multi-family-buildings",
-    "/blog/masonry-repair-permits-chicago-suburbs",
-    "/blog/mortar-color-matching-tuckpointing",
-    "/blog/mortar-joint-profiles-concave-v-weathered",
-    "/blog/painted-brick-traps-moisture-masonry-repair-chicagoland-il",
-    "/blog/parapet-wall-failure-signs-commercial-buildings",
-    "/blog/post-storm-masonry-inspection-checklist",
-    "/blog/post-wwii-brick-bungalows-masonry-problems",
-    "/blog/power-washing-vs-soft-washing-brick",
-    "/blog/scaffolding-vs-lifts-commercial-masonry",
-    "/blog/seasonal-masonry-maintenance-calendar-illinois",
-    "/blog/signs-commercial-building-needs-tuckpointing",
-    "/blog/signs-of-chimney-damage-chicago",
-    "/blog/spring-rain-saturated-soil-masonry-foundation-cracks",
-    "/blog/stone-greystone-foundation-repair-chicago-il",
-    "/blog/trees-roots-masonry-foundation-chimney-damage",
-    "/blog/tuckpointing-church-institutional-masonry",
-    "/blog/tuckpointing-frequency-guide-illinois",
-    "/blog/tuckpointing-vs-caulking-masonry",
-    "/blog/ulta-beauty-block-repair-merrillville",
-    "/blog/waterproofing-after-tuckpointing",
-    "/blog/what-a-masonry-warranty-should-cover",
-    "/blog/what-repointing-actually-means",
-    "/blog/what-to-expect-residential-masonry-repair-project",
-    "/blog/when-tuckpointing-is-not-enough",
-    "/blog/why-brick-walls-bow-and-bulge",
-    "/blog/why-commercial-masonry-bids-vary",
-    "/blog/why-limestone-sills-and-lintels-fail-restoration",
-    "/blog/why-masonry-repairs-fail-contractor-shortcuts",
-    "/blog/why-north-facing-brick-deteriorate-faster",
-    "/locations/brick-repair-hanover-park-il",
-    "/locations/brick-repair-lemont-il",
-    "/locations/brick-repair-westchester-il",
-    "/locations/caulking-carol-stream-il",
-    "/locations/chimney-rebuild-vs-chimney-repair",
-    "/locations/chimney-repair-crestwood-il",
-    "/locations/chimney-repair-villa-park-il",
-    "/locations/chimney-repair-west-chicago-il",
-    "/locations/chimney-repair-wheaton-il",
-    "/locations/commercial-masonry-alsip-il",
-    "/locations/commercial-masonry-channahon-il",
-    "/locations/commercial-masonry-harvey-il",
-    "/locations/commercial-masonry-lockport-il",
-    "/locations/commercial-masonry-restoration-plainfield-il",
-    "/locations/commercial-masonry-tinley-park-il",
-    "/locations/do-you-need-waterproofing-after-tuckpointing",
-    "/locations/efflorescence-waterproofing-burr-ridge-il",
-    "/locations/efflorescence-waterproofing-glendale-heights-il",
-    "/locations/efflorescence-waterproofing-lockport-il",
-    "/locations/efflorescence-waterproofing-palos-hills-il",
-    "/locations/foundation-masonry-repair-minooka-il",
-    "/locations/limestone-sill-repair-oak-park-il",
-    "/locations/lintel-repair-batavia-il",
-    "/locations/lintel-repair-berwyn-il",
-    "/locations/masonry-repair-vs-full-restoration",
-    "/locations/masonry-restoration-tinley-park-il",
-    "/locations/masonry-restoration-yorkville-il",
-    "/locations/masonry-sealing-oak-lawn-il",
-    "/locations/masonry-sealing-wilmington-il",
-    "/locations/parapet-wall-repair-elgin-il",
-    "/locations/parapet-wall-repair-naperville-il",
-    "/locations/parapet-wall-repair-wood-dale-il",
-    "/locations/professional-mason-vs-handyman-masonry",
-    "/locations/tuckpointing-beverly-chicago-il",
-    "/locations/tuckpointing-bridgeview-il",
-    "/locations/tuckpointing-brookfield-il",
-    "/locations/tuckpointing-cicero-il",
-    "/locations/tuckpointing-clarendon-hills-il",
-    "/locations/tuckpointing-contractor-frankfort-il",
-    "/locations/tuckpointing-elgin-il",
-    "/locations/tuckpointing-elmhurst-il",
-    "/locations/tuckpointing-glen-ellyn-il",
-    "/locations/tuckpointing-hickory-hills-il",
-    "/locations/tuckpointing-joliet-il",
-    "/locations/tuckpointing-justice-il",
-    "/locations/tuckpointing-lemont-il",
-    "/locations/tuckpointing-manhattan-il",
-    "/locations/tuckpointing-mount-greenwood-chicago-il",
-    "/locations/tuckpointing-orland-park-il",
-    "/locations/tuckpointing-palos-heights-il",
-    "/locations/tuckpointing-plainfield-il",
-    "/locations/tuckpointing-shorewood-il",
-    "/locations/tuckpointing-tinley-park-il",
-    "/locations/tuckpointing-vs-brick-replacement",
-    "/locations/tuckpointing-western-springs-il",
-    "/locations/tuckpointing-willowbrook-il",
-    "/locations/what-professional-masonry-estimate-should-include",
-    "/locations/when-masonry-repair-becomes-urgent",
-    "/locations/why-choose-emerald-masonry"
-  ],
+  "rule": "Pages published 90+ days ago with ZERO impressions in the last 3 months are noindexed (follow kept). They stay live and linked; nothing is deleted. Re-check monthly: if a noindexed page is upgraded or a matching query appears, remove it from this list. SEO skill must not recreate these slugs. Pages in 'merged' were 301-redirected (content/SEO-BLOG/redirects.json) and their .md moved to content/SEO-BLOG/_merged/; never recreate them.",
+  "noindex": [],
   "watch": [
     "/blog/basement-water-foundation-masonry-or-drainage",
     "/blog/brick-bonds-patterns-repair-matching",
@@ -158,5 +45,567 @@
   "stats": {
     "pagesWithImpressions": 168,
     "tooNew": 159
-  }
+  },
+  "merged": [
+    {
+      "path": "/blog/breathable-vs-film-forming-brick-sealers",
+      "target": "/blog/how-often-should-you-seal-brick",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/brick-foundation-vs-block-foundation-masonry-repair",
+      "target": "/services/foundation-masonry-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/brick-retaining-garden-wall-failure-signs",
+      "target": "/services/brick-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/brick-steps-stoops-repair-vs-rebuild",
+      "target": "/blog/brick-patios-walkways-driveways-flatwork-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/brick-veneer-ties-shelf-angles-hidden-steel",
+      "target": "/blog/solid-masonry-vs-brick-veneer-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/choosing-masonry-contractor-older-brick-home",
+      "target": "/blog/restoration-mason-vs-new-construction-mason",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/church-tuckpointing-chicago-example",
+      "target": "/locations/church-masonry-restoration-chicago-il",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/cmu-vs-brick-repair-differences",
+      "target": "/services/brick-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/concrete-vs-masonry-difference-who-fixes-what-chicagoland-il",
+      "target": "/blog/brick-patios-walkways-driveways-flatwork-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/coping-roofline-masonry-leaks",
+      "target": "/blog/masonry-vs-roofing-sequencing-parapet-coping-membrane-il",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/efflorescence-spalling-staining-brick-diagnosis",
+      "target": "/blog/why-efflorescence-keeps-coming-back",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/failing-brick-retaining-walls-planters-chicago",
+      "target": "/services/brick-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/freeze-thaw-masonry-damage-chicago",
+      "target": "/blog/chicago-freeze-thaw-vs-national-averages",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/garage-shed-detached-masonry-repair-chicago",
+      "target": "/services/brick-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/glass-block-window-masonry-leaks-repair",
+      "target": "/blog/water-coming-through-brick-wall-causes",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/hairline-vs-structural-cracks-brick",
+      "target": "/blog/step-cracks-in-brick-walls-chicago",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/historic-masonry-preservation-what-makes-it-different",
+      "target": "/services/historic-masonry-restoration",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/hoa-masonry-maintenance-budgets",
+      "target": "/blog/multi-year-masonry-program-associations-portfolios-il",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/how-masonry-condition-affects-home-resale-value-chicagoland-il",
+      "target": "/blog/selling-a-house-masonry-repairs-worth-doing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/how-to-read-masonry-assessment-report",
+      "target": "/blog/how-to-read-masonry-scope-of-work",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/lintel-replacement-commercial-buildings",
+      "target": "/services/lintel-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/masonry-expansion-joints-why-brick-buildings-need-them",
+      "target": "/blog/masonry-sealants-silicone-urethane-hybrid-caulk",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/masonry-insurance-claims-illinois",
+      "target": "/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/masonry-maintenance-multi-family-buildings",
+      "target": "/blog/courtyard-apartment-building-masonry-repair-chicago-il",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/masonry-repair-permits-chicago-suburbs",
+      "target": "/blog/how-long-do-masonry-repairs-take-timelines",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/mortar-color-matching-tuckpointing",
+      "target": "/blog/how-to-spot-bad-tuckpointing-job-chicago",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/mortar-joint-profiles-concave-v-weathered",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/painted-brick-traps-moisture-masonry-repair-chicagoland-il",
+      "target": "/blog/how-often-should-you-seal-brick",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/parapet-wall-failure-signs-commercial-buildings",
+      "target": "/services/parapet-wall-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/post-storm-masonry-inspection-checklist",
+      "target": "/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/post-wwii-brick-bungalows-masonry-problems",
+      "target": "/blog/chicago-bungalow-bay-window-masonry-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/power-washing-vs-soft-washing-brick",
+      "target": "/blog/how-to-clean-brick-without-damaging-it",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/scaffolding-vs-lifts-commercial-masonry",
+      "target": "/blog/access-agreements-scaffolding-neighboring-property-masonry",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/seasonal-masonry-maintenance-calendar-illinois",
+      "target": "/blog/masonry-repairs-before-winter-what-cant-wait-illinois",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/signs-commercial-building-needs-tuckpointing",
+      "target": "/blog/mortar-joint-failure-property-managers",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/signs-of-chimney-damage-chicago",
+      "target": "/blog/why-the-top-of-your-chimney-fails-first",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/spring-rain-saturated-soil-masonry-foundation-cracks",
+      "target": "/blog/basement-water-foundation-masonry-or-drainage",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/stone-greystone-foundation-repair-chicago-il",
+      "target": "/blog/greystone-facade-restoration-chicago",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/trees-roots-masonry-foundation-chimney-damage",
+      "target": "/blog/does-ivy-damage-brick-masonry",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/tuckpointing-church-institutional-masonry",
+      "target": "/blog/church-steeple-bell-tower-masonry-restoration",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/tuckpointing-frequency-guide-illinois",
+      "target": "/blog/how-long-does-tuckpointing-last",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/tuckpointing-vs-caulking-masonry",
+      "target": "/blog/masonry-sealants-silicone-urethane-hybrid-caulk",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/ulta-beauty-block-repair-merrillville",
+      "target": "/blog/strip-center-shopping-plaza-masonry-repair-chicagoland-il",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/waterproofing-after-tuckpointing",
+      "target": "/blog/how-often-should-you-seal-brick",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/what-a-masonry-warranty-should-cover",
+      "target": "/blog/what-a-masonry-estimate-should-include",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/what-repointing-actually-means",
+      "target": "/blog/spot-repointing-vs-full-tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/what-to-expect-residential-masonry-repair-project",
+      "target": "/blog/how-long-do-masonry-repairs-take-timelines",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/when-tuckpointing-is-not-enough",
+      "target": "/blog/what-happens-if-you-wait-too-long-to-tuckpoint",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/why-brick-walls-bow-and-bulge",
+      "target": "/blog/when-masonry-needs-a-structural-engineer-il",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/why-commercial-masonry-bids-vary",
+      "target": "/blog/how-to-evaluate-masonry-contractor-bid",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/why-limestone-sills-and-lintels-fail-restoration",
+      "target": "/services/limestone-sill-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/why-masonry-repairs-fail-contractor-shortcuts",
+      "target": "/blog/how-to-spot-bad-tuckpointing-job-chicago",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/blog/why-north-facing-brick-deteriorate-faster",
+      "target": "/blog/why-houses-on-same-block-age-differently-masonry",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/brick-repair-hanover-park-il",
+      "target": "/services/brick-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/brick-repair-lemont-il",
+      "target": "/services/brick-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/brick-repair-westchester-il",
+      "target": "/services/brick-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/caulking-carol-stream-il",
+      "target": "/services/caulking",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/chimney-rebuild-vs-chimney-repair",
+      "target": "/blog/should-i-remove-my-chimney-instead-of-repairing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/chimney-repair-crestwood-il",
+      "target": "/services/chimney-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/chimney-repair-villa-park-il",
+      "target": "/services/chimney-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/chimney-repair-west-chicago-il",
+      "target": "/services/chimney-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/chimney-repair-wheaton-il",
+      "target": "/services/chimney-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/commercial-masonry-alsip-il",
+      "target": "/services/commercial",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/commercial-masonry-channahon-il",
+      "target": "/services/commercial",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/commercial-masonry-harvey-il",
+      "target": "/services/commercial",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/commercial-masonry-lockport-il",
+      "target": "/services/commercial",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/commercial-masonry-restoration-plainfield-il",
+      "target": "/services/commercial-masonry-restoration",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/commercial-masonry-tinley-park-il",
+      "target": "/services/commercial",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/do-you-need-waterproofing-after-tuckpointing",
+      "target": "/blog/how-often-should-you-seal-brick",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/efflorescence-waterproofing-burr-ridge-il",
+      "target": "/services/waterproofing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/efflorescence-waterproofing-glendale-heights-il",
+      "target": "/services/waterproofing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/efflorescence-waterproofing-lockport-il",
+      "target": "/services/waterproofing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/efflorescence-waterproofing-palos-hills-il",
+      "target": "/services/waterproofing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/foundation-masonry-repair-minooka-il",
+      "target": "/services/foundation-masonry-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/limestone-sill-repair-oak-park-il",
+      "target": "/services/limestone-sill-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/lintel-repair-batavia-il",
+      "target": "/services/lintel-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/lintel-repair-berwyn-il",
+      "target": "/services/lintel-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/masonry-repair-vs-full-restoration",
+      "target": "/services/masonry-restoration",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/masonry-restoration-tinley-park-il",
+      "target": "/services/masonry-restoration",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/masonry-restoration-yorkville-il",
+      "target": "/services/masonry-restoration",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/masonry-sealing-oak-lawn-il",
+      "target": "/services/masonry-sealing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/masonry-sealing-wilmington-il",
+      "target": "/services/masonry-sealing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/parapet-wall-repair-elgin-il",
+      "target": "/services/parapet-wall-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/parapet-wall-repair-naperville-il",
+      "target": "/services/parapet-wall-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/parapet-wall-repair-wood-dale-il",
+      "target": "/services/parapet-wall-repair",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/professional-mason-vs-handyman-masonry",
+      "target": "/blog/restoration-mason-vs-new-construction-mason",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-beverly-chicago-il",
+      "target": "/locations/tuckpointing-chicago-il",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-bridgeview-il",
+      "target": "/locations/commercial-tuckpointing-bridgeview-il",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-brookfield-il",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-cicero-il",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-clarendon-hills-il",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-contractor-frankfort-il",
+      "target": "/locations/tuckpointing-frankfort-il",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-elgin-il",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-elmhurst-il",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-glen-ellyn-il",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-hickory-hills-il",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-joliet-il",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-justice-il",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-lemont-il",
+      "target": "/locations/commercial-tuckpointing-lemont-il",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-manhattan-il",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-mount-greenwood-chicago-il",
+      "target": "/locations/tuckpointing-chicago-il",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-orland-park-il",
+      "target": "/locations/commercial-tuckpointing-orland-park-il",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-palos-heights-il",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-plainfield-il",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-shorewood-il",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-tinley-park-il",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-vs-brick-replacement",
+      "target": "/services/brick-replacement",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-western-springs-il",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/tuckpointing-willowbrook-il",
+      "target": "/services/tuckpointing",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/what-professional-masonry-estimate-should-include",
+      "target": "/blog/what-a-masonry-estimate-should-include",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/when-masonry-repair-becomes-urgent",
+      "target": "/blog/how-to-prioritize-masonry-repairs-on-a-budget-chicagoland-il",
+      "date": "2026-12-08"
+    },
+    {
+      "path": "/locations/why-choose-emerald-masonry",
+      "target": "/",
+      "date": "2026-12-08"
+    }
+  ]
 }

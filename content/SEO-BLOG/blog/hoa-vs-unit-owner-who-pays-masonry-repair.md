@@ -118,7 +118,7 @@ Each of those sits in a different place in the classification table. So the sequ
 
 **Chargebacks without documentary authority.** A chargeback needs a basis in the declaration or bylaws. Made without one, it is a dispute waiting to happen.
 
-**Treating a reserve study as a condition assessment.** A reserve study estimates useful life and funding; it does not inspect your parapets. The strong position is a current masonry condition survey feeding the reserve schedule — a point covered further in [HOA masonry maintenance budgets](/blog/hoa-masonry-maintenance-budgets).
+**Treating a reserve study as a condition assessment.** A reserve study estimates useful life and funding; it does not inspect your parapets. The strong position is a current masonry condition survey feeding the reserve schedule — a point covered further in [HOA masonry maintenance budgets](/blog/multi-year-masonry-program-associations-portfolios-il).
 
 **Comparing bids built on different assumptions.** Three numbers priced against three different quantity sets tell a board nothing. One written scope, three bids.
 
@@ -142,7 +142,7 @@ That package is not bureaucracy. It is what makes the board's decision defensibl
 
 Responsibility for **repairing the masonry** and responsibility for **the resulting damage** are separate questions. The association's master policy and the owner's policy typically cover different parts of the loss, and both are distinct from the maintenance obligation set by the declaration.
 
-A related trap: gradual deterioration is generally excluded from property policies as wear and tear, while a sudden covered event generally is not. A wall that has been leaking for six winters is usually a maintenance and reserve question, not a claim. That distinction is covered in [masonry insurance claims in Illinois](/blog/masonry-insurance-claims-illinois).
+A related trap: gradual deterioration is generally excluded from property policies as wear and tear, while a sudden covered event generally is not. A wall that has been leaking for six winters is usually a maintenance and reserve question, not a claim. That distinction is covered in [masonry insurance claims in Illinois](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim).
 
 ## Chicagoland Specifics Worth Knowing
 

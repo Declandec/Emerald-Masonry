@@ -113,7 +113,7 @@ Sills fail in specific ways:
 | Missing or clogged drip edge | Water tracks under the sill onto the brick below |
 | Open joint at sill ends | Water enters at the corners, the most common leak point |
 
-Limestone sills are extremely common on Chicago bungalows, greystones and two-flats, and they are layered stone — which means they can delaminate along their bedding planes after decades of freeze-thaw. Full replacement is not always necessary; a matched **dutchman repair**, where the failed portion is cut out and a matched stone insert is set in, is often the right answer. We cover this in [why limestone sills and lintels fail](/blog/why-limestone-sills-and-lintels-fail-restoration).
+Limestone sills are extremely common on Chicago bungalows, greystones and two-flats, and they are layered stone — which means they can delaminate along their bedding planes after decades of freeze-thaw. Full replacement is not always necessary; a matched **dutchman repair**, where the failed portion is cut out and a matched stone insert is set in, is often the right answer. We cover this in [why limestone sills and lintels fail](/services/limestone-sill-repair).
 
 ### 3. The mortar joints around the opening
 

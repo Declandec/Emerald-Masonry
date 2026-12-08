@@ -115,7 +115,7 @@ Elevation area and the true percentage of failed joints and units · parapet con
 
 ## Serving Joliet and Will County
 
-We restore commercial masonry across Joliet — the downtown limestone blocks, the Cathedral Area and the historic districts, the arterial retail corridors, and the industrial and distribution buildings toward the interstates — plus the surrounding Will County communities. Depending on the survey, a building's scope may center on [commercial tuckpointing in Joliet](/locations/tuckpointing-joliet-il), [parapet wall repair in Joliet](/locations/parapet-wall-repair-joliet-il), or [foundation masonry repair in Joliet](/locations/foundation-masonry-repair-joliet-il). We do the same work in Lockport, Shorewood, Crest Hill, Plainfield and New Lenox.
+We restore commercial masonry across Joliet — the downtown limestone blocks, the Cathedral Area and the historic districts, the arterial retail corridors, and the industrial and distribution buildings toward the interstates — plus the surrounding Will County communities. Depending on the survey, a building's scope may center on [commercial tuckpointing in Joliet](/services/tuckpointing), [parapet wall repair in Joliet](/locations/parapet-wall-repair-joliet-il), or [foundation masonry repair in Joliet](/locations/foundation-masonry-repair-joliet-il). We do the same work in Lockport, Shorewood, Crest Hill, Plainfield and New Lenox.
 
 ## Why Joliet Owners and Property Managers Call Emerald
 

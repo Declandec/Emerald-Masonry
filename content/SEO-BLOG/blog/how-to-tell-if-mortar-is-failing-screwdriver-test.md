@@ -137,7 +137,7 @@ Not all cracks mean the same thing, and telling them apart is the difference bet
 - **Step cracks** — cracks that stair-step diagonally through the mortar joints, following the brick coursing. These follow the joints because the joints are the weak line. They point to **movement**: settlement, a footing problem, or a shifting lintel.
 - **Cracks running straight through the brick faces themselves** — the serious one. When a crack is powerful enough to split brick instead of taking the easy path through mortar, something structural is loading that wall.
 
-Photograph any crack you find, with a coin or a ruler in frame for scale, and note the date. If it widens over a season, you have movement, not just weathering. Our breakdown of [hairline vs. structural cracks in brick](/blog/hairline-vs-structural-cracks-brick) walks through how to tell them apart.
+Photograph any crack you find, with a coin or a ruler in frame for scale, and note the date. If it widens over a season, you have movement, not just weathering. Our breakdown of [hairline vs. structural cracks in brick](/blog/step-cracks-in-brick-walls-chicago) walks through how to tell them apart.
 
 ### The Efflorescence Check
 
@@ -209,11 +209,11 @@ That last item is the honest limit of a DIY inspection. A professional assessmen
 - **Keep gutters clean and downspouts discharging away from the building.** The highest-return masonry maintenance there is.
 - **Grade soil away from the foundation.**
 - **Don't let ivy and heavy vegetation grow on brick.**
-- **Repoint on schedule rather than on emergency.** See our [tuckpointing frequency guide for Illinois](/blog/tuckpointing-frequency-guide-illinois).
+- **Repoint on schedule rather than on emergency.** See our [tuckpointing frequency guide for Illinois](/blog/how-long-does-tuckpointing-last).
 - **Consider a breathable sealer *after* the joints are sound** — never as a substitute for them. [Masonry sealing](/services/masonry-sealing) protects a healthy wall; it entombs a sick one.
 - **Never let anyone sandblast your brick.** It strips the hard fired face and guarantees the spalling you were trying to prevent.
 
-And if you want to know exactly what the repair itself involves before you call anyone, our plain-English explainer on [what repointing actually means](/blog/what-repointing-actually-means) covers grinding out the old joints, matching the mortar, and tooling the new work to match the original profile.
+And if you want to know exactly what the repair itself involves before you call anyone, our plain-English explainer on [what repointing actually means](/blog/spot-repointing-vs-full-tuckpointing) covers grinding out the old joints, matching the mortar, and tooling the new work to match the original profile.
 
 ## The Bottom Line
 

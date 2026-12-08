@@ -122,7 +122,7 @@ Common failures:
 4. **Leaning or bulging runs**, especially where the parapet meets a chimney stack or a corner.
 5. **Loose decorative units** on the front, held by concealed anchors that have been corroding since the 1920s.
 
-The economics here are the same as on a smaller building, multiplied by the length of the U: coordinate the masonry with the next roof replacement. Our post on [the two-flat parapet and roofline](/blog/two-flat-parapet-roofline-masonry-chicago-il) covers the detail, and [parapet wall failure signs](/blog/parapet-wall-failure-signs-commercial-buildings) covers how to read it.
+The economics here are the same as on a smaller building, multiplied by the length of the U: coordinate the masonry with the next roof replacement. Our post on [the two-flat parapet and roofline](/blog/two-flat-parapet-roofline-masonry-chicago-il) covers the detail, and [parapet wall failure signs](/services/parapet-wall-repair) covers how to read it.
 
 ## Lintels: dozens of small problems at once
 
@@ -130,7 +130,7 @@ Every window and door opening carries a lintel — on the street side often a st
 
 When a steel lintel rusts, the steel expands, lifts the brick above it, cracks the corners of the opening and stains the face orange. On a building this size you rarely have one failed lintel; you have a pattern — usually worst on the rear and in the light wells, where the walls stay wet.
 
-The practical approach is to **survey and map every opening**, grade each lintel, and replace or treat them in groups by elevation rather than one at a time as they crack. [Lintel rust stains and orange streaks](/blog/lintel-rust-stains-orange-streaks-brick) and [lintel replacement on commercial buildings](/blog/lintel-replacement-commercial-buildings) cover repair options.
+The practical approach is to **survey and map every opening**, grade each lintel, and replace or treat them in groups by elevation rather than one at a time as they crack. [Lintel rust stains and orange streaks](/blog/lintel-rust-stains-orange-streaks-brick) and [lintel replacement on commercial buildings](/services/lintel-repair) cover repair options.
 
 ## Entry surrounds: terra cotta and limestone
 
@@ -142,7 +142,7 @@ They fail in characteristic ways:
 - **Limestone** delaminates along its bedding planes, erodes at joints and loses carved detail.
 - Both suffer from **hard mortar and old sealant repairs** that trap water.
 
-These elements sit directly over the building's main walkways, so a loose unit is a life-safety issue before it is a cosmetic one. Repair options run from repointing and patching through re-anchoring to replacement in cast stone or a matched unit. [Terra-cotta and cast-stone façade repair](/blog/terra-cotta-cast-stone-facade-repair-chicago) and [why limestone sills and lintels fail](/blog/why-limestone-sills-and-lintels-fail-restoration) go deeper.
+These elements sit directly over the building's main walkways, so a loose unit is a life-safety issue before it is a cosmetic one. Repair options run from repointing and patching through re-anchoring to replacement in cast stone or a matched unit. [Terra-cotta and cast-stone façade repair](/blog/terra-cotta-cast-stone-facade-repair-chicago) and [why limestone sills and lintels fail](/services/limestone-sill-repair) go deeper.
 
 ## Rear porches: where the wood meets the wall
 
@@ -194,7 +194,7 @@ Ownership changes how the work gets planned.
 
 **Rental ownership** — one owner, one budget, one decision-maker. The challenge is usually sequencing capital against occupancy and leasing. [Rental property masonry: what to fix first](/blog/rental-property-masonry-what-to-fix-first) applies directly.
 
-**Condominium associations** — many courtyard buildings were deconverted into condos, which spread ownership across dozens of unit owners and moves exterior masonry into the reserve study. Boards need scopes that can be **phased against reserves**, defended at a meeting and, where the declaration requires it, split between common and limited common elements. [HOA masonry maintenance budgets](/blog/hoa-masonry-maintenance-budgets), [who pays — HOA or unit owner](/blog/hoa-vs-unit-owner-who-pays-masonry-repair) and [multi-year masonry programmes](/blog/multi-year-masonry-program-associations-portfolios-il) are the planning tools.
+**Condominium associations** — many courtyard buildings were deconverted into condos, which spread ownership across dozens of unit owners and moves exterior masonry into the reserve study. Boards need scopes that can be **phased against reserves**, defended at a meeting and, where the declaration requires it, split between common and limited common elements. [HOA masonry maintenance budgets](/blog/multi-year-masonry-program-associations-portfolios-il), [who pays — HOA or unit owner](/blog/hoa-vs-unit-owner-who-pays-masonry-repair) and [multi-year masonry programmes](/blog/multi-year-masonry-program-associations-portfolios-il) are the planning tools.
 
 A deconversion is also a good moment to get an honest baseline. If your building was converted without a proper masonry assessment, the deferred work did not disappear — it was inherited. [Buying a condo: what the masonry tells you](/blog/buying-a-condo-what-the-masonry-tells-you-about-the-association-il) covers the buyer's side.
 

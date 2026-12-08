@@ -72,7 +72,7 @@ None of those are mortar problems, and none of them are fixed by tuckpointing. O
 
 The second condition that defines Naperville association work is the **garage front**. A townhome garage opening is wide, the brick above it is carried on a single steel lintel, and that lintel sits at the most weather-exposed, least protected point on the building — often with a driveway that drains toward it and snow piled against it all winter.
 
-When cracking shows above a garage door, the mortar is the symptom. The mechanism is usually the lintel: deflecting under a long span, or corroding and **rust-jacking** the course above it upward, which opens a horizontal crack that looks exactly like tired mortar from twenty feet away. Repointing it buys a season or two. Our guide to [brick veneer ties, shelf angles and hidden steel](/blog/brick-veneer-ties-shelf-angles-hidden-steel) covers how to read it.
+When cracking shows above a garage door, the mortar is the symptom. The mechanism is usually the lintel: deflecting under a long span, or corroding and **rust-jacking** the course above it upward, which opens a horizontal crack that looks exactly like tired mortar from twenty feet away. Repointing it buys a season or two. Our guide to [brick veneer ties, shelf angles and hidden steel](/blog/solid-masonry-vs-brick-veneer-repair) covers how to read it.
 
 We scope garage fronts by **count**, not by area — because on a fifty-unit townhome association the number of openings, not the square footage of wall, is what drives the price and the schedule.
 
@@ -94,7 +94,7 @@ Emerald Masonry LLC is a family-owned commercial masonry contractor serving Chic
 
 Most Naperville associations arrive at masonry through a reserve study line item. That line is a **planning placeholder**, generally derived from an assumed service life and an assumed unit cost — not from anyone opening a wall on your property. It is the right tool for funding and the wrong tool for bidding.
 
-The useful move is to convert it once: get a real survey with real quantities, then let the phase pricing update the reserve line rather than the reverse. [HOA masonry maintenance budgets](/blog/hoa-masonry-maintenance-budgets) covers how boards do that, and [HOA versus unit owner responsibility](/blog/hoa-vs-unit-owner-who-pays-masonry-repair) covers the allocation question that follows it.
+The useful move is to convert it once: get a real survey with real quantities, then let the phase pricing update the reserve line rather than the reverse. [HOA masonry maintenance budgets](/blog/multi-year-masonry-program-associations-portfolios-il) covers how boards do that, and [HOA versus unit owner responsibility](/blog/hoa-vs-unit-owner-who-pays-masonry-repair) covers the allocation question that follows it.
 
 ## Naperville and the surrounding area
 

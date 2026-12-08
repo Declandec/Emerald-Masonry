@@ -63,7 +63,7 @@ Two things bring us to Naperville walls. Sealant that has simply reached the end
 | **How they fail** | Erosion, cracking, sandy mortar | Adhesion loss, hardening, splitting |
 | **The classic mistake** | Caulked instead of repointed | Filled with no backer rod, or sealed shut when it should drain |
 
-That distinction is not academic. Caulk in a mortar joint is flexible where the wall needs rigidity and impermeable where the wall needs to dry — and it hides deteriorating mortar rather than replacing it. When we find caulked mortar joints, and we find them constantly, the caulk has to come out before the wall can be repointed properly. Our guide to [tuckpointing versus caulking](/blog/tuckpointing-vs-caulking-masonry) covers the distinction in more depth.
+That distinction is not academic. Caulk in a mortar joint is flexible where the wall needs rigidity and impermeable where the wall needs to dry — and it hides deteriorating mortar rather than replacing it. When we find caulked mortar joints, and we find them constantly, the caulk has to come out before the wall can be repointed properly. Our guide to [tuckpointing versus caulking](/blog/masonry-sealants-silicone-urethane-hybrid-caulk) covers the distinction in more depth.
 
 ### Where sealant genuinely belongs
 

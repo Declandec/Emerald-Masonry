@@ -20,8 +20,14 @@ Emerald Masonry LLC provides commercial masonry restoration and repair for prope
 Emerald Masonry LLC performs the following masonry services for both residential and commercial properties across Chicago and the Chicagoland suburbs:
 
 - **Tuckpointing & Repointing** (/services/tuckpointing): Full-depth mortar joint removal and replacement with color- and hardness-matched mortar. The most important maintenance task for brick in Chicago's freeze-thaw climate.
+- **Spot Tuckpointing** (/services/spot-tuckpointing): Targeted repointing of only the failing areas — under gutters, around windows, at corners, and on chimneys — with matched mortar.
+- **Mortar Joint Repair & Repointing** (/services/mortar-joint-repair): Diagnosis and repair of cracked, recessed, and missing joints with mortar matched in color, hardness, and joint profile.
 - **Chimney Repair** (/services/chimney-repair): Crown repair, tuckpointing, cap and flashing work, and full chimney rebuilds. The chimney is the most weather-exposed masonry on a building and fails first.
+- **Chimney Crown Repair & Replacement** (/services/chimney-crown-repair): Sealing sound crowns and re-forming failed ones with slope, overhang, drip edge, and a flue bond break.
+- **Chimney Flashing Repair** (/services/chimney-flashing-repair): Reglet-set counter flashing, step flashing, crickets, and repointing of the brick around the chimney-to-roof joint.
+- **Chimney Cap Installation & Repair** (/services/chimney-cap-repair): Single-flue and multi-flue stainless or copper caps with animal screens.
 - **Brick Repair** (/services/brick-repair): Repair of cracked, spalling, and damaged brick, addressing the water or movement causing it.
+- **Loose Brick Repair** (/services/loose-brick-repair): Removing and resetting loose brick on chimneys, steps, piers, and walls, and fixing the cause.
 - **Brick Replacement** (/services/brick-replacement): Cutting out failed brick and resetting matching or salvaged units so the repair disappears into the wall.
 - **Lintel Repair** (/services/lintel-repair): Replacing rusting steel lintels above windows and doors and rebuilding the masonry above, stopping rust-jacking damage.
 - **Parapet Wall Repair** (/services/parapet-wall-repair): Repointing, coping and through-wall flashing, and rebuilds of roofline masonry to stop leaks at the source.
@@ -75,8 +81,14 @@ Emerald Masonry LLC serves Cook, DuPage, and Will counties — Chicago and the s
 - [Insurance Restoration](https://emeraldmasonryil.com/insurance-restoration) — Separating covered loss from pre-existing deterioration, emergency stabilization, matching discontinued brick
 - [For General Contractors](https://emeraldmasonryil.com/general-contractors) — Bidding off your documents, COI and lien waivers, trade coordination and schedule
 - [Tuckpointing](https://emeraldmasonryil.com/services/tuckpointing) — Mortar joint restoration service details, diagnostics, and project gallery
+- [Spot Tuckpointing](https://emeraldmasonryil.com/services/spot-tuckpointing) — Targeted repointing of failing areas
+- [Mortar Joint Repair](https://emeraldmasonryil.com/services/mortar-joint-repair) — Cracked, recessed, and missing joint repair with matched mortar and profile
 - [Chimney Repair](https://emeraldmasonryil.com/services/chimney-repair) — Chimney repair and rebuild service details
+- [Chimney Crown Repair](https://emeraldmasonryil.com/services/chimney-crown-repair) — Crown sealing and replacement
+- [Chimney Flashing Repair](https://emeraldmasonryil.com/services/chimney-flashing-repair) — Chimney-to-roof leak repair
+- [Chimney Cap Installation](https://emeraldmasonryil.com/services/chimney-cap-repair) — Flue caps and animal screens
 - [Brick Repair](https://emeraldmasonryil.com/services/brick-repair) — Repair of cracked and spalling brick
+- [Loose Brick Repair](https://emeraldmasonryil.com/services/loose-brick-repair) — Resetting loose and missing brick
 - [Brick Replacement](https://emeraldmasonryil.com/services/brick-replacement) — Cutting out and matching failed brick units
 - [Lintel Repair](https://emeraldmasonryil.com/services/lintel-repair) — Rusting steel lintel replacement above openings
 - [Parapet Wall Repair](https://emeraldmasonryil.com/services/parapet-wall-repair) — Roofline masonry, coping, and flashing
@@ -97,33 +109,18 @@ Emerald Masonry LLC serves Cook, DuPage, and Will counties — Chicago and the s
 
 ## Location Service Pages
 
-- [Tuckpointing Orland Park IL](https://emeraldmasonryil.com/locations/tuckpointing-orland-park-il)
-- [Tuckpointing Plainfield IL](https://emeraldmasonryil.com/locations/tuckpointing-plainfield-il)
-- [Tuckpointing Frankfort IL](https://emeraldmasonryil.com/locations/tuckpointing-contractor-frankfort-il)
 - [Tuckpointing La Grange IL](https://emeraldmasonryil.com/locations/tuckpointing-lagrange-il)
 - [Brick Repair Oak Lawn IL](https://emeraldmasonryil.com/locations/brick-repair-oak-lawn-il)
-- [Brick Repair Lemont IL](https://emeraldmasonryil.com/locations/brick-repair-lemont-il)
 - [Chimney Repair Homer Glen IL](https://emeraldmasonryil.com/locations/chimney-repair-homer-glen-il)
 - [Chimney Repair New Lenox IL](https://emeraldmasonryil.com/locations/chimney-repair-new-lenox-il)
-- [Chimney Repair Wheaton IL](https://emeraldmasonryil.com/locations/chimney-repair-wheaton-il)
-- [Commercial Masonry Tinley Park IL](https://emeraldmasonryil.com/locations/commercial-masonry-tinley-park-il)
-- [Commercial Masonry Lockport IL](https://emeraldmasonryil.com/locations/commercial-masonry-lockport-il)
 - [CMU Block Repair Joliet IL](https://emeraldmasonryil.com/locations/cmu-block-repair-joliet-il)
 - [CMU Block Repair Romeoville IL](https://emeraldmasonryil.com/locations/cmu-block-repair-romeoville-il)
 - [Masonry Restoration Mokena IL](https://emeraldmasonryil.com/locations/masonry-restoration-mokena-il)
 - [Masonry Restoration Matteson IL](https://emeraldmasonryil.com/locations/masonry-restoration-matteson-il)
-- [Parapet Wall Repair Naperville IL](https://emeraldmasonryil.com/locations/parapet-wall-repair-naperville-il)
 - [Efflorescence & Waterproofing Downers Grove IL](https://emeraldmasonryil.com/locations/efflorescence-waterproofing-downers-grove-il)
-- [Efflorescence & Waterproofing Burr Ridge IL](https://emeraldmasonryil.com/locations/efflorescence-waterproofing-burr-ridge-il)
 - [Lintel Replacement Bolingbrook IL](https://emeraldmasonryil.com/locations/lintel-replacement-bolingbrook-il)
 - [Historic Masonry Restoration Westmont IL](https://emeraldmasonryil.com/locations/historic-masonry-restoration-westmont-il)
-- [Tuckpointing Beverly Chicago IL](https://emeraldmasonryil.com/locations/tuckpointing-beverly-chicago-il)
 - [Foundation Masonry Repair Oak Lawn IL](https://emeraldmasonryil.com/locations/foundation-masonry-repair-oak-lawn-il)
-- [Limestone & Sill Repair Oak Park IL](https://emeraldmasonryil.com/locations/limestone-sill-repair-oak-park-il)
-- [Lintel Repair Berwyn IL](https://emeraldmasonryil.com/locations/lintel-repair-berwyn-il)
 
 ## Comparison & Decision Guides
 
-- [Tuckpointing vs Brick Replacement](https://emeraldmasonryil.com/locations/tuckpointing-vs-brick-replacement) — Which repair your wall actually needs
-- [Chimney Rebuild vs Chimney Repair](https://emeraldmasonryil.com/locations/chimney-rebuild-vs-chimney-repair) — When to repair and when to rebuild
-- [When Masonry Repair Becomes Urgent](https://emeraldmasonryil.com/locations/when-masonry-repair-becomes-urgent) — Which signs can't wait

@@ -107,7 +107,7 @@ Height and access — staging a steeple or tower is frequently the largest line 
 
 ## Serving Chicago Parishes, Schools and Institutions
 
-We restore church, school and institutional masonry throughout Chicago and across Cook, DuPage and Will County. Related scopes on the same campus often include [tuckpointing in Chicago](/locations/tuckpointing-chicago-il), [parapet wall repair](/services/parapet-wall-repair) and [limestone and sill repair](/services/limestone-sill-repair). Further reading: [tuckpointing church and institutional masonry](/blog/tuckpointing-church-institutional-masonry) and [church steeple and bell tower restoration](/blog/church-steeple-bell-tower-masonry-restoration). See our practice for [churches and schools](/churches-schools).
+We restore church, school and institutional masonry throughout Chicago and across Cook, DuPage and Will County. Related scopes on the same campus often include [tuckpointing in Chicago](/locations/tuckpointing-chicago-il), [parapet wall repair](/services/parapet-wall-repair) and [limestone and sill repair](/services/limestone-sill-repair). Further reading: [tuckpointing church and institutional masonry](/blog/church-steeple-bell-tower-masonry-restoration) and [church steeple and bell tower restoration](/blog/church-steeple-bell-tower-masonry-restoration). See our practice for [churches and schools](/churches-schools).
 
 ## Why Chicago Parishes Call Emerald
 

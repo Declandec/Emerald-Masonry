@@ -4,6 +4,25 @@ import { useState, useMemo } from "react";
 import Link from "next/link";
 import type { BlogPost } from "@/lib/blog";
 
+// Only the fields the index cards need — keeps the /blog page payload small
+// (full post bodies were being shipped to the browser).
+export type BlogCard = Pick<BlogPost, "slug" | "title" | "date" | "excerpt" | "service" | "location" | "image">;
+
+const TOPICS: { key: string; label: string; match: RegExp }[] = [
+  { key: "chimney", label: "Chimneys", match: /chimney/i },
+  { key: "tuck", label: "Tuckpointing & Mortar", match: /tuckpoint|mortar|repoint/i },
+  { key: "brick", label: "Brick", match: /brick|spall|lintel|sill|limestone/i },
+  { key: "water", label: "Water & Foundations", match: /water|leak|foundation|efflorescence|seal|caulk|basement/i },
+  { key: "restoration", label: "Restoration & Historic", match: /restoration|historic|bungalow|greystone|two-flat|older home/i },
+  { key: "commercial", label: "Commercial", match: /commercial|property manag|hoa|condo|church|school|parapet|facade|façade|cmu/i },
+];
+
+function topicMatch(p: BlogCard, key: string): boolean {
+  const t = TOPICS.find((x) => x.key === key);
+  if (!t) return true;
+  return t.match.test(`${p.service} ${p.title}`);
+}
+
 const PAGE_SIZE = 12;
 
 // PLM-style colored category chip, keyed loosely off the service name so the
@@ -21,27 +40,51 @@ function chipClass(service: string): string {
   return "bg-emerald-100 text-emerald-700";
 }
 
-export default function BlogClient({ posts }: { posts: BlogPost[] }) {
+export default function BlogClient({ posts }: { posts: BlogCard[] }) {
   const [query, setQuery] = useState("");
+  const [topic, setTopic] = useState<string>("all");
   const [visible, setVisible] = useState(PAGE_SIZE);
 
   const filtered = useMemo(() => {
-    if (!query.trim()) return posts;
+    const byTopic = topic === "all" ? posts : posts.filter((p) => topicMatch(p, topic));
+    if (!query.trim()) return byTopic;
     const q = query.toLowerCase();
-    return posts.filter(
+    return byTopic.filter(
       (p) =>
         p.title.toLowerCase().includes(q) ||
         p.service.toLowerCase().includes(q) ||
         p.location.toLowerCase().includes(q) ||
         p.excerpt.toLowerCase().includes(q)
     );
-  }, [posts, query]);
+  }, [posts, query, topic]);
 
   const shown = filtered.slice(0, visible);
   const hasMore = visible < filtered.length;
 
   return (
     <>
+      {/* Topic filters */}
+      <div className="mb-6 flex flex-wrap gap-2" role="group" aria-label="Filter posts by topic">
+        {[{ key: "all", label: "All" }, ...TOPICS].map((t) => (
+          <button
+            key={t.key}
+            type="button"
+            aria-pressed={topic === t.key}
+            onClick={() => {
+              setTopic(t.key);
+              setVisible(PAGE_SIZE);
+            }}
+            className={`text-[11px] font-bold uppercase tracking-widest px-4 py-2 border transition-colors duration-200 ${
+              topic === t.key
+                ? "bg-[var(--color-emerald)] border-[var(--color-emerald)] text-white"
+                : "border-gray-300 text-[var(--color-charcoal)] hover:border-[var(--color-emerald)] hover:text-[var(--color-emerald)]"
+            }`}
+          >
+            {t.label}
+          </button>
+        ))}
+      </div>
+
       {/* Search */}
       <div className="mb-10">
         <input
@@ -57,7 +100,7 @@ export default function BlogClient({ posts }: { posts: BlogPost[] }) {
       </div>
 
       {/* Results count */}
-      {query && (
+      {(query || topic !== "all") && (
         <p className="text-[11px] tracking-[0.2em] uppercase text-gray-400 mb-8">
           {filtered.length} {filtered.length === 1 ? "post" : "posts"} found
         </p>
@@ -81,6 +124,8 @@ export default function BlogClient({ posts }: { posts: BlogPost[] }) {
                   <img
                     src={post.image}
                     alt={post.title}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-[var(--color-emerald)]/0 group-hover:bg-[var(--color-emerald)]/15 transition-colors duration-500" />

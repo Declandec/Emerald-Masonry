@@ -127,7 +127,7 @@ Bedford Park is one of the most concentrated industrial and logistics areas in C
 
 Freeze-thaw exposure here is the standard hard Chicagoland pattern, and it lands on a material that holds substantially more water than brick. That combination is why **block walls in this corridor tend to show damage lower and more broadly** than brick walls of the same age nearby.
 
-We serve 60638 and the surrounding industrial southwest communities, including [Summit](/locations/parapet-wall-repair-summit-il), [Justice](/locations/tuckpointing-justice-il), [Bridgeview](/locations/lintel-repair-bridgeview-il) and [Burbank](/locations/tuckpointing-burbank-il). Facility managers here commonly combine block repair with [parapet wall repair](/services/parapet-wall-repair) and control-joint sealant renewal in one mobilization.
+We serve 60638 and the surrounding industrial southwest communities, including [Summit](/locations/parapet-wall-repair-summit-il), [Justice](/services/tuckpointing), [Bridgeview](/locations/lintel-repair-bridgeview-il) and [Burbank](/locations/tuckpointing-burbank-il). Facility managers here commonly combine block repair with [parapet wall repair](/services/parapet-wall-repair) and control-joint sealant renewal in one mobilization.
 
 Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential and historic masonry restoration. We work with property managers, facility managers and insurance companies. Free on-site estimates — call (708) 288-1696.
 

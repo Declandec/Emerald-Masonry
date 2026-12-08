@@ -79,7 +79,7 @@ Sills fail in a few predictable ways:
 
 ## Risks of waiting
 
-Water that gets past a sill goes straight into the wall at its most vulnerable spot — the window opening. It wets the framing and the window buck, rusts the lintel of the window below on a two-storey house, and freezes in the brick under the sill until the faces spall off. A sill that might have needed sealing becomes a sill replacement plus brick and window-frame repair. Read [why limestone sills and lintels fail](/blog/why-limestone-sills-and-lintels-fail-restoration).
+Water that gets past a sill goes straight into the wall at its most vulnerable spot — the window opening. It wets the framing and the window buck, rusts the lintel of the window below on a two-storey house, and freezes in the brick under the sill until the faces spall off. A sill that might have needed sealing becomes a sill replacement plus brick and window-frame repair. Read [why limestone sills and lintels fail](/services/limestone-sill-repair).
 
 ## How we repair sills in Orland Park
 
@@ -92,7 +92,7 @@ Water that gets past a sill goes straight into the wall at its most vulnerable s
 
 ## Materials we use
 
-New sills in natural limestone, precast concrete or cast stone matched to your existing ones; repair mortars formulated for stone; Type N mortar for setting and repointing; flexible sealant at sill ends and joints; and flashing under replaced sills where the opening allows. See [tuckpointing vs caulking](/blog/tuckpointing-vs-caulking-masonry) for where each belongs.
+New sills in natural limestone, precast concrete or cast stone matched to your existing ones; repair mortars formulated for stone; Type N mortar for setting and repointing; flexible sealant at sill ends and joints; and flashing under replaced sills where the opening allows. See [tuckpointing vs caulking](/blog/masonry-sealants-silicone-urethane-hybrid-caulk) for where each belongs.
 
 ## What drives the cost of limestone and sill repair
 
@@ -109,7 +109,7 @@ We give a written, window-by-window estimate after a free on-site look.
 
 Orland Park grew fast from the 1970s through the 2000s, and most of its brick homes are ranches, raised ranches and two-storey houses with **precast or cast stone sills**, plus natural limestone on many larger and older homes. Those sills are now old enough that the joints have opened and many have settled. Large subdivisions catch wind-driven rain on the exposed sides, and freeze-thaw does the rest.
 
-Around Orland Park we also do [tuckpointing in Orland Park](/locations/tuckpointing-orland-park-il), [brick repair in Orland Park](/locations/brick-repair-orland-park-il) and [chimney repair in Orland Park](/locations/chimney-repair-orland-park-il), and [limestone and sill repair in Tinley Park](/locations/limestone-sill-repair-tinley-park-il).
+Around Orland Park we also do [tuckpointing in Orland Park](/locations/commercial-tuckpointing-orland-park-il), [brick repair in Orland Park](/locations/brick-repair-orland-park-il) and [chimney repair in Orland Park](/locations/chimney-repair-orland-park-il), and [limestone and sill repair in Tinley Park](/locations/limestone-sill-repair-tinley-park-il).
 
 ## Why Orland Park homeowners call Emerald Masonry
 

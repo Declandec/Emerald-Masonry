@@ -92,7 +92,7 @@ Whichever type you own, water gets in one of three ways, and they present identi
 
 **Overhanging limbs** add abrasion and drop debris on the crown and cap, and they keep flashing seams wet.
 
-**Freeze-thaw.** DuPage County crosses the freezing point dozens of times each winter. Every crossing that catches saturated brick expands the water inside it by roughly nine percent, and each cycle takes a little more of the face. The mechanism is covered in [freeze-thaw masonry damage in Chicago](/blog/freeze-thaw-masonry-damage-chicago).
+**Freeze-thaw.** DuPage County crosses the freezing point dozens of times each winter. Every crossing that catches saturated brick expands the water inside it by roughly nine percent, and each cycle takes a little more of the face. The mechanism is covered in [freeze-thaw masonry damage in Chicago](/blog/chicago-freeze-thaw-vs-national-averages).
 
 **Age spread.** A 1925 chimney near downtown needs soft, lime-rich mortar matched to soft original brick; a 1958 ranch chimney was built with denser brick and Portland-cement mortar; a 1994 chase is a different animal entirely. **Mortar must always be softer than the brick it holds** — get that backwards on a pre-war stack and the brick faces spall while the joints stay perfect.
 

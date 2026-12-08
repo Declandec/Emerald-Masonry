@@ -128,7 +128,7 @@ We do not quote brick work over the phone. Estimates are free, on-site and writt
 
 Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential, and historic masonry restoration. Free on-site estimates — call **(708) 288-1696**.
 
-We work throughout Burbank and neighbouring [Oak Lawn](/locations/brick-repair-oak-lawn-il), [Bridgeview](/locations/tuckpointing-bridgeview-il), [Hickory Hills](/locations/tuckpointing-hickory-hills-il) and [Chicago Ridge](/locations/brick-repair-chicago-ridge-il), for homeowners, property managers, HOAs, churches and insurance companies. $5,000 project minimum.
+We work throughout Burbank and neighbouring [Oak Lawn](/locations/brick-repair-oak-lawn-il), [Bridgeview](/locations/commercial-tuckpointing-bridgeview-il), [Hickory Hills](/services/tuckpointing) and [Chicago Ridge](/locations/brick-repair-chicago-ridge-il), for homeowners, property managers, HOAs, churches and insurance companies. $5,000 project minimum.
 
 ## Get a Free Burbank Brick Repair Estimate
 

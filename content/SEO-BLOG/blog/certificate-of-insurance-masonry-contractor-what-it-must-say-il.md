@@ -170,7 +170,7 @@ Where staging or access crosses onto a neighbouring property, an **access agreem
 
 Insurance paperwork turns out to be an unusually reliable proxy for how a masonry business is run. A contractor who can produce a correctly endorsed certificate, a W-9 and a lien-waiver format on request within a day is a contractor with a real office, a real broker and real experience of institutional clients. A contractor who cannot, or who sends a certificate naming the wrong entity twice, is telling you something about how the project will be documented as well.
 
-That is also why a very low bid deserves a look at the insurance before the price. Coverage costs money; policies with height and scaffolding exclusions cost less. [How to evaluate a masonry contractor's bid](/blog/how-to-evaluate-masonry-contractor-bid) covers the wider comparison, and [professional mason versus handyman masonry](/locations/professional-mason-vs-handyman-masonry) covers the end of the market where none of this documentation exists at all.
+That is also why a very low bid deserves a look at the insurance before the price. Coverage costs money; policies with height and scaffolding exclusions cost less. [How to evaluate a masonry contractor's bid](/blog/how-to-evaluate-masonry-contractor-bid) covers the wider comparison, and [professional mason versus handyman masonry](/blog/restoration-mason-vs-new-construction-mason) covers the end of the market where none of this documentation exists at all.
 
 If you are a general contractor rather than an owner, the requirements flow the other way — [what general contractors need from a masonry subcontractor](/blog/what-general-contractors-need-from-masonry-subcontractor) sets out the package from that side.
 

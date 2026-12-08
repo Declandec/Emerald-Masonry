@@ -84,7 +84,7 @@ This is the part worth getting written down before anyone mobilises:
 
 Failures cluster where responsibility is assumed rather than assigned: counterflashing surface-caulked to the brick instead of let into a joint, new membrane terminated against masonry that was about to be rebuilt, or through-wall flashing omitted because each trade thought the other had it.
 
-We define that boundary in the written scope, and where you have a roofer we will coordinate sequencing directly with them. Related reading: [coping and roofline masonry leaks](/blog/coping-roofline-masonry-leaks) and [through-wall flashing in masonry walls](/blog/through-wall-flashing-masonry-walls).
+We define that boundary in the written scope, and where you have a roofer we will coordinate sequencing directly with them. Related reading: [coping and roofline masonry leaks](/blog/masonry-vs-roofing-sequencing-parapet-coping-membrane-il) and [through-wall flashing in masonry walls](/blog/through-wall-flashing-masonry-walls).
 
 ## What We See on Tinley Park Buildings
 
@@ -120,7 +120,7 @@ Parapet length and height · repair versus rebuild, and how far down the rebuild
 
 ## Serving Tinley Park and the Southwest Suburbs
 
-We repair and rebuild parapets throughout Tinley Park's 60477 and 60487 — the downtown blocks, the 159th and Harlem corridors, the flex and industrial buildings toward I-80, and the multi-family and institutional properties between them — and across Cook, DuPage and Will County. Related scopes often include [commercial tuckpointing in Tinley Park](/locations/tuckpointing-tinley-park-il), [lintel repair in Tinley Park](/locations/lintel-repair-tinley-park-il) and [masonry sealing in Tinley Park](/locations/masonry-sealing-tinley-park-il). We do the same work in Orland Park, Oak Forest, Mokena and Frankfort — see our [commercial masonry practice](/commercial) and our work with [property managers](/property-managers).
+We repair and rebuild parapets throughout Tinley Park's 60477 and 60487 — the downtown blocks, the 159th and Harlem corridors, the flex and industrial buildings toward I-80, and the multi-family and institutional properties between them — and across Cook, DuPage and Will County. Related scopes often include [commercial tuckpointing in Tinley Park](/services/tuckpointing), [lintel repair in Tinley Park](/locations/lintel-repair-tinley-park-il) and [masonry sealing in Tinley Park](/locations/masonry-sealing-tinley-park-il). We do the same work in Orland Park, Oak Forest, Mokena and Frankfort — see our [commercial masonry practice](/commercial) and our work with [property managers](/property-managers).
 
 ## Why Tinley Park Owners and Managers Call Emerald
 

@@ -96,7 +96,7 @@ Working on Hinsdale masonry means respecting what's already there. Many of these
 
 If a window opening is also showing rust stains or a sagging brick course, the steel **[lintel beneath the stone may be failing too](/services/lintel-repair)** — we assess both together. Sills are frequently just one part of a wall that also needs **[tuckpointing to reset failing mortar joints](/services/tuckpointing)**, and on landmark-quality homes we handle the stone as part of full **[historic masonry restoration](/services/historic-masonry-restoration)**. You can see the full scope of our **[limestone and sill repair work](/services/limestone-sill-repair)** on our services page.
 
-Nearby, we do the same stone work on the older homes of **[Clarendon Hills](/locations/tuckpointing-clarendon-hills-il)**, handle **[lintel replacement across Hinsdale](/locations/lintel-replacement-hinsdale-il)**, and restore Indiana limestone on the vintage homes of **[La Grange Park](/locations/limestone-sill-repair-la-grange-park-il)**.
+Nearby, we do the same stone work on the older homes of **[Clarendon Hills](/services/tuckpointing)**, handle **[lintel replacement across Hinsdale](/locations/lintel-replacement-hinsdale-il)**, and restore Indiana limestone on the vintage homes of **[La Grange Park](/locations/limestone-sill-repair-la-grange-park-il)**.
 
 ## Get Your Hinsdale Limestone Sills Looked At
 

@@ -105,7 +105,7 @@ This is where most triage fails. An inspection from the sidewalk cannot see the 
 
 ### Parapet and coping
 
-Open coping joints let water directly into the top of the wall. On flat-roofed commercial buildings this is the leading cause, and the parapet is also the most deteriorated masonry on the property — the reasoning is set out in [parapet wall failure signs on commercial buildings](/blog/parapet-wall-failure-signs-commercial-buildings).
+Open coping joints let water directly into the top of the wall. On flat-roofed commercial buildings this is the leading cause, and the parapet is also the most deteriorated masonry on the property — the reasoning is set out in [parapet wall failure signs on commercial buildings](/services/parapet-wall-repair).
 
 ### Through-wall flashing
 
@@ -187,7 +187,7 @@ The region's older commercial and multi-family stock adds its own wrinkle: solid
 ## Building a Triage Habit
 
 - **Log every complaint** with location, date and weather — patterns emerge across a season
-- **Walk elevations after major storms**, using the [post-storm masonry inspection checklist](/blog/post-storm-masonry-inspection-checklist)
+- **Walk elevations after major storms**, using the [post-storm masonry inspection checklist](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim)
 - **Inspect from a lift annually** on buildings over two storeys
 - **Keep dated photographs** by elevation for comparison and for claims
 - **Track prior repairs** and where they were, so recurrence is obvious

@@ -59,7 +59,7 @@ That arrangement only works if four things are right:
 - **Corrosion-resistant ties** at the right spacing, fixed into studs rather than just sheathing
 - **Sealant** at windows, expansion joints and dissimilar materials, replaced on schedule
 
-When a Naperville façade fails, it is almost always one of those four — not the brick. [Brick veneer ties, shelf angles and hidden steel](/blog/brick-veneer-ties-shelf-angles-hidden-steel) and [solid masonry versus brick veneer repair](/blog/solid-masonry-vs-brick-veneer-repair) explain the anatomy.
+When a Naperville façade fails, it is almost always one of those four — not the brick. [Brick veneer ties, shelf angles and hidden steel](/blog/solid-masonry-vs-brick-veneer-repair) and [solid masonry versus brick veneer repair](/blog/solid-masonry-vs-brick-veneer-repair) explain the anatomy.
 
 ## Signs your façade needs attention
 
@@ -85,13 +85,13 @@ With solid masonry, water that gets in slowly works its way through. With veneer
 6. **Repair limestone trim and coping** with dutchman repairs, pinning or replacement, and repoint with a compatible mortar
 7. **Restore weeps** and leave a written record of what was found behind the brick
 
-Sealant choice matters more than most bid sheets admit — see [silicone, urethane and hybrid masonry sealants](/blog/masonry-sealants-silicone-urethane-hybrid-caulk) and [why brick buildings need expansion joints](/blog/masonry-expansion-joints-why-brick-buildings-need-them). Our [caulking and sealant](/services/caulking) and [lintel repair](/services/lintel-repair) pages cover both trades in detail.
+Sealant choice matters more than most bid sheets admit — see [silicone, urethane and hybrid masonry sealants](/blog/masonry-sealants-silicone-urethane-hybrid-caulk) and [why brick buildings need expansion joints](/blog/masonry-sealants-silicone-urethane-hybrid-caulk). Our [caulking and sealant](/services/caulking) and [lintel repair](/services/lintel-repair) pages cover both trades in detail.
 
 ## Working downtown and around patients
 
 Downtown Naperville is a pedestrian district with tight retail hours. A façade job there is judged as much by the sidewalk as by the wall. We stage **covered walkways or barricaded routes** so storefronts stay open, keep grinding and cutting to early-morning or after-close windows, clean the protection daily, and confirm right-of-way requirements with the City before anything goes up. Our [commercial storefront masonry repair](/blog/commercial-storefront-masonry-repair-chicago) guide covers the same approach.
 
-Medical office buildings add their own rules: **accessible entrances and drop-off lanes stay clear**, dust is kept away from air intakes, and elevations are phased so only one side of the building is ever under work. Office parks along the I-88 corridor usually trade the sidewalk problem for an access one — [scaffolding versus lifts](/blog/scaffolding-vs-lifts-commercial-masonry) explains how we choose.
+Medical office buildings add their own rules: **accessible entrances and drop-off lanes stay clear**, dust is kept away from air intakes, and elevations are phased so only one side of the building is ever under work. Office parks along the I-88 corridor usually trade the sidewalk problem for an access one — [scaffolding versus lifts](/blog/access-agreements-scaffolding-neighboring-property-masonry) explains how we choose.
 
 ## What drives facade repair cost in Naperville, IL
 
@@ -111,7 +111,7 @@ COI, W-9 and lien waivers on request. Our [commercial masonry](/commercial) and 
 
 ## Naperville and nearby
 
-In Naperville we also handle [commercial tuckpointing](/locations/commercial-tuckpointing-naperville-il), [caulking and joint sealant](/locations/caulking-naperville-il) and [parapet wall repair](/locations/parapet-wall-repair-naperville-il). Nearby, see [commercial façade repair in Downers Grove](/locations/facade-repair-downers-grove-il) and [commercial masonry restoration in Wheaton](/locations/commercial-masonry-restoration-wheaton-il). Related service: [commercial masonry restoration](/services/commercial-masonry-restoration).
+In Naperville we also handle [commercial tuckpointing](/locations/commercial-tuckpointing-naperville-il), [caulking and joint sealant](/locations/caulking-naperville-il) and [parapet wall repair](/services/parapet-wall-repair). Nearby, see [commercial façade repair in Downers Grove](/locations/facade-repair-downers-grove-il) and [commercial masonry restoration in Wheaton](/locations/commercial-masonry-restoration-wheaton-il). Related service: [commercial masonry restoration](/services/commercial-masonry-restoration).
 
 ## Find the cause before you pay for the symptom
 

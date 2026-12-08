@@ -7,7 +7,7 @@ import Link from "next/link";
 export const metadata = {
   title: "Blog | Emerald Masonry LLC",
   description:
-    "Project updates, masonry tips, and restoration insights from Emerald Masonry LLC — Chicagoland's commercial masonry specialists.",
+    "Project updates, masonry tips, and restoration insights from Emerald Masonry LLC — tuckpointing, chimney and brick repair guides for Chicagoland homes and buildings.",
   keywords: [
     "masonry blog Chicago",
     "tuckpointing tips Chicagoland",
@@ -21,14 +21,22 @@ export const metadata = {
   openGraph: {
     title: "Blog | Emerald Masonry LLC",
     description:
-      "Project updates, masonry tips, and restoration insights from Emerald Masonry LLC — Chicagoland's commercial masonry specialists.",
+      "Project updates, masonry tips, and restoration insights from Emerald Masonry LLC — tuckpointing, chimney and brick repair guides for Chicagoland homes and buildings.",
     url: "https://emeraldmasonryil.com/blog",
     type: "website",
   },
 };
 
 export default function BlogPage() {
-  const posts = getAllPosts();
+  const posts = getAllPosts().map(({ slug, title, date, excerpt, service, location, image }) => ({
+    slug,
+    title,
+    date,
+    excerpt,
+    service,
+    location,
+    image,
+  }));
 
   return (
     <>

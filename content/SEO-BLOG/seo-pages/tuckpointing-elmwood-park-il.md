@@ -98,7 +98,7 @@ The village is roughly two square miles, built out largely between the 1920s and
 
 **The lots are narrow.** Village blocks run tight, with gangways between houses and alleys behind. That does not change the repair, but it absolutely changes staging, access and protection of the neighboring property — which is why we look at it in person before quoting.
 
-**Exposure is not equal.** The north and west elevations weather hardest, and on an Elmwood Park block the north wall is often the one facing a three-foot gangway that never dries out. Our page on [why north-facing brick deteriorates faster](/blog/why-north-facing-brick-deteriorate-faster) covers the mechanism.
+**Exposure is not equal.** The north and west elevations weather hardest, and on an Elmwood Park block the north wall is often the one facing a three-foot gangway that never dries out. Our page on [why north-facing brick deteriorates faster](/blog/why-houses-on-same-block-age-differently-masonry) covers the mechanism.
 
 We work the whole village — the blocks around the Conti Parkway circle and village hall, the residential grid north and south of Grand Avenue, the buildings along Harlem and North Avenue, and the streets running right up against the Chicago line at Mont Clare and Galewood.
 
@@ -153,7 +153,7 @@ Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor s
 
 ## Serving Elmwood Park and Neighboring Communities
 
-We serve all of 60707 and the surrounding area, including [Oak Park](/locations/tuckpointing-oak-park-il), [River Forest](/locations/historic-masonry-restoration-river-forest-il), [Forest Park](/locations/brick-replacement-forest-park-il), [Melrose Park](/locations/commercial-masonry-restoration-melrose-park-il) and [Cicero](/locations/tuckpointing-cicero-il). Elmwood Park owners taking on more than joints often start with [residential masonry restoration](/locations/residential-masonry-restoration-elmwood-park-il).
+We serve all of 60707 and the surrounding area, including [Oak Park](/locations/tuckpointing-oak-park-il), [River Forest](/locations/historic-masonry-restoration-river-forest-il), [Forest Park](/locations/brick-replacement-forest-park-il), [Melrose Park](/locations/commercial-masonry-restoration-melrose-park-il) and [Cicero](/services/tuckpointing). Elmwood Park owners taking on more than joints often start with [residential masonry restoration](/locations/residential-masonry-restoration-elmwood-park-il).
 
 ## Get a Free Tuckpointing Estimate in Elmwood Park
 

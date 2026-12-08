@@ -126,7 +126,7 @@ Buildings often have both, layered. A dock wall gets struck, the opening admits 
 ## Assessing a Strike Properly
 
 1. **Make it safe first.** Cordon off anything overhead or unstable. Displaced masonry above a dock, door or walkway is a falling hazard, not a scheduling item.
-2. **Document before anything is touched** — photographs from multiple distances and angles, with scale, plus the strike height and direction. On an insurance claim this record is the whole conversation, as covered in [masonry insurance claims in Illinois](/blog/masonry-insurance-claims-illinois).
+2. **Document before anything is touched** — photographs from multiple distances and angles, with scale, plus the strike height and direction. On an insurance claim this record is the whole conversation, as covered in [masonry insurance claims in Illinois](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim).
 3. **Sound the wall well beyond the break.** Tapping finds the drummy, hollow note of debonded units that look fine. This step defines the real scope.
 4. **Sight along the wall** for displacement, bowing or a course pushed out of plane.
 5. **Look for radiating cracks** — step cracks running up and away from the impact point.
@@ -186,7 +186,7 @@ The tempting move after a strike is to have maintenance mortar the broken units 
 
 Two regional factors turn a contained impact into a larger problem.
 
-**Freeze-thaw.** An opened or cracked wall admits water, and Chicagoland cycles through freezing and thawing dozens of times each winter. A strike in October that waits until spring is a materially bigger repair by March — the mechanism explained in [freeze-thaw masonry damage in Chicago](/blog/freeze-thaw-masonry-damage-chicago).
+**Freeze-thaw.** An opened or cracked wall admits water, and Chicagoland cycles through freezing and thawing dozens of times each winter. A strike in October that waits until spring is a materially bigger repair by March — the mechanism explained in [freeze-thaw masonry damage in Chicago](/blog/chicago-freeze-thaw-vs-national-averages).
 
 **De-icing salt at grade.** Dock aprons, drive aisles and garage entries get heavily salted, and salt-laden meltwater is absorbed by masonry at exactly the height where impact damage concentrates. Salts crystallise inside the pores and push the units apart from within, on top of everything the truck did — covered in [road salt and de-icer brick damage](/blog/road-salt-deicer-brick-damage-illinois).
 

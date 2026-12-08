@@ -1662,6 +1662,954 @@ const services: Service[] = [
     ],
     relatedServices: ["masonry-restoration", "limestone-sill-repair", "tuckpointing"],
   },
+
+  {
+    slug: "chimney-crown-repair",
+    title: "Chimney Crown Repair & Replacement",
+    subtitle: "Crown Sealing, Rebuilds & Cast Crowns",
+    tagline: "The crown is the roof of your chimney. When it cracks, water goes straight into the stack.",
+    description:
+      "The chimney crown is the sloped slab of mortar or concrete that caps the top of the brick stack and surrounds the flue liner. Its only job is to shed water away from the brickwork and off the edge of the chimney. On most Chicagoland homes, from brick bungalows to raised ranches and Georgians, the crown was originally troweled on with ordinary mortar mix, often too thin, with no overhang and no drip edge. After enough freeze-thaw winters it cracks, shrinks away from the flue tile, and starts letting water run directly down into the core of the chimney.\n\nOnce water gets past the crown it saturates the top courses of brick, freezes, and pushes mortar joints and brick faces apart from the inside. That is why a failed crown is so often the first domino in a chimney that later needs tuckpointing, brick replacement, or a partial rebuild. Catching it early is one of the most cost-effective repairs a homeowner can make.\n\nEmerald Masonry LLC repairs and replaces chimney crowns across Chicago and the suburbs. When a crown is structurally sound with only fine surface cracking, we clean it and seal the cracks with a flexible, crown-rated coating. When it is broken, loose, flat, or pulling away from the flue, we remove it down to sound brick and form a new crown with a proper slope, an overhang that throws water clear of the brick face, a drip edge underneath, and a bond break around the flue tile so the liner can expand with heat without cracking the new crown. We also check the top courses of brick and the flue tile while we are up there, because a new crown on loose brick will not last. Residential chimneys are our core work, and we handle commercial stacks and multi-flue chimneys on apartment buildings and two-flats as well.",
+    scope: [
+      "Crown inspection and moisture assessment",
+      "Crack sealing with flexible crown coating",
+      "Full crown tear-off and re-forming",
+      "Formed crowns with overhang and drip edge",
+      "Bond break around flue tiles",
+      "Top-course brick reset and repointing",
+      "Flue tile extension or replacement at the crown",
+      "Multi-flue and commercial stack crowns",
+    ],
+    heroImage: "/images/after-chimney.jpg",
+    diagnostics: [
+      {
+        title: "Cracks Across the Crown Surface",
+        description:
+          "Hairline map cracking is early wear and can often be sealed. Cracks that run edge to edge, open up in winter, or have plants or debris growing in them mean water is moving through the crown and into the stack.",
+      },
+      {
+        title: "Crown Separating From the Flue Tile",
+        description:
+          "A gap between the crown and the clay flue liner is one of the most common leak points we find. It happens when the crown was bonded tight to the flue with no room for thermal movement.",
+      },
+      {
+        title: "Flat Crown With No Overhang",
+        description:
+          "A crown that sits flush with the brick face lets water sheet straight down the top courses. Those bricks stay wet, and that is where spalling and open joints show up first.",
+      },
+      {
+        title: "Spalled or Loose Top Courses",
+        description:
+          "Flaking brick faces, eroded joints, or bricks that move by hand directly under the crown are signs that water has already been getting in. The brick needs to be reset before a new crown goes on.",
+      },
+      {
+        title: "Chunks of Crown on the Roof",
+        description:
+          "Pieces of mortar in the gutter or on the shingles below the chimney usually mean the crown is breaking apart. This is beyond sealing and needs replacement.",
+      },
+      {
+        title: "Water Stains Around the Fireplace or Attic Chase",
+        description:
+          "Staining on the ceiling near the chimney, damp smells from the fireplace, or rust on the damper can come from the crown, the cap, or the flashing. We check all three so the right one gets fixed.",
+      },
+    ],
+    gallery: [
+      { image: "/images/after-chimney.jpg", caption: "Chimney top restored with a sound, water-shedding crown" },
+      { image: "/images/after-chimney-2.jpg", caption: "Chimney stack repointed with the crown and top courses addressed together" },
+      { image: "/images/after-residential.jpg", caption: "Residential brick home with chimney and masonry in good repair" },
+    ],
+    faqs: [
+      {
+        question: "How do I know if my chimney crown needs repair or full replacement?",
+        answer:
+          "If the crown is still bonded to the brick, has a reasonable slope, and only shows fine surface cracks, sealing it is usually enough. If it is broken into pieces, loose, flat, pulling away from the flue, or sitting on loose brick, it needs to be removed and re-formed. We show you photos from the roof so you can see the condition yourself.",
+      },
+      {
+        question: "Can a cracked chimney crown cause a leak inside the house?",
+        answer:
+          "Yes. Water that gets through a cracked crown runs down inside the chimney structure and can show up as ceiling stains near the chimney, wet attic framing, damp firebox walls, or rust on the damper. It also saturates the brick from the inside, which leads to spalling and failed mortar over a few winters.",
+      },
+      {
+        question: "What is the difference between a chimney crown and a chimney cap?",
+        answer:
+          "The crown is the masonry or concrete slab that covers the top of the brick stack around the flue. The cap is the metal cover with a screen that sits over the flue opening itself to keep out rain, animals, and debris. A chimney usually needs both, and they protect different things.",
+      },
+      {
+        question: "How long does a properly built chimney crown last?",
+        answer:
+          "A crown that is formed with the right thickness, slope, overhang, drip edge, and a bond break at the flue will typically outlast a thin troweled mortar crown by many years. Lifespan depends on exposure, the condition of the brick underneath, and whether it is kept sealed, so we give you an honest expectation for your specific chimney.",
+      },
+      {
+        question: "Is crown sealant a real fix or just a temporary patch?",
+        answer:
+          "On a sound crown with fine cracks, a quality flexible crown coating is a legitimate repair that keeps water out and slows further cracking. On a crown that is broken, loose, or badly built, coating only delays the inevitable. We will tell you which situation you are in rather than selling a coating that will not hold.",
+      },
+      {
+        question: "Can chimney crown work be done in the winter in Chicago?",
+        answer:
+          "Crown work needs cement-based material to cure above freezing, so most crowns are scheduled spring through fall. When a crown is actively leaking in winter, we can sometimes install temporary protection and schedule the permanent repair for the first workable weather window.",
+      },
+      {
+        question: "Do you need to rebuild the top of the chimney to replace the crown?",
+        answer:
+          "Not always. If the top courses of brick are solid, the new crown goes right on them. If those bricks are loose or spalled from years of water, we reset or replace them first, which is sometimes called a partial rebuild. We confirm this during the inspection before quoting.",
+      },
+    ],
+    keywords: [
+      "chimney crown repair Chicago",
+      "chimney crown replacement Chicagoland",
+      "cracked chimney crown repair",
+      "chimney crown contractor near me",
+      "chimney crown sealing Cook County",
+      "chimney crown rebuild Palos Heights",
+      "concrete chimney crown southwest suburbs",
+      "chimney crown leaking",
+      "chimney crown vs chimney cap",
+      "chimney crown overhang drip edge",
+      "chimney top repair Chicago suburbs",
+      "chimney masonry contractor Chicago",
+      "bungalow chimney crown repair",
+      "chimney crown separating from flue",
+      "chimney leak repair Will County",
+      "chimney crown coating",
+      "chimney repair near me",
+      "residential chimney crown Illinois",
+    ],
+    aiSummary:
+      "Emerald Masonry LLC repairs and replaces chimney crowns across Chicagoland, sealing sound crowns and re-forming failed ones with proper slope, overhang, drip edge, and a flue bond break. Licensed, bonded and insured, led by career masons with decades of hands-on Chicagoland experience. Free estimates — call (708) 288-1696.",
+    materials: [
+      "Crown-rated concrete or high-strength crown mix",
+      "Flexible elastomeric crown sealant for sound crowns",
+      "Bond-break material around flue tiles",
+      "Forming lumber for overhang and drip-edge profile",
+      "Matched brick and mortar for top-course resets",
+      "Clay flue tile sections when the liner extension is damaged",
+    ],
+    priceFactors: [
+      "Seal-only repair vs. full tear-off and re-forming",
+      "Size of the chimney and number of flues",
+      "Roof pitch, height, and the access or roof protection needed",
+      "Condition of the top courses of brick under the crown",
+      "Whether the flue tile extension needs repair",
+      "Combining crown work with cap, flashing, or tuckpointing",
+    ],
+    comparisons: [
+      {
+        heading: "Sealing a crown vs. replacing it",
+        body:
+          "Sealing makes sense when the crown is still solid, bonded, and sloped, with only fine cracks. Replacement is the right call when the crown is broken, loose, flat, too thin, or sitting on deteriorated brick. Coating a failed crown wastes the money spent on the coating.",
+      },
+      {
+        heading: "Formed crown vs. troweled mortar crown",
+        body:
+          "A troweled mortar crown is quick and common but is usually thin, has no overhang, and cracks early. A formed crown is cast thicker with an overhang and drip edge that throws water clear of the brick, plus a bond break at the flue, so it resists cracking and protects the stack below it much better.",
+      },
+      {
+        heading: "Crown repair vs. full chimney repair",
+        body:
+          "If water damage is limited to the crown, crown work alone solves it. If the stack also has open joints, spalled brick, or failing flashing, it is more economical to handle everything in a single mobilization through our broader chimney repair service.",
+      },
+    ],
+    relatedServices: ["chimney-repair", "chimney-cap-repair", "chimney-flashing-repair", "tuckpointing", "brick-replacement"],
+  },
+
+  {
+    slug: "chimney-flashing-repair",
+    title: "Chimney Flashing Repair",
+    subtitle: "Step, Counter & Cricket Flashing at the Roofline",
+    tagline: "Most chimney leaks start where brick meets roof. That joint is the flashing.",
+    description:
+      "Chimney flashing is the metal that seals the joint between the brick chimney and the roof. Because brick and roofing move differently, that seam cannot simply be caulked shut. Proper flashing uses two layers: step flashing woven into the shingles and turned up against the brick, and counter flashing set into a sawn mortar joint and folded down over the step pieces. Water hitting the chimney runs down the brick, over the counter flashing, onto the step flashing, and out onto the shingles. Wide chimneys also need a cricket, a small peaked saddle on the uphill side that splits water around the stack instead of letting it pool against the brick.\n\nOn many Chicagoland homes the flashing was never done this way. We regularly find flashing tucked behind a bead of roofing tar, face-nailed to the brick, or held on with caulk that dried out years ago. Counter flashing that was set into a joint can also work loose when the mortar in that reglet joint fails. The result is water running behind the metal, into the roof deck and attic, and sometimes down the inside of the chimney chase to ceilings and walls near the fireplace.\n\nEmerald Masonry LLC handles the masonry side of chimney flashing: cutting proper reglets into the mortar joints, setting and sealing counter flashing, repointing the joints around it, and coordinating or replacing step flashing and crickets as needed. Because we are masons, we can also repair the loose brick and failed joints that are often the real reason the flashing let go. We work on bungalows, raised ranches, two-flats, Georgians and larger homes across the suburbs, and on commercial roofs where masonry stacks or walls meet a membrane roof.",
+    scope: [
+      "Leak diagnosis at the chimney-to-roof joint",
+      "New counter flashing set into sawn reglets",
+      "Step flashing replacement and reintegration",
+      "Cricket (saddle) installation on wide chimneys",
+      "Repointing of reglet and roofline joints",
+      "Removal of tar and caulk patch repairs",
+      "Masonry repair at the base of the chimney",
+      "Commercial stack and wall flashing at membrane roofs",
+    ],
+    heroImage: "/images/after-chimney-2.jpg",
+    diagnostics: [
+      {
+        title: "Tar or Caulk Smeared at the Roofline",
+        description:
+          "Thick black tar or caulk along the base of the chimney usually means someone has been patching a leak rather than fixing the flashing. It traps water, cracks in the sun, and hides the real failure.",
+      },
+      {
+        title: "Counter Flashing Pulling Out of the Brick",
+        description:
+          "If the top edge of the metal is lifting away from the chimney, the mortar or sealant holding it in the reglet has failed. Water can run straight behind the flashing.",
+      },
+      {
+        title: "Water Stains on the Ceiling Near the Chimney",
+        description:
+          "A ceiling stain on the side of the room closest to the chimney, especially after wind-driven rain, points to the flashing or the brick just above it.",
+      },
+      {
+        title: "Wet or Rotted Roof Deck in the Attic",
+        description:
+          "Dark staining, soft sheathing, or wet insulation around the chimney chase in the attic shows water has been entering at the roofline for some time.",
+      },
+      {
+        title: "Debris and Ice Building Up Behind the Chimney",
+        description:
+          "Leaves, granules, or ice dams collecting on the uphill side of a wide chimney mean there is no cricket to divert water, and that side is taking the worst of it.",
+      },
+      {
+        title: "Open Mortar Joints Above the Flashing",
+        description:
+          "Even perfect flashing will leak if the brick above it is soaking up water through failed joints. Water travels down inside the brick and exits behind the metal.",
+      },
+    ],
+    gallery: [
+      { image: "/images/after-chimney-2.jpg", caption: "Chimney masonry repaired and resealed at the roofline" },
+      { image: "/images/after-chimney.jpg", caption: "Restored chimney with sound joints above the flashing line" },
+      { image: "/images/after-residential-2.jpg", caption: "Residential brick home with roofline masonry in good repair" },
+    ],
+    faqs: [
+      {
+        question: "Why does my chimney leak only when it rains hard or the wind blows?",
+        answer:
+          "Wind-driven rain pushes water against the chimney and up under any loose edge. That pattern usually points to counter flashing that has pulled away from the brick, missing step flashing, or open mortar joints just above the flashing line. Light rain may run off fine while heavy rain finds the gap.",
+      },
+      {
+        question: "Can chimney flashing just be resealed with caulk?",
+        answer:
+          "Caulk can buy a short amount of time, but it is not a lasting fix. Sealant along the top of properly set counter flashing is normal; sealant used in place of proper flashing is not. Tar and caulk dry out, crack, and often trap water. The lasting repair is counter flashing set into a reglet cut into the mortar joint.",
+      },
+      {
+        question: "Who should fix chimney flashing, a roofer or a mason?",
+        answer:
+          "Both trades touch it. Roofers typically handle step flashing woven into the shingles. The counter flashing is set into the brick, and the joints around it are masonry work. Because many flashing leaks are caused by failed brick and mortar, having a mason assess the chimney first avoids replacing metal that was not the actual problem.",
+      },
+      {
+        question: "What is a chimney cricket and do I need one?",
+        answer:
+          "A cricket is a small peaked saddle built on the uphill side of the chimney so water and snow are split around it instead of piling up against the brick. Wider chimneys benefit most. If your chimney is wide and you see debris or ice collecting behind it, a cricket is worth discussing.",
+      },
+      {
+        question: "Should I replace the flashing when I replace my roof?",
+        answer:
+          "It is a good time to do it, since the shingles around the chimney are already off. If the counter flashing is in good shape and properly set, it can sometimes stay. If it is face-nailed, caulked on, or the mortar around it is failing, replacing it with the roof avoids tearing into new shingles later.",
+      },
+      {
+        question: "How can I tell whether the leak is the flashing, the crown, or the cap?",
+        answer:
+          "Location and timing help. Stains near the base of the chimney or on the attic deck suggest flashing. Water in the firebox or on the damper suggests the crown, cap, or liner. Often more than one is failing. We inspect from the roof and the attic so the repair targets the actual source.",
+      },
+      {
+        question: "Do you repair flashing on commercial buildings?",
+        answer:
+          "Yes. We repair the masonry side of flashing where brick stacks, parapets, and walls meet flat or membrane roofs on commercial and multi-unit buildings, including cutting reglets and setting counter flashing, and we coordinate with the roofing contractor where membrane work is involved.",
+      },
+    ],
+    keywords: [
+      "chimney flashing repair Chicago",
+      "chimney flashing leak repair Chicagoland",
+      "chimney counter flashing replacement",
+      "chimney step flashing repair",
+      "chimney leaking at roofline",
+      "chimney cricket installation Chicago suburbs",
+      "chimney flashing contractor near me",
+      "reglet counter flashing masonry",
+      "chimney leak repair Cook County",
+      "chimney flashing Palos Heights",
+      "chimney flashing southwest suburbs",
+      "roof leak around chimney",
+      "chimney flashing vs caulk",
+      "chimney masonry repair near me",
+      "chimney flashing replacement Will County",
+      "commercial roof flashing masonry",
+      "ceiling stain near chimney",
+    ],
+    aiSummary:
+      "Emerald Masonry LLC repairs chimney flashing across Chicagoland, cutting reglets, setting new counter flashing, reintegrating step flashing, adding crickets, and repointing the brick that often causes flashing leaks. Licensed, bonded and insured, led by career masons with decades of hands-on Chicagoland experience. Free estimates — call (708) 288-1696.",
+    materials: [
+      "Aluminum, galvanized, or copper counter flashing",
+      "Step flashing sized to the roofing",
+      "Masonry-rated sealant for reglet joints",
+      "Matched mortar for repointing around the flashing",
+      "Sheet metal or framed crickets as needed",
+      "Ice and water underlayment at the chimney base",
+    ],
+    priceFactors: [
+      "Counter flashing only vs. full step and counter replacement",
+      "Chimney width and whether a cricket is needed",
+      "Roof pitch, height, and roof-protection requirements",
+      "Flashing metal selected (aluminum, galvanized, copper)",
+      "Amount of masonry repair needed above the flashing",
+      "Coordination with a roofing replacement in progress",
+    ],
+    comparisons: [
+      {
+        heading: "Reglet counter flashing vs. surface-mounted flashing",
+        body:
+          "Surface-mounted flashing is screwed or nailed to the brick face and depends entirely on caulk along the top edge. Reglet counter flashing is set into a sawn mortar joint, so water running down the brick passes over it. Reglet flashing is the durable choice on masonry.",
+      },
+      {
+        heading: "Flashing repair vs. chimney masonry repair",
+        body:
+          "If the brick and joints above the roofline are solid, new flashing alone stops the leak. If those joints are open or the brick is spalled, water will keep getting in behind new metal, so the masonry needs to be repaired at the same time.",
+      },
+      {
+        heading: "Tar patch vs. proper flashing",
+        body:
+          "A tar or caulk patch is fast and cheap but usually lasts a season or two and can hide rot underneath. Proper flashing costs more up front but is built to shed water for the life of the roof.",
+      },
+    ],
+    relatedServices: ["chimney-repair", "chimney-crown-repair", "chimney-cap-repair", "tuckpointing", "parapet-wall-repair", "caulking"],
+  },
+
+  {
+    slug: "chimney-cap-repair",
+    title: "Chimney Cap Installation & Repair",
+    subtitle: "Flue Caps, Multi-Flue Covers & Animal Screens",
+    tagline: "A small piece of metal that keeps rain, animals, and debris out of your flue.",
+    description:
+      "A chimney cap is the metal cover that sits over the flue opening at the top of the chimney. It has a solid top that keeps rain and snow from falling straight down the flue, and a mesh screen around the sides that keeps out birds, squirrels, raccoons, leaves, and sparks. Single-flue caps clamp or screw onto the clay flue tile. Multi-flue caps, sometimes called top-mount caps, cover the whole crown and every flue under it.\n\nWithout a cap, every rainstorm sends water straight down the flue. That water rusts dampers and fireplace components, soaks the smoke chamber, wets the inside of the brick, and can stain the exterior with rust or white efflorescence. Open flues are also a common entry point for animals nesting in the chimney, which creates blockages and odors. Caps that are rusted through, bent by wind, missing screens, or sized wrong for the flue cause the same problems.\n\nEmerald Masonry LLC installs and replaces chimney caps on homes across Chicago and the suburbs, from single-flue bungalow chimneys to multi-flue chimneys on two-flats, Georgians and larger homes. We measure each flue, select a cap that fits properly, and secure it so it stays on in high wind. Because a cap rests on the flue tile or crown, we also check those surfaces; a new cap fastened to a cracked crown or loose flue tile will not hold, and we will tell you if the crown needs work first. We do not service gas appliance venting or perform flue liner inspections; we handle the masonry and the cap, and recommend a certified chimney sweep for interior flue evaluation when it is needed.",
+    scope: [
+      "Single-flue cap installation",
+      "Multi-flue top-mount caps",
+      "Replacement of rusted or damaged caps",
+      "Animal and spark screen replacement",
+      "Stainless steel and copper cap options",
+      "Flue tile measurement and fit",
+      "Crown and flue tile check before installation",
+      "Caps on multi-unit and light commercial chimneys",
+    ],
+    heroImage: "/images/after-chimney.jpg",
+    diagnostics: [
+      {
+        title: "No Cap on the Flue",
+        description:
+          "An open flue lets rain fall straight into the chimney. If you can see the flue tile from the street with nothing over it, the chimney is taking water every time it rains.",
+      },
+      {
+        title: "Rust Streaks on the Chimney Brick",
+        description:
+          "Orange or brown streaks running down the brick often come from a rusting galvanized cap or rusting components inside the flue. A stainless or copper cap stops the source.",
+      },
+      {
+        title: "Animals in the Chimney",
+        description:
+          "Scratching, chirping, or odors from the fireplace mean something has gotten into the flue. A missing or torn screen is the usual entry point.",
+      },
+      {
+        title: "Cap Loose, Tilted, or Blown Off",
+        description:
+          "Caps fastened to cracked flue tile or with corroded clamps can loosen in wind. A cap lying on the roof or sitting crooked on the flue needs to be reset or replaced.",
+      },
+      {
+        title: "Water or Rust in the Firebox",
+        description:
+          "Rust on the damper, wet ash, or puddles in the firebox after rain often trace back to a missing or failed cap, though the crown or flashing can also be involved.",
+      },
+      {
+        title: "Clogged or Crushed Screen",
+        description:
+          "Screens packed with leaves or creosote, or crushed by debris, can restrict airflow. A damaged screen should be replaced rather than left in place.",
+      },
+      {
+        title: "Cracked or Short Flue Tile",
+        description:
+          "A single-flue cap needs a solid flue tile extension to clamp onto. If the tile is cracked, loose in the crown, or barely sticks up above it, the cap will not stay secure and the tile or mounting method needs to change.",
+      },
+    ],
+    gallery: [
+      { image: "/images/after-chimney.jpg", caption: "Chimney top protected and restored" },
+      { image: "/images/after-chimney-2.jpg", caption: "Chimney masonry restored with the top of the stack protected from weather" },
+      { image: "/images/after-residential-3.jpg", caption: "Residential brick home with chimney in good repair" },
+    ],
+    faqs: [
+      {
+        question: "Do I really need a chimney cap?",
+        answer:
+          "For most masonry chimneys, yes. A cap keeps rain from falling down the flue and keeps animals and debris out. It is one of the least expensive ways to protect the inside of a chimney and the fireplace below it.",
+      },
+      {
+        question: "What kind of chimney cap lasts longest?",
+        answer:
+          "Stainless steel and copper caps resist rust and generally last far longer than painted or galvanized steel caps, which can rust through and stain the brick. We will recommend the material that makes sense for your chimney and budget.",
+      },
+      {
+        question: "What is the difference between a single-flue cap and a multi-flue cap?",
+        answer:
+          "A single-flue cap fits over one flue tile. A multi-flue cap is a larger cover that mounts to the crown and protects all the flues at once. Chimneys with two or more flues, or flue tiles too short or damaged to hold a clamp, are often better served by a multi-flue cap.",
+      },
+      {
+        question: "Can a chimney cap stop my chimney from leaking?",
+        answer:
+          "It stops water entering through the flue opening. It will not stop leaks from a cracked crown, failed flashing, or open mortar joints. If you have a leak, we check all of those so the cap is not the only thing fixed when something else is also failing.",
+      },
+      {
+        question: "How do I keep birds and squirrels out of my chimney?",
+        answer:
+          "A properly sized cap with an intact mesh screen is the standard solution. If an animal is already inside, have it removed first, then cap the chimney so it cannot return.",
+      },
+      {
+        question: "Does Emerald Masonry clean chimneys or inspect flue liners?",
+        answer:
+          "No. We handle the masonry and the cap. For flue cleaning, liner inspections, and appliance venting questions, we recommend a certified chimney sweep. If the sweep finds masonry problems, we can take care of those.",
+      },
+      {
+        question: "Will a chimney cap affect how my fireplace drafts?",
+        answer:
+          "A correctly sized cap with an open screen should not restrict draft in normal use. Problems usually come from caps that are too small for the flue, set too low over the tile, or have screens clogged with debris. We size the cap to the flue and leave proper clearance above the opening.",
+      },
+      {
+        question: "Why did my chimney cap blow off, and can it be reattached?",
+        answer:
+          "Caps usually come off because the clamps corroded, the screws loosened, or the flue tile they were attached to cracked. If the cap is undamaged and the flue tile is sound, it can sometimes be reset with new stainless fasteners. If the tile is cracked or the cap is rusted, we replace it or switch to a crown-mounted multi-flue cap.",
+      },
+    ],
+    keywords: [
+      "chimney cap installation Chicago",
+      "chimney cap replacement Chicagoland",
+      "chimney cap repair near me",
+      "multi-flue chimney cap",
+      "stainless steel chimney cap Chicago suburbs",
+      "copper chimney cap installation",
+      "chimney animal screen",
+      "keep animals out of chimney",
+      "rain in fireplace fix",
+      "chimney cap Cook County",
+      "chimney cap Palos Heights",
+      "chimney cap southwest suburbs",
+      "rust stains on chimney brick",
+      "chimney cap vs chimney crown",
+      "chimney top repair near me",
+      "chimney cap Will County",
+    ],
+    aiSummary:
+      "Emerald Masonry LLC installs and replaces chimney caps across Chicagoland, including single-flue and multi-flue stainless or copper caps with animal screens, and checks the crown and flue tile first so the cap stays secure. Licensed, bonded and insured, led by career masons with decades of experience. Free estimates — call (708) 288-1696.",
+    materials: [
+      "Stainless steel single-flue caps",
+      "Stainless or copper multi-flue top-mount caps",
+      "Stainless mesh animal and spark screens",
+      "Stainless fasteners and clamps",
+      "Masonry anchors for crown-mounted caps",
+    ],
+    priceFactors: [
+      "Single-flue vs. multi-flue cap",
+      "Cap material (stainless steel or copper)",
+      "Flue size and whether a custom size is needed",
+      "Roof pitch, height, and access",
+      "Condition of the crown and flue tile the cap mounts to",
+      "Combining cap installation with crown or chimney repair",
+    ],
+    comparisons: [
+      {
+        heading: "Chimney cap vs. chimney crown",
+        body:
+          "The cap covers the flue opening and keeps rain and animals out of the flue. The crown is the masonry slab covering the top of the brick around the flue. Both are needed, and a cap cannot make up for a cracked crown.",
+      },
+      {
+        heading: "Single-flue cap vs. multi-flue cap",
+        body:
+          "Single-flue caps are smaller and fit one flue tile. Multi-flue caps cover the whole top of the chimney, protect every flue at once, and also shield the crown from direct rain. On chimneys with several flues or damaged flue tile extensions, multi-flue caps are often the better choice.",
+      },
+      {
+        heading: "Stainless or copper vs. galvanized",
+        body:
+          "Galvanized caps cost less but tend to rust and can stain brick. Stainless and copper cost more and last far longer, which usually makes them the better long-term value.",
+      },
+      {
+        heading: "Cap now vs. cap with a crown repair",
+        body:
+          "If the crown and flue tile are solid, a cap can go on right away. If the crown is cracked or the flue tile is loose, it is better to repair the crown first and install the cap at the same time, so the cap is anchored to sound material and the roof is only accessed once.",
+      },
+    ],
+    relatedServices: ["chimney-repair", "chimney-crown-repair", "chimney-flashing-repair", "masonry-sealing"],
+  },
+
+  {
+    slug: "loose-brick-repair",
+    title: "Loose Brick Repair",
+    subtitle: "Resetting Loose, Shifting & Missing Brick",
+    tagline: "A brick that moves by hand is a brick that is no longer part of the wall.",
+    description:
+      "Loose brick is brick that has lost its bond with the mortar around it. You may notice a brick that rocks when pushed, a step that shifts underfoot, a row of brick sliding off the top of a wall, or a gap where a brick has already fallen out. On Chicagoland homes we see it most on chimney tops, porch and stoop steps, brick piers and columns, garden and retaining walls, window sills, and the corners and top courses of exterior walls.\n\nThe cause is almost always water and freeze-thaw. Water gets into failed mortar joints, freezes, expands, and breaks the bond a little more each winter until the brick is held in place only by gravity. Other causes include rusting steel lintels pushing brick out over windows, settlement, tree roots, snow-plow and shovel impacts, and earlier repairs done with a smear of mortar instead of a proper reset. Loose brick on a chimney or on the edge of a step is also a safety issue, because it can fall or give way.\n\nEmerald Masonry LLC removes loose brick carefully, cleans every old mortar bed down to sound material, and resets each brick in fresh, matched mortar so it is fully bonded on all sides. Sound bricks are cleaned and reused so the repair blends in; cracked or spalled ones are replaced with the closest available match. Just as important, we find out why the brick came loose and fix that too, whether it is open joints above, a failed crown or cap, missing flashing, or a rusting lintel. Homeowners with brick bungalows, raised ranches, two-flats and Georgians make up most of this work, and we also reset loose brick on storefronts, multi-unit buildings and other commercial properties.",
+    scope: [
+      "Removal and reset of loose brick",
+      "Chimney top and crown-course brick resets",
+      "Porch step, stoop, and landing brick",
+      "Brick pier, column, and pillar resets",
+      "Garden wall and planter cap brick",
+      "Window sill and rowlock brick",
+      "Replacement of cracked or spalled units",
+      "Correcting the cause: joints, flashing, lintels",
+    ],
+    heroImage: "/images/after-brick-repair.jpg",
+    diagnostics: [
+      {
+        title: "Brick That Moves When Pushed",
+        description:
+          "If a brick rocks or shifts by hand, the mortar around it has failed completely. Nearby bricks are usually close behind.",
+      },
+      {
+        title: "Loose Brick at the Top of the Chimney",
+        description:
+          "The top courses of a chimney take the most water. Loose brick there is a falling hazard and often points to a failed crown or cap.",
+      },
+      {
+        title: "Shifting Steps and Stoops",
+        description:
+          "Brick treads and risers that rock underfoot or have open gaps are a trip hazard and let water into the step core, which speeds up the damage.",
+      },
+      {
+        title: "Brick Pushed Out Over Windows or Doors",
+        description:
+          "Brick bulging or loosening directly above an opening often means a rusting steel lintel is expanding and pushing the masonry out. The lintel must be addressed along with the brick.",
+      },
+      {
+        title: "Missing Brick or Gaps in a Wall",
+        description:
+          "A gap where a brick has already fallen out exposes the wall interior to water and pests. It should be filled with a properly bonded matching brick, not left open.",
+      },
+      {
+        title: "Loose Caps on Walls and Piers",
+        description:
+          "Cap bricks and coping on garden walls, porch walls, and piers often loosen first because they are exposed on top and on both sides.",
+      },
+      {
+        title: "Bulging or Leaning Sections",
+        description:
+          "When a group of bricks bulges out or leans rather than one brick rocking, the outer layer may be separating from the wall behind it. That calls for a closer look and often a section rebuild with new ties.",
+      },
+    ],
+    gallery: [
+      { image: "/images/after-brick-repair.jpg", caption: "Loose and damaged brick reset in matched mortar" },
+      { image: "/images/after-chimney.jpg", caption: "Chimney top brick reset and repointed" },
+      { image: "/images/after-residential.jpg", caption: "Residential brick exterior after masonry repair" },
+      { image: "/images/after-residential-2.jpg", caption: "Brick home with porch and wall masonry restored" },
+    ],
+    faqs: [
+      {
+        question: "Is a loose brick dangerous?",
+        answer:
+          "It can be. A loose brick at the top of a chimney or on a high wall can fall, and loose brick on steps can shift underfoot. Even where it is not an immediate hazard, a loose brick lets water into the wall and the damage spreads. It is worth having looked at promptly.",
+      },
+      {
+        question: "Can I just glue a loose brick back in place with construction adhesive?",
+        answer:
+          "We do not recommend it. Adhesive does not seal the joint against water, does not match the wall, and makes a proper repair harder later because it has to be ground off. A loose brick should be removed, the old mortar cleaned out, and the brick reset in fresh matched mortar.",
+      },
+      {
+        question: "Why do bricks keep coming loose in the same spot?",
+        answer:
+          "Because the cause was never fixed. Repeated loosening usually comes from water entering above that spot, through a failed crown, missing flashing, open joints, or a rusting lintel. Resetting the brick without fixing the water source just restarts the clock.",
+      },
+      {
+        question: "Can you reuse my original bricks so the repair does not show?",
+        answer:
+          "When the original bricks are sound, yes. We clean and reuse them, which gives the best match. Any brick that is cracked or spalled gets replaced with the closest available match in size, color, and texture.",
+      },
+      {
+        question: "What is the difference between loose brick repair and tuckpointing?",
+        answer:
+          "Tuckpointing replaces the outer depth of the mortar joints while the bricks stay in place. Loose brick repair takes the brick out entirely and resets it in a full bed of new mortar. Many walls need both, with loose bricks reset and the surrounding joints repointed.",
+      },
+      {
+        question: "How quickly can loose brick on a chimney or step be repaired?",
+        answer:
+          "Small resets are often quick jobs once scheduled, weather permitting, since mortar needs temperatures above freezing to cure. If there is an immediate safety concern, tell us when you call and we will prioritize it.",
+      },
+      {
+        question: "Do you repair loose brick on commercial buildings?",
+        answer:
+          "Yes. We reset loose brick on storefronts, apartment buildings, and other commercial properties, including parapets and upper elevations with the appropriate access equipment.",
+      },
+      {
+        question: "Should I remove a loose brick myself before it falls?",
+        answer:
+          "If a brick is at real risk of falling onto a walkway or driveway, it is reasonable to carefully remove it and keep it, since we can often reuse it. Do not pry at neighboring bricks or work from a roof or ladder you are not comfortable on. Keep the area below a loose chimney clear and call us to have it reset properly.",
+      },
+    ],
+    keywords: [
+      "loose brick repair Chicago",
+      "loose brick repair near me",
+      "reset loose bricks Chicagoland",
+      "loose chimney brick repair",
+      "loose brick steps repair",
+      "brick falling out of wall",
+      "loose brick porch repair Chicago suburbs",
+      "brick pier repair",
+      "loose brick on chimney top",
+      "brick mason Palos Heights",
+      "loose brick repair Cook County",
+      "loose brick southwest suburbs",
+      "missing brick replacement",
+      "brick wall cap repair",
+      "brick stoop repair Chicago",
+      "loose brick above window",
+      "brick repair contractor Will County",
+      "commercial brick repair Chicagoland",
+    ],
+    aiSummary:
+      "Emerald Masonry LLC repairs loose brick across Chicagoland, removing and resetting loose units on chimneys, steps, piers, and walls in fresh matched mortar and fixing the water or lintel problem that loosened them. Licensed, bonded and insured, led by career masons with decades of experience. Free estimates — call (708) 288-1696.",
+    materials: [
+      "Type N or Type S mortar matched to the existing wall",
+      "Lime-based mortar for older, softer brick",
+      "Salvaged original brick, cleaned and reused",
+      "Closest-match replacement brick for damaged units",
+      "Color-matched mortar pigments",
+      "Masonry ties where a brick wythe has separated",
+    ],
+    priceFactors: [
+      "Number of loose bricks and how spread out they are",
+      "Location (chimney top, steps, wall, pier) and access",
+      "Whether original brick can be reused or needs matching",
+      "Mortar color and hardness matching",
+      "Underlying cause that also needs repair",
+      "Combining resets with surrounding tuckpointing",
+    ],
+    comparisons: [
+      {
+        heading: "Resetting brick vs. replacing brick",
+        body:
+          "If the brick itself is intact and only the mortar failed, resetting it reuses the original and blends perfectly. If the brick is cracked, spalled, or crumbling, it needs to be replaced with a matching unit instead of reset.",
+      },
+      {
+        heading: "Loose brick repair vs. a partial rebuild",
+        body:
+          "A few scattered loose bricks are reset individually. When whole sections are loose, bulging, or leaning, such as the top several courses of a chimney or a failing pier, it is more reliable to take that section down and rebuild it.",
+      },
+      {
+        heading: "Professional reset vs. DIY adhesive",
+        body:
+          "Adhesive holds a brick in place for a while but does not seal the joint or match the wall, and it complicates a proper repair later. A mortar reset restores the bond and the weather seal.",
+      },
+      {
+        heading: "Fixing the brick vs. fixing the cause",
+        body:
+          "Resetting loose brick restores the wall, but if water is still entering from a failed crown, open joints above, or a rusting lintel, the same area will loosen again. A lasting repair addresses both the brick and the source of the problem.",
+      },
+    ],
+    relatedServices: ["brick-repair", "brick-replacement", "tuckpointing", "chimney-repair", "lintel-repair"],
+  },
+
+  {
+    slug: "spot-tuckpointing",
+    title: "Spot Tuckpointing",
+    subtitle: "Targeted Repointing Where the Wall Needs It",
+    tagline: "Not every wall needs a full repoint. Fix the failing areas before they spread.",
+    description:
+      "Spot tuckpointing means repointing only the areas of a wall where the mortar has failed, instead of the entire building. Mortar rarely wears out evenly. On a typical Chicagoland home the worst joints are where water concentrates: under gutters and downspouts, around window sills and openings, at corners, along the top of foundation walls, on the windward side of the house, and on chimneys. The rest of the wall may still have years of good life left.\n\nDone right, spot tuckpointing lets a homeowner deal with the joints that are actually letting water in now, at a fraction of the scope of a whole-house job, and plan the rest of the masonry over time. Done wrong, it leaves blotchy patches of mismatched mortar or thin skim coats over loose joints that fail within a season or two.\n\nEmerald Masonry LLC approaches spot tuckpointing the same way we approach full repointing. We grind each failing joint out to a sufficient depth for the new mortar to bond properly, clean out the dust, and pack new mortar in layers. We match the existing mortar's color, texture, and hardness as closely as possible and tool the joints to match the existing profile so the repair blends in. We also mark out the repair zones with you beforehand, so you know exactly which areas are included, and we will tell you honestly if the wall is far enough gone that spot work no longer makes sense. Most of this work is on brick bungalows, raised ranches, two-flats and Georgians, and we also handle targeted repointing on commercial and multi-unit elevations.",
+    scope: [
+      "Assessment and marking of failing joint areas",
+      "Repointing under gutters and downspouts",
+      "Repointing around windows, doors, and sills",
+      "Corner and pier repointing",
+      "Chimney spot tuckpointing",
+      "Foundation-line and grade-level joints",
+      "Mortar color, texture, and profile matching",
+      "Targeted repointing on commercial elevations",
+    ],
+    heroImage: "/images/after-residential.jpg",
+    diagnostics: [
+      {
+        title: "Failing Joints Concentrated in One Area",
+        description:
+          "When the mortar is recessed or crumbling in a few zones but tight everywhere else, spot tuckpointing is usually the right scope.",
+      },
+      {
+        title: "Erosion Below Gutters and Downspouts",
+        description:
+          "Overflowing gutters and short downspouts soak the same patch of wall every storm. Those joints often fail years before the rest of the wall.",
+      },
+      {
+        title: "Open Joints Around Windows",
+        description:
+          "Joints at the corners of window openings and under sills take concentrated runoff and movement. Open joints here often lead to interior leaks around the frame.",
+      },
+      {
+        title: "Weathered Windward Elevation",
+        description:
+          "One side of the house taking the brunt of wind-driven rain may need repointing while the sheltered sides do not.",
+      },
+      {
+        title: "Mortar Crumbling at Grade",
+        description:
+          "Joints near the ground take splash-back, snow, and salt. Repointing these before they let water into the foundation wall is a smart, contained repair.",
+      },
+      {
+        title: "Earlier Patches Failing",
+        description:
+          "Skim-coated or smeared joints from past quick fixes often peel away. Those areas need to be ground out and properly repointed.",
+      },
+      {
+        title: "Joints Failing Above Steel Lintels",
+        description:
+          "Cracked or open joints right above a window or garage door can be a sign of a rusting lintel. Spot tuckpointing there only holds if the lintel is sound, so we check it before quoting.",
+      },
+    ],
+    gallery: [
+      { image: "/images/after-residential.jpg", caption: "Residential brick with failing joints repointed and blended" },
+      { image: "/images/after-residential-3.jpg", caption: "Targeted repointing on a residential elevation" },
+      { image: "/images/after-chimney-2.jpg", caption: "Chimney joints repointed where weather exposure was worst" },
+      { image: "/images/after-commercial.jpg", caption: "Repointed commercial brick elevation" },
+    ],
+    faqs: [
+      {
+        question: "Can I just tuckpoint part of my house instead of the whole thing?",
+        answer:
+          "Often, yes. If the failing mortar is concentrated in a few areas, spot tuckpointing those areas is a legitimate, cost-effective repair. If the mortar is failing across most of the wall, spot work becomes a series of patches and a full repoint is usually the better value.",
+      },
+      {
+        question: "Will spot tuckpointing stand out from the rest of the wall?",
+        answer:
+          "Some difference is normal at first, since new mortar is cleaner than mortar that has weathered for decades. We match color, sand texture, and joint profile as closely as possible, and the repair typically blends further as it weathers. Careful matching is what separates good spot work from obvious patches.",
+      },
+      {
+        question: "How do you decide which areas need spot tuckpointing?",
+        answer:
+          "We probe joints, look for recessed, cracked, or crumbling mortar, and check where water concentrates, such as under gutters and around windows. We mark the repair zones and walk them with you so the scope is clear before work starts.",
+      },
+      {
+        question: "Is spot tuckpointing a temporary fix?",
+        answer:
+          "Not when it is done properly. Joints that are ground out to sound depth and repointed with matched mortar are a permanent repair for those joints. What spot tuckpointing does not do is renew the joints we did not touch, so the rest of the wall will need attention in time.",
+      },
+      {
+        question: "Should I fix my gutters before spot tuckpointing?",
+        answer:
+          "Yes, if they are overflowing onto the brick. Concentrated runoff is a leading cause of localized mortar failure. Repointing below a gutter that still dumps water on the wall shortens the life of the repair.",
+      },
+      {
+        question: "Can spot tuckpointing be done on a chimney?",
+        answer:
+          "Yes. Chimneys often have localized joint failure at the top courses and on the weather side. Spot tuckpointing those areas, along with checking the crown and cap, is a common and sensible repair.",
+      },
+      {
+        question: "Does spot tuckpointing make sense on a commercial building?",
+        answer:
+          "It can, especially for property managers handling one problem elevation, a parapet, or the area around a leaking window ahead of a planned full repoint. We document the repaired zones so they can be tracked over time.",
+      },
+      {
+        question: "How deep do you grind out the joints for spot tuckpointing?",
+        answer:
+          "We grind out the mortar joints to a sufficient depth for the new mortar to bond properly, removing all loose and deteriorated material until we reach sound mortar. Shallow surface work is what causes spot repairs to fail, so spot work gets the same depth as a full repoint.",
+      },
+    ],
+    keywords: [
+      "spot tuckpointing Chicago",
+      "spot tuckpointing near me",
+      "partial tuckpointing cost factors",
+      "targeted repointing Chicagoland",
+      "tuckpointing small area",
+      "spot repointing brick house",
+      "tuckpointing under gutters",
+      "tuckpointing around windows",
+      "spot tuckpointing Cook County",
+      "spot tuckpointing Palos Heights",
+      "tuckpointing southwest suburbs",
+      "bungalow tuckpointing Chicago",
+      "chimney spot tuckpointing",
+      "tuckpointing repair contractor near me",
+      "mortar repair small section",
+      "spot tuckpointing vs full tuckpointing",
+      "tuckpointing Will County",
+    ],
+    aiSummary:
+      "Emerald Masonry LLC provides spot tuckpointing across Chicagoland, grinding out and repointing only the failing mortar joints under gutters, around windows, at corners, and on chimneys with color- and profile-matched mortar. Licensed, bonded and insured, led by career masons with decades of experience. Free estimates — call (708) 288-1696.",
+    materials: [
+      "Type N or Type S mortar matched to the existing joints",
+      "Lime-based mortar for older, softer brick",
+      "Color-matched pigments and sand blends",
+      "Joint tools sized to the existing profile",
+      "Diamond-blade grinders for clean joint removal",
+    ],
+    priceFactors: [
+      "Square footage or linear footage of joints in the repair zones",
+      "Number and spread of separate repair areas",
+      "Height and access (ground level, ladders, scaffolding)",
+      "Mortar color, texture, and profile matching difficulty",
+      "Brick condition and whether any units need replacement",
+      "Chimney or upper-level areas requiring roof access",
+    ],
+    comparisons: [
+      {
+        heading: "Spot tuckpointing vs. full tuckpointing",
+        body:
+          "Spot tuckpointing fixes the failing areas now and leaves sound joints alone, which keeps the scope smaller. Full tuckpointing renews every joint on the wall or building and gives a uniform result. If failure is widespread, full repointing avoids paying for many separate patches over a few years.",
+      },
+      {
+        heading: "Spot tuckpointing vs. surface patching",
+        body:
+          "Surface patching smears new mortar over failing joints without removing the old material, and it typically peels away within a season or two. Spot tuckpointing grinds the joint out and repoints it to a sufficient depth to bond, so the repair lasts.",
+      },
+      {
+        heading: "Spot tuckpointing vs. sealing the brick",
+        body:
+          "A sealer cannot fix open or crumbling joints. Failing joints need to be repointed first; a breathable water repellent can then be considered afterward as added protection.",
+      },
+      {
+        heading: "Spot tuckpointing now vs. waiting for a full repoint",
+        body:
+          "Waiting to do everything at once can make sense if the failures are minor. But once joints are letting water in, that water damages brick, lintels, and interior finishes, so repairing the worst areas now and planning the full repoint later is usually the more economical path.",
+      },
+    ],
+    relatedServices: ["tuckpointing", "mortar-joint-repair", "brick-repair", "chimney-repair", "masonry-sealing"],
+  },
+
+  {
+    slug: "mortar-joint-repair",
+    title: "Mortar Joint Repair & Repointing",
+    subtitle: "Cracked, Recessed & Missing Joints, Matched and Restored",
+    tagline: "The joint is the part of the wall built to wear. Repair it correctly and the brick lasts.",
+    description:
+      "Mortar joint repair focuses on the condition of the joints themselves: cracked joints, joints that have recessed back from the brick face, joints with mortar missing entirely, and joints where an earlier repair was done with the wrong material or the wrong profile. It overlaps with tuckpointing, but the emphasis is different. Our tuckpointing service covers the full repointing of walls and buildings. Mortar joint repair is about diagnosing what is wrong with the joints, choosing the right mortar and joint profile for that wall, and deciding whether a small area or the whole wall should be repointed.\n\nThe type of failure tells you a lot. A stair-step crack that follows the joints usually points to movement or settlement. A single horizontal crack above a window can point to a lintel issue. Joints recessed evenly across a wall are simply weathered out. Hard gray mortar smeared over soft older joints will trap water and can damage the brick edges. Each of these needs a different response, and repointing without understanding the cause is how the same joints fail again.\n\nMortar matching matters as much as workmanship. New mortar should match the original in color and sand texture so the repair blends in, and in hardness so it stays the weaker element of the wall. Mortar is supposed to be the sacrificial part; if it is harder than the brick, the brick cracks instead. Joint profile matters too: concave, flush, raked, struck, and weathered joints all look different and shed water differently. Emerald Masonry LLC repairs mortar joints on homes and buildings across Chicagoland, including bungalows, raised ranches, two-flats, Georgians, and commercial walls, grinding joints out to a sufficient depth for the new mortar to bond properly and tooling them to the correct profile.",
+    scope: [
+      "Joint-by-joint condition assessment",
+      "Cracked joint diagnosis and repair",
+      "Recessed and missing joint repointing",
+      "Removal of hard or mismatched earlier repairs",
+      "Mortar color, sand, and hardness matching",
+      "Joint profile matching (concave, flush, raked, struck)",
+      "Small-area repair or whole-wall repointing",
+      "Residential and commercial walls",
+    ],
+    heroImage: "/images/after-residential-2.jpg",
+    diagnostics: [
+      {
+        title: "Stair-Step Cracks Through the Joints",
+        description:
+          "Diagonal cracks that follow the mortar joints like stairs usually indicate movement or settlement. The joints can be repaired, but the cause should be identified first so the crack does not reopen.",
+      },
+      {
+        title: "Recessed Joints",
+        description:
+          "Mortar that has eroded back from the brick face leaves a ledge that holds water against the wall. Once joints are noticeably recessed, they need repointing.",
+      },
+      {
+        title: "Missing Mortar",
+        description:
+          "Joints with mortar gone entirely leave open paths for water, insects, and drafts into the wall. These need to be filled to full depth, not just surfaced.",
+      },
+      {
+        title: "Hairline Cracks Between Mortar and Brick",
+        description:
+          "A thin crack along the edge where mortar meets brick means the bond has broken. Water wicks into that gap and freezes, widening it each winter.",
+      },
+      {
+        title: "Hard Gray Patches on Older Brick",
+        description:
+          "Bright gray, hard mortar smeared over softer original joints often comes from an earlier repair. It can trap water and chip the brick edges, and should be carefully removed and repointed with compatible mortar.",
+      },
+      {
+        title: "Wrong Joint Profile From Past Repairs",
+        description:
+          "Joints that are smeared wide, sit proud of the brick, or do not match the tooling around them look patched and often shed water poorly. Repointing to the original profile fixes both.",
+      },
+    ],
+    gallery: [
+      { image: "/images/after-residential-2.jpg", caption: "Residential brick with mortar joints repaired and profile matched" },
+      { image: "/images/after-brick-repair.jpg", caption: "Cracked joints and brick repaired together" },
+      { image: "/images/after-residential-3.jpg", caption: "Repointed joints blended into the existing wall" },
+      { image: "/images/after-commercial-2.jpg", caption: "Commercial brick joints repointed" },
+    ],
+    faqs: [
+      {
+        question: "What is the difference between mortar joint repair and tuckpointing?",
+        answer:
+          "They overlap. Tuckpointing usually describes repointing large areas or entire walls. Mortar joint repair focuses on diagnosing and fixing specific joint problems, such as cracked, recessed, missing, or badly patched joints, and deciding whether a small area or the whole wall should be repointed. Both involve grinding out old mortar and packing new mortar.",
+      },
+      {
+        question: "Why are the mortar joints on my brick house cracking?",
+        answer:
+          "Common causes include freeze-thaw weathering, water from gutters or failed flashing, normal settlement, rusting lintels over openings, and earlier repairs done with mortar that was too hard. A stair-step crack pattern often points to movement. Identifying the cause is the first step to making sure the repair holds.",
+      },
+      {
+        question: "Can I just fill cracked mortar joints with caulk or new mortar on top?",
+        answer:
+          "Smearing mortar or caulk over a cracked or recessed joint does not bond and usually comes loose within a season or two. The joint needs to be ground out to a sufficient depth for the new mortar to bond properly, then repacked.",
+      },
+      {
+        question: "How do you match the mortar color on an older brick home?",
+        answer:
+          "We compare the existing mortar's color and sand texture in daylight, adjust the sand and pigment blend, and look at test samples against the wall before committing. Newly cured mortar starts a little brighter and tends to blend as it weathers.",
+      },
+      {
+        question: "Why does mortar hardness matter?",
+        answer:
+          "Mortar is meant to be weaker than the brick so that stress and moisture work through the joint instead of the brick. Mortar that is too hard, which is common in DIY and quick repairs on older homes, can cause brick edges and faces to crack and spall.",
+      },
+      {
+        question: "What joint profile does my house have, and does it matter?",
+        answer:
+          "Most Chicagoland brick homes have concave joints, though flush, raked, struck, and weathered joints are also common, especially on older or custom homes. Matching the profile keeps the repair from looking patched, and concave and weathered joints also shed water better than deeply raked ones.",
+      },
+      {
+        question: "Should I repair a small area or repoint the whole wall?",
+        answer:
+          "If failing joints are limited to a few zones and the rest of the mortar is sound, small-area repair is reasonable. If cracked or recessed joints are spread across most of the wall, repointing the whole wall is usually the better value and gives a uniform appearance. We will show you what we find so the decision is yours.",
+      },
+      {
+        question: "Do cracked mortar joints mean my foundation is failing?",
+        answer:
+          "Not necessarily. Many cracks come from normal settlement or weathering. Wide, growing, or offset cracks, or cracks accompanied by sticking doors and sloping floors, should be looked at more closely. We will tell you when a crack pattern warrants a structural evaluation beyond masonry repair.",
+      },
+    ],
+    keywords: [
+      "mortar joint repair Chicago",
+      "mortar joint repair near me",
+      "repointing brick Chicagoland",
+      "cracked mortar joints repair",
+      "recessed mortar joints",
+      "missing mortar between bricks",
+      "stair step crack brick repair",
+      "mortar color matching Chicago",
+      "mortar joint profile matching",
+      "concave mortar joint repair",
+      "repointing contractor Cook County",
+      "mortar repair Palos Heights",
+      "mortar joint repair southwest suburbs",
+      "brick mortar crumbling repair",
+      "soft mortar old brick house",
+      "repointing vs tuckpointing",
+      "mortar joint repair Will County",
+      "commercial repointing Chicagoland",
+      "mortar repair bungalow Chicago",
+    ],
+    aiSummary:
+      "Emerald Masonry LLC repairs mortar joints across Chicagoland, diagnosing cracked, recessed, and missing joints, then repointing with mortar matched in color, texture, hardness, and joint profile, for small areas or whole walls. Licensed, bonded and insured, led by career masons with decades of experience. Free estimates — call (708) 288-1696.",
+    materials: [
+      "Type N mortar for most residential brick",
+      "Type S mortar where higher strength is warranted",
+      "Lime-based mortar for older, softer brick",
+      "Sand and pigment blends for color and texture matching",
+      "Joint tools for concave, flush, raked, struck, and weathered profiles",
+      "Diamond-blade grinders and hand tools for careful joint removal",
+    ],
+    priceFactors: [
+      "Linear footage of joints to repair",
+      "Small-area repair vs. whole-wall repointing",
+      "Removal of hard or mismatched earlier repairs",
+      "Mortar color, hardness, and profile matching",
+      "Height and access",
+      "Any underlying cause that also needs work (lintels, flashing, drainage)",
+    ],
+    comparisons: [
+      {
+        heading: "Mortar joint repair vs. full tuckpointing",
+        body:
+          "Mortar joint repair targets specific joint problems and decides the right scope from there. Full tuckpointing renews every joint across a wall or building. When joint failure is widespread, mortar joint repair turns into a full repoint; when it is localized, a smaller scope is enough.",
+      },
+      {
+        heading: "Small-area repair vs. whole-wall repointing",
+        body:
+          "Small-area repair is efficient when problems are concentrated and the remaining mortar is sound. Whole-wall repointing makes sense when failing joints are spread out, when the wall has many past patches, or when a uniform appearance matters.",
+      },
+      {
+        heading: "Matched mortar vs. off-the-shelf mortar",
+        body:
+          "Bagged gray mortar is convenient but rarely matches the color or hardness of an existing wall, especially on older homes. Matched mortar blends in and stays softer than the brick, so the joint, not the brick, takes the wear.",
+      },
+    ],
+    relatedServices: ["tuckpointing", "spot-tuckpointing", "brick-repair", "historic-masonry-restoration", "lintel-repair"],
+  },
 ];
 
 export default services;

@@ -106,7 +106,7 @@ We give a written, itemized estimate after a free on-site assessment.
 
 Palos Park mixes custom homes from the 1950s through the 1990s with older cottages and stone houses, spread across hilly, heavily wooded lots near the Cook County forest preserves and along Southwest Highway. Foundations range from concrete block to fieldstone. Mature oaks and maples mean full gutters every fall. The combination of slope, water and trees is why foundation work here is about drainage as much as masonry.
 
-If the brick above grade needs work, see our [Palos Park tuckpointing](/locations/tuckpointing-palos-park-il) page. We also repair foundations in [Worth](/locations/foundation-masonry-repair-worth-il) and serve neighboring [Palos Heights](/locations/tuckpointing-palos-heights-il).
+If the brick above grade needs work, see our [Palos Park tuckpointing](/locations/tuckpointing-palos-park-il) page. We also repair foundations in [Worth](/locations/foundation-masonry-repair-worth-il) and serve neighboring [Palos Heights](/services/tuckpointing).
 
 ## Why Palos Park homeowners call Emerald
 

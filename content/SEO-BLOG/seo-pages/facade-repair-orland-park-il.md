@@ -65,7 +65,7 @@ So on every Orland Park façade we assess, **penetration and anchor closure is a
 
 ## Three more conditions specific to this stock
 
-**Long unjointed runs.** A big-box or strip elevation can run a hundred feet or more without a movement joint. Fired brick expands irreversibly over its first decades, and an unjointed run relieves that growth at a corner or an opening. That is why these buildings crack in the same place after every repointing. See [why brick buildings need expansion and movement joints](/blog/masonry-expansion-joints-why-brick-buildings-need-them).
+**Long unjointed runs.** A big-box or strip elevation can run a hundred feet or more without a movement joint. Fired brick expands irreversibly over its first decades, and an unjointed run relieves that growth at a corner or an opening. That is why these buildings crack in the same place after every repointing. See [why brick buildings need expansion and movement joints](/blog/masonry-sealants-silicone-urethane-hybrid-caulk).
 
 **Dissimilar-material transitions.** Brick to EIFS, brick to cast stone, brick to metal panel. Each pair moves at a different rate and was detailed with sealant on day one. Sealant has a service life; the transition does not stop moving when it expires. We re-detail these with proper joint geometry and backer rod rather than caulking over the previous bead. Where thin manufactured stone is involved, [manufactured stone veneer failure](/blog/manufactured-stone-veneer-failure-repair-chicagoland) is worth reading first.
 
@@ -82,13 +82,13 @@ An Orland Park façade assessment is worth paying attention to only if it produc
 5. **An explicit can-wait list**, so deferral is a decision on the record rather than an omission
 6. **Access and staging assumptions**, because that is where two bids stop being comparable
 
-[How to read a masonry assessment report](/blog/how-to-read-masonry-assessment-report) covers what to look for in anyone's version of that document, including ours.
+[How to read a masonry assessment report](/blog/how-to-read-masonry-scope-of-work) covers what to look for in anyone's version of that document, including ours.
 
 ## Inspecting from the wall, not the parking lot
 
 A façade cannot be assessed from grade with a pair of binoculars. Brick has to be **sounded** to find units that have delaminated behind an intact face. Joints have to be **probed** to find out whether the mortar is sandy at a quarter inch or solid, which is the difference between full repointing and spot work. Coping joints have to be opened. Penetrations have to be counted at arm's length.
 
-That means access — a lift over the parking field, or staging on one elevation at a time. [Scaffolding versus lifts on commercial masonry](/blog/scaffolding-vs-lifts-commercial-masonry) covers the trade-offs, and we resolve the choice at the assessment so it is priced in the scope instead of appearing later as a change order.
+That means access — a lift over the parking field, or staging on one elevation at a time. [Scaffolding versus lifts on commercial masonry](/blog/access-agreements-scaffolding-neighboring-property-masonry) covers the trade-offs, and we resolve the choice at the assessment so it is priced in the scope instead of appearing later as a change order.
 
 ## How we work with owners and managers
 
@@ -98,7 +98,7 @@ On an occupied Orland Park property that means phased pricing so ownership can f
 
 ## Orland Park and the surrounding area
 
-We work commercial and association stock throughout the southwest suburbs: [façade repair in Tinley Park](/locations/facade-repair-tinley-park-il), [commercial tuckpointing in Orland Park](/locations/commercial-tuckpointing-orland-park-il), [HOA and condo masonry repair in Orland Park](/locations/hoa-masonry-repair-orland-park-il), [commercial masonry in Tinley Park](/locations/commercial-masonry-tinley-park-il), [CMU block repair in Tinley Park](/locations/cmu-block-repair-tinley-park-il) and [residential masonry restoration in Orland Park](/locations/residential-masonry-restoration-orland-park-il). Related services: [commercial masonry restoration](/services/commercial-masonry-restoration), [caulking and joint sealant](/services/caulking), [tuckpointing and repointing](/services/tuckpointing), [parapet wall repair](/services/parapet-wall-repair) and [masonry sealing](/services/masonry-sealing). For owners and managers, our [commercial masonry](/commercial) and [property managers](/property-managers) pages set out how we scope, phase and document work.
+We work commercial and association stock throughout the southwest suburbs: [façade repair in Tinley Park](/locations/facade-repair-tinley-park-il), [commercial tuckpointing in Orland Park](/locations/commercial-tuckpointing-orland-park-il), [HOA and condo masonry repair in Orland Park](/locations/hoa-masonry-repair-orland-park-il), [commercial masonry in Tinley Park](/services/commercial), [CMU block repair in Tinley Park](/locations/cmu-block-repair-tinley-park-il) and [residential masonry restoration in Orland Park](/locations/residential-masonry-restoration-orland-park-il). Related services: [commercial masonry restoration](/services/commercial-masonry-restoration), [caulking and joint sealant](/services/caulking), [tuckpointing and repointing](/services/tuckpointing), [parapet wall repair](/services/parapet-wall-repair) and [masonry sealing](/services/masonry-sealing). For owners and managers, our [commercial masonry](/commercial) and [property managers](/property-managers) pages set out how we scope, phase and document work.
 
 ## Start with a real look at the wall
 

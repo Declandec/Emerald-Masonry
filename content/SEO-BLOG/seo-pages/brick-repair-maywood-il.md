@@ -66,11 +66,11 @@ Other repairs we routinely have to undo:
 - **Smeared face pointing** — mortar buttered over the surface of failing joints instead of the joints being cut back to sound material. It has no depth, no bond, and it traps water behind it.
 - **Overcut joints** from an aggressive angle grinder, which takes the arrises off soft brick and permanently widens every joint on the wall.
 - **Caulk in mortar joints** — flexible sealant used where mortar belonged, sealing water in rather than out.
-- **Painted or coated brick**, applied to hide spalling, which stops the wall drying outward and accelerates the damage underneath. See [why painted brick traps moisture](/blog/painted-brick-traps-moisture-masonry-repair-chicagoland-il).
+- **Painted or coated brick**, applied to hide spalling, which stops the wall drying outward and accelerates the damage underneath. See [why painted brick traps moisture](/blog/how-often-should-you-seal-brick).
 - **Mismatched replacement brick** — modern units set into a historic wall, differing in size, color and hardness, so the wall reads as patched forever and the new units behave differently in a freeze.
 - **Filled weep holes**, closing off the wall's drainage. Covered in [weep holes in masonry walls](/blog/weep-holes-masonry-walls).
 
-If any of that sounds like your building, the wall is not beyond help. It just means the scope starts one step earlier than you expected. More on the pattern in [why masonry repairs fail: contractor shortcuts](/blog/why-masonry-repairs-fail-contractor-shortcuts).
+If any of that sounds like your building, the wall is not beyond help. It just means the scope starts one step earlier than you expected. More on the pattern in [why masonry repairs fail: contractor shortcuts](/blog/how-to-spot-bad-tuckpointing-job-chicago).
 
 ## Signs Your Maywood Building Needs Brick Repair
 
@@ -148,7 +148,7 @@ Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor s
 
 ## Serving Maywood and West Cook County
 
-We work throughout 60153 — the residential grid, the Fifth Avenue and Madison Street corridors, the church and school properties, and the institutional buildings on the west side — plus neighboring [Forest Park](/locations/brick-replacement-forest-park-il), [Oak Park](/locations/tuckpointing-oak-park-il), [River Forest](/locations/historic-masonry-restoration-river-forest-il), [Westchester](/locations/brick-repair-westchester-il) and [Berwyn](/locations/tuckpointing-berwyn-il).
+We work throughout 60153 — the residential grid, the Fifth Avenue and Madison Street corridors, the church and school properties, and the institutional buildings on the west side — plus neighboring [Forest Park](/locations/brick-replacement-forest-park-il), [Oak Park](/locations/tuckpointing-oak-park-il), [River Forest](/locations/historic-masonry-restoration-river-forest-il), [Westchester](/services/brick-repair) and [Berwyn](/locations/tuckpointing-berwyn-il).
 
 ## Get a Free Brick Repair Assessment in Maywood
 

@@ -186,20 +186,20 @@ The cheapest thing an owner or board can do for a future claim costs nothing but
 - **Invoices and scopes** from prior masonry work, including the mortar specification
 - **A record of maintenance** — tuckpointing cycles, sealant renewal, gutter clearing
 
-That file is what turns "the wall was fine before the storm" from an assertion into evidence. For associations it also supports the reserve conversation, as covered in [HOA masonry maintenance budgets](/blog/hoa-masonry-maintenance-budgets).
+That file is what turns "the wall was fine before the storm" from an assertion into evidence. For associations it also supports the reserve conversation, as covered in [HOA masonry maintenance budgets](/blog/multi-year-masonry-program-associations-portfolios-il).
 
 ## Chicagoland Context
 
 The region produces both halves of this problem generously. **Straight-line wind events, derechos, spring and summer hail, and severe thunderstorm gusts** supply the sudden causes, and they hit chimneys and parapets hardest because those are the most exposed, least supported masonry on any building.
 
-Meanwhile the climate supplies the gradual cause continuously: dozens of **freeze-thaw cycles** each winter, water entering a joint, freezing, expanding roughly nine percent, and forcing the masonry apart — the mechanism set out in [freeze-thaw masonry damage in Chicago](/blog/freeze-thaw-masonry-damage-chicago). Add a century of soft common brick and lime mortar across the older stock, plus heavy de-icing salt at grade, and most Chicagoland buildings carry real deterioration before any storm arrives.
+Meanwhile the climate supplies the gradual cause continuously: dozens of **freeze-thaw cycles** each winter, water entering a joint, freezing, expanding roughly nine percent, and forcing the masonry apart — the mechanism set out in [freeze-thaw masonry damage in Chicago](/blog/chicago-freeze-thaw-vs-national-averages). Add a century of soft common brick and lime mortar across the older stock, plus heavy de-icing salt at grade, and most Chicagoland buildings carry real deterioration before any storm arrives.
 
 Which is precisely why the separation has to be done building by building, on evidence.
 
 ## Related Reading and Services
 
-- [Masonry insurance claims in Illinois](/blog/masonry-insurance-claims-illinois) — coverage categories and working through a claim
-- [Post-storm masonry inspection checklist](/blog/post-storm-masonry-inspection-checklist) — what to walk immediately
+- Masonry insurance claims in Illinois — coverage categories and working through a claim
+- Post-storm masonry inspection checklist — what to walk immediately
 - [Emergency masonry: brick fell off the house](/blog/emergency-masonry-brick-fell-off-house) — first response
 - [Commercial masonry restoration](/services/commercial-masonry-restoration) and [insurance restoration work](/insurance-restoration)
 - [Chimney repair](/services/chimney-repair) and [parapet wall repair](/services/parapet-wall-repair) — the two elements most claims involve

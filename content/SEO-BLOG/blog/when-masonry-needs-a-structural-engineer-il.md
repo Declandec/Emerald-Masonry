@@ -218,7 +218,7 @@ We do not price movement cracks over the phone, because the diagnosis is most of
 - [Tuckpointing and repointing](/services/tuckpointing) — joints cut to sound depth in compatible mortar
 - [Lintel repair](/services/lintel-repair) — the other cause of cracking above openings
 - [Parapet wall repair](/services/parapet-wall-repair) — out-of-plumb and deteriorated roof-edge masonry
-- Further reading: [hairline vs. structural cracks in brick](/blog/hairline-vs-structural-cracks-brick) and [why brick walls bow and bulge](/blog/why-brick-walls-bow-and-bulge)
+- Further reading: [hairline vs. structural cracks in brick](/blog/step-cracks-in-brick-walls-chicago) and why brick walls bow and bulge
 
 ## The short version
 

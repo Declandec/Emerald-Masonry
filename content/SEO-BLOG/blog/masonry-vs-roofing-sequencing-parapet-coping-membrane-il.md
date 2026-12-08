@@ -80,7 +80,7 @@ At the top of a parapet, five details stack on top of each other within about a 
 
 Look at that middle row. **The counterflashing is the single most commonly unassigned element on a combined roof-and-masonry project**, and it is the piece that makes the whole assembly work. A roofer who assumes the mason is setting it, and a mason who assumes the roofer is, will both finish their contract and leave a gap.
 
-The second problem is the coping. A parapet is a wall exposed on both faces with a horizontal top — the worst condition masonry can be asked to occupy. Water enters through open coping joints, runs down inside the parapet core where nothing dries, and emerges on the inside face of the wall well below and often laterally away from where it got in. Our guide to [coping and roofline masonry leaks](/blog/coping-roofline-masonry-leaks) covers the mechanism, and [parapet wall failure signs](/blog/parapet-wall-failure-signs-commercial-buildings) covers how to read it from the roof.
+The second problem is the coping. A parapet is a wall exposed on both faces with a horizontal top — the worst condition masonry can be asked to occupy. Water enters through open coping joints, runs down inside the parapet core where nothing dries, and emerges on the inside face of the wall well below and often laterally away from where it got in. Our guide to coping and roofline masonry leaks covers the mechanism, and [parapet wall failure signs](/services/parapet-wall-repair) covers how to read it from the roof.
 
 ## Why masonry usually goes first
 
@@ -143,7 +143,7 @@ This one catches owners more than contractors.
 
 Membrane warranties are commonly conditioned on the termination not being disturbed and on the manufacturer being notified before other trades work on the roof. If masonry work follows a warranted roof — cutting a reglet, rebuilding coping, setting staging feet on the membrane — an owner can compromise a twenty-year warranty in an afternoon without anyone intending to.
 
-Equally, a masonry warranty is worth less than it looks if the water reaching the repointed wall is arriving from a roof detail the mason had no control over. [What a masonry warranty should cover](/blog/what-a-masonry-warranty-should-cover) sets out what to ask for. The short version for a combined project: **get both warranties in front of you before either trade starts, and make sure neither one excludes the interface.**
+Equally, a masonry warranty is worth less than it looks if the water reaching the repointed wall is arriving from a roof detail the mason had no control over. [What a masonry warranty should cover](/blog/what-a-masonry-estimate-should-include) sets out what to ask for. The short version for a combined project: **get both warranties in front of you before either trade starts, and make sure neither one excludes the interface.**
 
 ## The coordination that actually works
 

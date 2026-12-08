@@ -139,7 +139,7 @@ We do not quote stone work over the phone. Estimates are free, on site and writt
 
 Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential, and historic masonry restoration. Free on-site estimates — call **(708) 288-1696**.
 
-We work throughout Beverly and neighbouring [Mount Greenwood](/locations/tuckpointing-mount-greenwood-chicago-il), [Evergreen Park](/locations/brick-repair-evergreen-park-il), [Oak Lawn](/locations/tuckpointing-oak-lawn-il) and [Palos Heights](/locations/tuckpointing-palos-heights-il), for homeowners, property managers, HOAs, churches and insurance companies. $5,000 project minimum.
+We work throughout Beverly and neighbouring [Mount Greenwood](/locations/tuckpointing-chicago-il), [Evergreen Park](/locations/brick-repair-evergreen-park-il), [Oak Lawn](/locations/tuckpointing-oak-lawn-il) and [Palos Heights](/services/tuckpointing), for homeowners, property managers, HOAs, churches and insurance companies. $5,000 project minimum.
 
 ## Get a Free Beverly Limestone Assessment
 

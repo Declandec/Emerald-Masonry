@@ -120,7 +120,7 @@ We do not quote by the square foot sight unseen. Free on-site estimate, written 
 
 Palos Park's housing runs from older homes near the village center and the Metra station to mid-century brick, custom homes on large wooded parcels, and newer construction — with churches, the village hall area and institutional properties along 123rd and Southwest Highway.
 
-As the local masonry company we also serve [Palos Heights](/locations/brick-repair-palos-heights-il), [Palos Hills](/locations/efflorescence-waterproofing-palos-hills-il), [Orland Park](/locations/residential-masonry-restoration-orland-park-il) and [Lemont](/locations/historic-masonry-restoration-lemont-il). Palos Park owners frequently pair repointing with [chimney repair](/locations/chimney-repair-palos-park-il).
+As the local masonry company we also serve [Palos Heights](/locations/brick-repair-palos-heights-il), [Palos Hills](/services/waterproofing), [Orland Park](/locations/residential-masonry-restoration-orland-park-il) and [Lemont](/locations/historic-masonry-restoration-lemont-il). Palos Park owners frequently pair repointing with [chimney repair](/locations/chimney-repair-palos-park-il).
 
 Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential and historic masonry restoration. Free on-site estimates — call (708) 288-1696.
 

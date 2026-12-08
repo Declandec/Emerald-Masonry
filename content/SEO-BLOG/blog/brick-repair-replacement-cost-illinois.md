@@ -137,7 +137,7 @@ Matching mortar means matching **hardness first**, then color, sand and texture.
 
 Hardness is not a preference — it is a rule. **Mortar must be softer than the brick it holds**, so that seasonal movement and freeze-thaw stress land in the replaceable joint rather than in the brick face. Century-old Chicago brick is soft; a bagged Portland-heavy mix is hard. Using the wrong one produces a repair that looks flawless for two years and then spalls the brick around it.
 
-A custom-blended mortar — sand sourced to match, pigment adjusted, test panels laid — costs more than opening a bag. It is also the difference between a repair that disappears into the wall and one you see from the street forever. See [Type N vs. Type S mortar](/blog/type-n-vs-type-s-mortar-chicago) and [mortar color matching](/blog/mortar-color-matching-tuckpointing).
+A custom-blended mortar — sand sourced to match, pigment adjusted, test panels laid — costs more than opening a bag. It is also the difference between a repair that disappears into the wall and one you see from the street forever. See [Type N vs. Type S mortar](/blog/type-n-vs-type-s-mortar-chicago) and [mortar color matching](/blog/how-to-spot-bad-tuckpointing-job-chicago).
 
 ### 6. The water source
 
@@ -151,7 +151,7 @@ Brick does not spall for no reason. Something kept it wet: a downspout dischargi
 
 On older Chicagoland buildings, a surprising share of the scope is undoing previous work: hard mortar patches on soft brick, mortar smeared over failing joints instead of cut back, sealant packed into mortar joints, coatings applied over spalling, mortar filling the weep holes.
 
-Removing a hard patch from soft brick without damaging the brick is slow, careful, hand-tool work — often slower than the original repair took to install. It is legitimate scope, and a good estimate names it. See [why masonry repairs fail: contractor shortcuts](/blog/why-masonry-repairs-fail-contractor-shortcuts).
+Removing a hard patch from soft brick without damaging the brick is slow, careful, hand-tool work — often slower than the original repair took to install. It is legitimate scope, and a good estimate names it. See [why masonry repairs fail: contractor shortcuts](/blog/how-to-spot-bad-tuckpointing-job-chicago).
 
 ### 8. Everything found once the wall is open
 
@@ -170,7 +170,7 @@ Because they are frequently not describing the same job. The most common diverge
 - **What is included.** Water-source correction, weep clearing, cleaning down, protection of landscaping and neighboring property.
 - **Insurance and licensing.** A genuinely insured, licensed crew costs more per hour than one that is not, and that difference is real, not padding.
 
-Read the scopes side by side. If one bid is dramatically lower, the useful question is not "why are you cheaper" but **"what are you doing differently."** Related: [why commercial masonry bids vary](/blog/why-commercial-masonry-bids-vary) and [how to evaluate a masonry contractor's bid](/blog/how-to-evaluate-masonry-contractor-bid).
+Read the scopes side by side. If one bid is dramatically lower, the useful question is not "why are you cheaper" but **"what are you doing differently."** Related: [why commercial masonry bids vary](/blog/how-to-evaluate-masonry-contractor-bid) and [how to evaluate a masonry contractor's bid](/blog/how-to-evaluate-masonry-contractor-bid).
 
 ## The Illinois Context
 

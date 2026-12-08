@@ -120,7 +120,7 @@ Tinley Park spans the Cook–Will county line with no lake buffer, taking the fu
 
 That mix matters for sealing: **older solid masonry can genuinely benefit; modern veneer usually should not be blanket-sealed.**
 
-We work throughout 60477 and 60487, and also serve neighboring [Orland Park](/locations/residential-masonry-restoration-orland-park-il), [Mokena](/locations/masonry-restoration-mokena-il), [Oak Forest](/locations/chimney-repair-oak-forest-il) and [New Lenox](/locations/chimney-repair-new-lenox-il). Tinley Park owners frequently pair sealing with [tuckpointing](/locations/tuckpointing-tinley-park-il), [lintel repair](/locations/lintel-repair-tinley-park-il) or [chimney repair](/locations/chimney-repair-tinley-park-il).
+We work throughout 60477 and 60487, and also serve neighboring [Orland Park](/locations/residential-masonry-restoration-orland-park-il), [Mokena](/locations/masonry-restoration-mokena-il), [Oak Forest](/locations/chimney-repair-oak-forest-il) and [New Lenox](/locations/chimney-repair-new-lenox-il). Tinley Park owners frequently pair sealing with [tuckpointing](/services/tuckpointing), [lintel repair](/locations/lintel-repair-tinley-park-il) or [chimney repair](/locations/chimney-repair-tinley-park-il).
 
 Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential and historic masonry restoration. Free on-site estimates — call (708) 288-1696.
 

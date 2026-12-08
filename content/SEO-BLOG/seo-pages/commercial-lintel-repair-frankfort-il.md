@@ -110,7 +110,7 @@ Span width, from a window to a dock header · how much masonry above must be rem
 
 ## Serving Frankfort and Will County
 
-We repair and replace lintels throughout Frankfort's 60423 — the historic downtown, the Route 30 and LincolnWay corridors, and the industrial and multi-tenant buildings between them — and across Will, Cook and DuPage County. Related scopes on the same elevation often include [commercial tuckpointing in Frankfort](/locations/tuckpointing-contractor-frankfort-il), [brick repair in Frankfort](/locations/brick-repair-frankfort-il), [parapet wall repair in Frankfort](/locations/parapet-wall-repair-frankfort-il) and [masonry sealing in Frankfort](/locations/masonry-sealing-frankfort-il). We do the same work in Mokena, New Lenox, Tinley Park and Orland Park — see our [commercial masonry practice](/commercial) and our work with [general contractors](/general-contractors).
+We repair and replace lintels throughout Frankfort's 60423 — the historic downtown, the Route 30 and LincolnWay corridors, and the industrial and multi-tenant buildings between them — and across Will, Cook and DuPage County. Related scopes on the same elevation often include [commercial tuckpointing in Frankfort](/locations/tuckpointing-frankfort-il), [brick repair in Frankfort](/locations/brick-repair-frankfort-il), [parapet wall repair in Frankfort](/locations/parapet-wall-repair-frankfort-il) and [masonry sealing in Frankfort](/locations/masonry-sealing-frankfort-il). We do the same work in Mokena, New Lenox, Tinley Park and Orland Park — see our [commercial masonry practice](/commercial) and our work with [general contractors](/general-contractors).
 
 ## Why Frankfort Owners and Managers Call Emerald
 

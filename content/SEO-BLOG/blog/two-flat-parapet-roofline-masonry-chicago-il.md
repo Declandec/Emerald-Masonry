@@ -89,7 +89,7 @@ Here is why.
 
 > Water that enters through an open coping joint does not stay at the top. It runs down inside the parapet core, where nothing can dry, and continues until it meets the first obstruction — a flashing edge, a floor line, a steel member — then exits there. That exit point is frequently several feet below and a few feet sideways from the entry point, and it is inside the wall rather than under the membrane. A new roof does not touch any of it.
 
-So the diagnostic rule on a two-flat is: **if the stain is at the top of the wall or at the wall–ceiling junction rather than in the middle of the ceiling, suspect the parapet before the roof.** [Coping and roofline masonry leaks](/blog/coping-roofline-masonry-leaks) and [water coming through a brick wall](/blog/water-coming-through-brick-wall-causes) cover the paths in more detail.
+So the diagnostic rule on a two-flat is: **if the stain is at the top of the wall or at the wall–ceiling junction rather than in the middle of the ceiling, suspect the parapet before the roof.** [Coping and roofline masonry leaks](/blog/masonry-vs-roofing-sequencing-parapet-coping-membrane-il) and [water coming through a brick wall](/blog/water-coming-through-brick-wall-causes) cover the paths in more detail.
 
 ## The five things that fail, in the order we find them
 
@@ -107,7 +107,7 @@ A properly built parapet has a flashing at its base that turns water escaping in
 
 ### 4. Spalling and bulging
 
-Chicago's soft **common brick** on the parapet's inner face, saturated and freezing repeatedly, loses faces in plates. Left long enough the wall bulges or leans, at which point it stops being a water problem and becomes a falling-material problem over a sidewalk or a rear porch. [Chicago common brick and why it crumbles](/blog/chicago-common-brick-why-it-crumbles) covers the material; [parapet wall failure signs](/blog/parapet-wall-failure-signs-commercial-buildings) covers how to read the condition, and applies to a three-flat as much as to an office building.
+Chicago's soft **common brick** on the parapet's inner face, saturated and freezing repeatedly, loses faces in plates. Left long enough the wall bulges or leans, at which point it stops being a water problem and becomes a falling-material problem over a sidewalk or a rear porch. [Chicago common brick and why it crumbles](/blog/chicago-common-brick-why-it-crumbles) covers the material; [parapet wall failure signs](/services/parapet-wall-repair) covers how to read the condition, and applies to a three-flat as much as to an office building.
 
 ### 5. The cornice
 
@@ -164,7 +164,7 @@ You are the building manager. Two habits cover most of the risk:
 1. **Get on the roof once a year.** Look at the coping joints, the roof-side face of the parapet, the flashing at the base of the wall, the scupper or drain, and the chimney while you are up there. Photograph it, dated, so next year is a comparison.
 2. **Look again after severe weather** — high wind, hail, a hard freeze-thaw swing — and treat any debris on the roof or the sidewalk as a reason to look up rather than to sweep.
 
-And the other half of water management is at the bottom of the wall, not the top: grade, downspout discharge and settled walks are why the lowest courses fail. [Gutters, downspouts and grading](/blog/gutters-downspouts-grading-brick-damage-chicagoland) and [why the bottom three courses fail first](/blog/why-the-bottom-three-courses-of-brick-fail-first) cover it. If you rent the units, [rental property masonry — what to fix first](/blog/rental-property-masonry-what-to-fix-first) and [masonry maintenance on multi-family buildings](/blog/masonry-maintenance-multi-family-buildings) put the priorities in order.
+And the other half of water management is at the bottom of the wall, not the top: grade, downspout discharge and settled walks are why the lowest courses fail. [Gutters, downspouts and grading](/blog/gutters-downspouts-grading-brick-damage-chicagoland) and [why the bottom three courses fail first](/blog/why-the-bottom-three-courses-of-brick-fail-first) cover it. If you rent the units, [rental property masonry — what to fix first](/blog/rental-property-masonry-what-to-fix-first) and [masonry maintenance on multi-family buildings](/blog/courtyard-apartment-building-masonry-repair-chicago-il) put the priorities in order.
 
 ## Get someone on the roof
 

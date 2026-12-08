@@ -129,7 +129,7 @@ We never quote a chimney sight unseen, and we do not lead with teaser inspection
 
 Mount Greenwood sits on high ground at the far southwest corner of the city, with no lake buffer and full exposure to regional freeze-thaw swings. We work throughout 60655 — the residential grid around the 111th Street corridor, the blocks near Marist and the parish schools, the streets running along the cemetery district, and the neighborhoods bordering Evergreen Park and Merrionette Park.
 
-We also serve neighboring [Beverly](/locations/chimney-repair-beverly-chicago-il), [Evergreen Park](/locations/brick-repair-evergreen-park-il), [Oak Lawn](/locations/chimney-repair-oak-lawn-il) and [Palos Heights](/locations/chimney-repair-palos-heights-il). Mount Greenwood homeowners frequently pair chimney work with [tuckpointing](/locations/tuckpointing-mount-greenwood-chicago-il) on the house itself.
+We also serve neighboring [Beverly](/locations/chimney-repair-beverly-chicago-il), [Evergreen Park](/locations/brick-repair-evergreen-park-il), [Oak Lawn](/locations/chimney-repair-oak-lawn-il) and [Palos Heights](/locations/chimney-repair-palos-heights-il). Mount Greenwood homeowners frequently pair chimney work with [tuckpointing](/locations/tuckpointing-chicago-il) on the house itself.
 
 Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential and historic masonry restoration. Free on-site estimates — call (708) 288-1696.
 

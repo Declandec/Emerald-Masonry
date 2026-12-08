@@ -118,7 +118,7 @@ We never quote brick work over the phone. Estimates are free, on-site, and writt
 
 Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential, and historic masonry restoration. Free on-site estimates — call **(708) 288-1696**.
 
-We work throughout Tinley Park and neighbouring [Orland Park](/locations/brick-repair-orland-park-il), [Oak Forest](/locations/chimney-repair-oak-forest-il), [Mokena](/locations/tuckpointing-mokena-il) and [Frankfort](/locations/tuckpointing-contractor-frankfort-il), for homeowners, property managers, HOAs, churches and insurance companies. $5,000 project minimum.
+We work throughout Tinley Park and neighbouring [Orland Park](/locations/brick-repair-orland-park-il), [Oak Forest](/locations/chimney-repair-oak-forest-il), [Mokena](/locations/tuckpointing-mokena-il) and [Frankfort](/locations/tuckpointing-frankfort-il), for homeowners, property managers, HOAs, churches and insurance companies. $5,000 project minimum.
 
 ## Get a Free Tinley Park Brick Repair Estimate
 

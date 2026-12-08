@@ -111,7 +111,7 @@ Window **sills are sloped to throw water away from the wall, and grooved underne
 
 ### Coping and Parapet Failure on Flat-Roof Buildings
 
-On flat-roofed commercial buildings, two-flats, and rowhouses, the **parapet wall and its coping caps** take weather on both faces and the top. Open coping joints, cracked or displaced caps, and failed coping flashing let water into the top of the wall, where it travels down and emerges on the top-floor interior. [Roofline and coping leaks](/blog/coping-roofline-masonry-leaks) are a leading cause of leaks on flat-roof masonry.
+On flat-roofed commercial buildings, two-flats, and rowhouses, the **parapet wall and its coping caps** take weather on both faces and the top. Open coping joints, cracked or displaced caps, and failed coping flashing let water into the top of the wall, where it travels down and emerges on the top-floor interior. [Roofline and coping leaks](/blog/masonry-vs-roofing-sequencing-parapet-coping-membrane-il) are a leading cause of leaks on flat-roof masonry.
 
 ### Foundation Masonry at Grade
 
@@ -123,7 +123,7 @@ Very often the masonry defect is only half the story. **Overflowing gutters, dow
 
 ### Painted or Film-Sealed Brick Trapping Moisture
 
-Finally, a self-inflicted one. **Paint and film-forming "waterproof" coatings on brick trap moisture inside the wall.** Water still gets in through hairline cracks and edges, but the coating stops the brick from drying to the outside — so the trapped water pushes inward as leaks and efflorescence, and freezes into spalling. This is why [painted brick so often develops moisture problems](/blog/painted-brick-traps-moisture-masonry-repair-chicagoland-il), and why any sealing we do uses a **breathable** repellent, never a film.
+Finally, a self-inflicted one. **Paint and film-forming "waterproof" coatings on brick trap moisture inside the wall.** Water still gets in through hairline cracks and edges, but the coating stops the brick from drying to the outside — so the trapped water pushes inward as leaks and efflorescence, and freezes into spalling. This is why [painted brick so often develops moisture problems](/blog/how-often-should-you-seal-brick), and why any sealing we do uses a **breathable** repellent, never a film.
 
 ## How a Professional Diagnoses a Brick Wall Leak
 
@@ -154,7 +154,7 @@ There is no single cure for a leaking brick wall — the right repair depends en
 | Damp basement, efflorescence at grade | Cracked parging / mortar at foundation | Foundation masonry repair + parging |
 | New leaks after painting/sealing brick | Film coating trapping moisture | Remove/convert to breathable repellent |
 
-Crucially, **sealing is a finishing step, not a cure.** A [breathable masonry water-repellent](/services/masonry-sealing) is applied *after* the defect is repaired, to reduce absorption while still letting the wall dry. Applied over failed mortar or a bad flashing, no sealer will hold — and a [film-forming sealer will make it worse](/blog/breathable-vs-film-forming-brick-sealers).
+Crucially, **sealing is a finishing step, not a cure.** A [breathable masonry water-repellent](/services/masonry-sealing) is applied *after* the defect is repaired, to reduce absorption while still letting the wall dry. Applied over failed mortar or a bad flashing, no sealer will hold — and a [film-forming sealer will make it worse](/blog/how-often-should-you-seal-brick).
 
 ## What Drives the Cost of Fixing a Leaking Brick Wall
 
@@ -176,7 +176,7 @@ The **masonry** side is specialized. Diagnosing whether the source is mortar, fl
 
 ## Why Chicagoland Brick Walls Leak — the Local Reality
 
-Our climate is uniquely hard on masonry. **Freeze-thaw cycling** is the driver: water soaks into brick and mortar, freezes, expands about 9%, and pries the material apart — then thaws and does it again, dozens of times each winter. A joint that merely looked tired in October can be an open leak by spring. **Lake-effect moisture and wind-driven rain** off Lake Michigan push water horizontally into walls that would stay dry in a calmer climate, which is why interior leaks so often spike **right after big storms and during the first hard thaw.** Add a century of soft-lime-mortar housing stock — bungalows, greystones, two-flats — and you have exactly the conditions that turn a small drainage defect into a wet interior wall. Our [freeze-thaw damage explainer](/blog/freeze-thaw-masonry-damage-chicago) and the recurring [efflorescence](/blog/why-efflorescence-keeps-coming-back) it causes go deeper on why.
+Our climate is uniquely hard on masonry. **Freeze-thaw cycling** is the driver: water soaks into brick and mortar, freezes, expands about 9%, and pries the material apart — then thaws and does it again, dozens of times each winter. A joint that merely looked tired in October can be an open leak by spring. **Lake-effect moisture and wind-driven rain** off Lake Michigan push water horizontally into walls that would stay dry in a calmer climate, which is why interior leaks so often spike **right after big storms and during the first hard thaw.** Add a century of soft-lime-mortar housing stock — bungalows, greystones, two-flats — and you have exactly the conditions that turn a small drainage defect into a wet interior wall. Our [freeze-thaw damage explainer](/blog/chicago-freeze-thaw-vs-national-averages) and the recurring [efflorescence](/blog/why-efflorescence-keeps-coming-back) it causes go deeper on why.
 
 ## Maintenance and Prevention
 

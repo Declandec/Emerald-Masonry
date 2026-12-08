@@ -120,7 +120,7 @@ We do not quote chimneys over the phone. Emerald provides a free on-site assessm
 
 ## Lemont and nearby
 
-We repair chimneys across Lemont and its neighbours, including **Homer Glen and Lockport**, plus Palos Park, Orland Park and the southwest suburbs. For older homes, see our [historic masonry restoration in Lemont](/locations/historic-masonry-restoration-lemont-il) page, and for joint repair on the rest of the house, [tuckpointing in Lemont](/locations/tuckpointing-lemont-il).
+We repair chimneys across Lemont and its neighbours, including **Homer Glen and Lockport**, plus Palos Park, Orland Park and the southwest suburbs. For older homes, see our [historic masonry restoration in Lemont](/locations/historic-masonry-restoration-lemont-il) page, and for joint repair on the rest of the house, [tuckpointing in Lemont](/locations/commercial-tuckpointing-lemont-il).
 
 ## Why Lemont homeowners call Emerald for chimney repair
 

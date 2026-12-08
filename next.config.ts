@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import mergedRedirects from "./content/SEO-BLOG/redirects.json";
 
 const securityHeaders = [
   // Prevents clickjacking — stops your site being embedded in iframes on other sites
@@ -55,7 +56,25 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   async redirects() {
+    // Thin pages consolidated 2026-12-08 (see content/SEO-BLOG/prune-plan.json
+    // "merged"). Listed first so they win over the generic /seo/:slug rule; the
+    // /seo/ alias of each retired location page points straight at its target
+    // to avoid a redirect chain.
+    const merged = (mergedRedirects as { source: string; target: string }[]).flatMap(
+      ({ source, target }) => {
+        const rules = [{ source, destination: target, permanent: true }];
+        if (source.startsWith("/locations/")) {
+          rules.push({
+            source: source.replace(/^\/locations\//, "/seo/"),
+            destination: target,
+            permanent: true,
+          });
+        }
+        return rules;
+      },
+    );
     return [
+      ...merged,
       {
         source: "/seo/:slug",
         destination: "/locations/:slug",

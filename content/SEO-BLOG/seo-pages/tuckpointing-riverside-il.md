@@ -114,7 +114,7 @@ You get an exact, itemized number after a free on-site estimate — never a gues
 
 We are used to landmark-district work: careful staging on narrow, curving streets, protecting mature landscaping, keeping the joint profile and mortar color faithful to the original so the house still reads as the house. If your project runs deeper than the joints, that is our [historic masonry restoration](/services/historic-masonry-restoration) work — and it is the same crew.
 
-We also serve the neighboring villages: [tuckpointing in Brookfield](/locations/tuckpointing-brookfield-il), [masonry restoration in Berwyn](/locations/masonry-restoration-berwyn-il), and [historic masonry restoration in River Forest](/locations/historic-masonry-restoration-river-forest-il).
+We also serve the neighboring villages: [tuckpointing in Brookfield](/services/tuckpointing), [masonry restoration in Berwyn](/locations/masonry-restoration-berwyn-il), and [historic masonry restoration in River Forest](/locations/historic-masonry-restoration-river-forest-il).
 
 ## Get a Free Riverside Tuckpointing Estimate
 

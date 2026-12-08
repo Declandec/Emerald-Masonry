@@ -108,7 +108,7 @@ The true extent of debonded or displaced masonry · whether reinforcement or gro
 
 ## Serving Bridgeview and the Industrial Southwest
 
-We repair block and industrial masonry throughout Bridgeview's 60455 and across Cook, DuPage and Will County. Related scopes on the same building often include [tuckpointing in Bridgeview](/locations/tuckpointing-bridgeview-il), [lintel repair in Bridgeview](/locations/lintel-repair-bridgeview-il) and [foundation masonry repair](/services/foundation-masonry-repair). We do the same work in Justice, Hickory Hills, Burbank and Summit — see our [commercial masonry practice](/commercial) and how we work with [general contractors](/general-contractors).
+We repair block and industrial masonry throughout Bridgeview's 60455 and across Cook, DuPage and Will County. Related scopes on the same building often include [tuckpointing in Bridgeview](/locations/commercial-tuckpointing-bridgeview-il), [lintel repair in Bridgeview](/locations/lintel-repair-bridgeview-il) and [foundation masonry repair](/services/foundation-masonry-repair). We do the same work in Justice, Hickory Hills, Burbank and Summit — see our [commercial masonry practice](/commercial) and how we work with [general contractors](/general-contractors).
 
 ## Why Bridgeview Owners and GCs Call Emerald
 

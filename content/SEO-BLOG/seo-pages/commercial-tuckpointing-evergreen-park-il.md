@@ -68,7 +68,7 @@ A proposal that says "tuckpoint building as needed" is a number with no job atta
 | Lintels, sills, coping | Itemised separately — never buried in "repointing" |
 | Access | Swing stage, mast climber, lift or pipe scaffold, and where it stands |
 
-That table is also how you make three bids comparable. [How to write a masonry scope for bid](/blog/how-to-write-masonry-scope-for-bid) and [how to read a masonry scope of work](/blog/how-to-read-masonry-scope-of-work) go deeper; [why commercial masonry bids vary](/blog/why-commercial-masonry-bids-vary) explains the spread you see when nobody writes one.
+That table is also how you make three bids comparable. [How to write a masonry scope for bid](/blog/how-to-write-masonry-scope-for-bid) and [how to read a masonry scope of work](/blog/how-to-read-masonry-scope-of-work) go deeper; [why commercial masonry bids vary](/blog/how-to-evaluate-masonry-contractor-bid) explains the spread you see when nobody writes one.
 
 ### Spot repointing or full elevation
 
@@ -118,11 +118,11 @@ Tuckpointing is the cheapest masonry repair there is, and the cheapest version i
 - **Log tenant leak complaints by elevation and unit**; the pattern tells us where to probe
 - **Never let anyone caulk over mortar joints** — it traps water and makes the real repair harder
 
-[Masonry maintenance on multi-family buildings](/blog/masonry-maintenance-multi-family-buildings) and the [seasonal masonry maintenance calendar](/blog/seasonal-masonry-maintenance-calendar-illinois) turn that into a routine.
+[Masonry maintenance on multi-family buildings](/blog/courtyard-apartment-building-masonry-repair-chicago-il) and the [seasonal masonry maintenance calendar](/blog/masonry-repairs-before-winter-what-cant-wait-illinois) turn that into a routine.
 
 ## Evergreen Park and the surrounding area
 
-We work the same brick on both sides of the city line: [commercial tuckpointing in Oak Lawn](/locations/commercial-tuckpointing-oak-lawn-il), [tuckpointing in Beverly](/locations/tuckpointing-beverly-chicago-il), [tuckpointing in Mount Greenwood](/locations/tuckpointing-mount-greenwood-chicago-il), plus [lintel repair](/locations/lintel-repair-evergreen-park-il), [parapet wall repair](/locations/parapet-wall-repair-evergreen-park-il) and [brick repair](/locations/brick-repair-evergreen-park-il) here in Evergreen Park. Related services: [tuckpointing and repointing](/services/tuckpointing), [lintel repair](/services/lintel-repair), [parapet wall repair](/services/parapet-wall-repair) and [commercial masonry restoration](/services/commercial-masonry-restoration).
+We work the same brick on both sides of the city line: [commercial tuckpointing in Oak Lawn](/locations/commercial-tuckpointing-oak-lawn-il), [tuckpointing in Beverly](/locations/tuckpointing-chicago-il), [tuckpointing in Mount Greenwood](/locations/tuckpointing-chicago-il), plus [lintel repair](/locations/lintel-repair-evergreen-park-il), [parapet wall repair](/locations/parapet-wall-repair-evergreen-park-il) and [brick repair](/locations/brick-repair-evergreen-park-il) here in Evergreen Park. Related services: [tuckpointing and repointing](/services/tuckpointing), [lintel repair](/services/lintel-repair), [parapet wall repair](/services/parapet-wall-repair) and [commercial masonry restoration](/services/commercial-masonry-restoration).
 
 ## Get a measured scope, free
 

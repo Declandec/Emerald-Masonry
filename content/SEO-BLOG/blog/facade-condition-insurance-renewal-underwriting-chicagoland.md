@@ -103,7 +103,7 @@ So when masonry fails and a claim follows, the whole thing turns on **causation*
 
 In Chicagoland, honestly, it is usually the second with the first as a trigger. A wind event dislodges a unit that lost its bond three winters ago.
 
-That reality makes one preparation disproportionately valuable: **dated baseline photographs of every elevation, refreshed annually, from repeatable positions.** They are what let you demonstrate that a condition was not present last spring, and they cost nothing but an hour. Without them, a causation argument is assertion against assertion. See [storm damage versus pre-existing deterioration](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim) and [masonry insurance claims in Illinois](/blog/masonry-insurance-claims-illinois).
+That reality makes one preparation disproportionately valuable: **dated baseline photographs of every elevation, refreshed annually, from repeatable positions.** They are what let you demonstrate that a condition was not present last spring, and they cost nothing but an hour. Without them, a causation argument is assertion against assertion. See [storm damage versus pre-existing deterioration](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim) and [masonry insurance claims in Illinois](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim).
 
 ## What Chicagoland does to façades
 
@@ -117,7 +117,7 @@ Worth understanding because it explains why this region draws underwriting atten
 
 **Age of the stock.** Chicago brick bungalows, greystones, two-flats, courtyard buildings, and mid-century commercial construction — much of it now at or past the point where original mortar and original unprotected steel lintels are genuinely due.
 
-**Parapets everywhere.** Flat-roofed commercial and multi-family construction means an enormous quantity of the region's masonry is roof-edge masonry, which is the most exposed and least inspected material on any building. See [parapet wall failure signs](/blog/parapet-wall-failure-signs-commercial-buildings).
+**Parapets everywhere.** Flat-roofed commercial and multi-family construction means an enormous quantity of the region's masonry is roof-edge masonry, which is the most exposed and least inspected material on any building. See [parapet wall failure signs](/services/parapet-wall-repair).
 
 ## The conditions that draw the most attention
 
@@ -171,7 +171,7 @@ Done properly, no — it looks like management. What distinguishes them is **seq
 
 Phasing by priority, with the overhead and water-entry items in phase one and completed on schedule, signals a building that is being run. Phasing that defers the parapet because the street elevation is more visible signals the opposite, and an inspector's photographs will show which one you did.
 
-Two practical rules carry over from any capital plan: **group by access**, since the expensive part of upper-elevation work is getting up there, and **sequence by priority**, never by convenience. See [how to prioritise masonry repairs on a budget](/blog/how-to-prioritize-masonry-repairs-on-a-budget-chicagoland-il) and, for associations, [HOA masonry maintenance budgets](/blog/hoa-masonry-maintenance-budgets).
+Two practical rules carry over from any capital plan: **group by access**, since the expensive part of upper-elevation work is getting up there, and **sequence by priority**, never by convenience. See [how to prioritise masonry repairs on a budget](/blog/how-to-prioritize-masonry-repairs-on-a-budget-chicagoland-il) and, for associations, [HOA masonry maintenance budgets](/blog/multi-year-masonry-program-associations-portfolios-il).
 
 ## For condo and townhome associations specifically
 

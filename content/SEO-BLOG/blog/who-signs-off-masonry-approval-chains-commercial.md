@@ -145,7 +145,7 @@ Practically, three things keep a claim moving:
 
 **Agree who talks to the carrier.** Owner, manager, public adjuster, or contractor — but one of them, consistently. Multiple channels produce contradictory records, and contradictory records slow settlements.
 
-See [masonry insurance claims in Illinois](/blog/masonry-insurance-claims-illinois) for the wider process.
+See [masonry insurance claims in Illinois](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim) for the wider process.
 
 ## When approval authority is genuinely absent
 

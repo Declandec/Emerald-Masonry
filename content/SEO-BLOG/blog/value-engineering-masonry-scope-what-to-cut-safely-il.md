@@ -101,7 +101,7 @@ Access is frequently the largest single cost driver on a commercial masonry proj
 - Sharing access with another trade already scheduled — a roofer, a window contractor — with erection, inspection and insurance assigned to one party
 - Scheduling so a single staging erection covers two phases
 
-[Scaffolding versus lifts on commercial masonry](/blog/scaffolding-vs-lifts-commercial-masonry) covers the trade-offs. What you cannot do is choose an access method that prevents proper work — a lift that cannot reach the top three courses is not a saving, it is an incomplete scope.
+[Scaffolding versus lifts on commercial masonry](/blog/access-agreements-scaffolding-neighboring-property-masonry) covers the trade-offs. What you cannot do is choose an access method that prevents proper work — a lift that cannot reach the top three courses is not a saving, it is an incomplete scope.
 
 ### Lever three: timing
 
@@ -121,7 +121,7 @@ The genuine timing saving is **booking early**. A spring slot committed in Janua
 | **The mock-up panel** | It is the objective acceptance standard for colour, texture and profile, and the match reference for every later phase |
 | **Documentation** | Quantities, photographs, mortar spec and the condition record are the property's asset; without them the next phase starts from zero |
 
-[Why masonry repairs fail — contractor shortcuts](/blog/why-masonry-repairs-fail-contractor-shortcuts) covers what each of those failures actually looks like on a wall three years later.
+[Why masonry repairs fail — contractor shortcuts](/blog/how-to-spot-bad-tuckpointing-job-chicago) covers what each of those failures actually looks like on a wall three years later.
 
 ## The grey areas, decided case by case
 
@@ -139,7 +139,7 @@ This is the part worth watching for, because it rarely arrives as a proposal.
 
 **The silent rebid.** A contractor is told the number is too high and comes back lower with the same square footage. Nothing in the scope document changed. Something in the intention did. The fix is to ask, in writing, exactly what changed: cut-out depth, mortar spec, quantities, unit replacement count, flashing, protection, mock-up, crew size, curing protection.
 
-**The quantity that quietly shrinks.** The percentage of joints assumed to be failing drops from 70% to 40% without anyone re-measuring the wall. That is not value engineering; that is a different estimate of the same building, and it will surface as a change order. [Why commercial masonry bids vary](/blog/why-commercial-masonry-bids-vary) and [how to evaluate a masonry bid](/blog/how-to-evaluate-masonry-contractor-bid) cover how to read this.
+**The quantity that quietly shrinks.** The percentage of joints assumed to be failing drops from 70% to 40% without anyone re-measuring the wall. That is not value engineering; that is a different estimate of the same building, and it will surface as a change order. [Why commercial masonry bids vary](/blog/how-to-evaluate-masonry-contractor-bid) and [how to evaluate a masonry bid](/blog/how-to-evaluate-masonry-contractor-bid) cover how to read this.
 
 **The exclusion added in the fine print.** Flashing "by others." Unit replacement "not included, priced as extra." Protection "by owner." Each one moves cost off the bid and onto the project.
 

@@ -86,7 +86,7 @@ We never quote an exact price sight unseen, but these are the honest factors tha
 
 ## Serving Frankfort and the Will County Suburbs
 
-Frankfort's freeze-thaw cycles are hard on masonry: water absorbed in fall freezes and expands all winter, working at any weakness. Protecting **sound** brick with a breathable repellent slows that absorption and helps your walls, chimneys, and stone veneer last — while repairing failing masonry first makes sure you're protecting a wall worth protecting. We serve Frankfort and neighboring communities including Mokena, New Lenox, Tinley Park, and Orland Park. Homeowners comparing options often start with our [tuckpointing in Frankfort](/locations/tuckpointing-contractor-frankfort-il) or [brick repair in Frankfort](/locations/brick-repair-frankfort-il) pages, and you can see our [masonry sealing in Oak Lawn](/locations/masonry-sealing-oak-lawn-il) for a nearby example of the same approach.
+Frankfort's freeze-thaw cycles are hard on masonry: water absorbed in fall freezes and expands all winter, working at any weakness. Protecting **sound** brick with a breathable repellent slows that absorption and helps your walls, chimneys, and stone veneer last — while repairing failing masonry first makes sure you're protecting a wall worth protecting. We serve Frankfort and neighboring communities including Mokena, New Lenox, Tinley Park, and Orland Park. Homeowners comparing options often start with our [tuckpointing in Frankfort](/locations/tuckpointing-frankfort-il) or [brick repair in Frankfort](/locations/brick-repair-frankfort-il) pages, and you can see our [masonry sealing in Oak Lawn](/services/masonry-sealing) for a nearby example of the same approach.
 
 ## Get a Free Masonry Sealing Estimate in Frankfort, IL
 

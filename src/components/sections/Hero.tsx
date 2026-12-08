@@ -71,7 +71,7 @@ export default function Hero() {
         {/* LEFT: headline + copy + CTAs */}
         <div className="flex flex-col justify-center w-full lg:w-[55%]">
           <p className="text-[11px] tracking-[0.5em] uppercase text-[var(--color-emerald)] font-semibold mb-5" style={{ textShadow: "0 1px 8px rgba(0,0,0,0.9)" }}>
-            Commercial Masonry Restoration · Chicagoland
+            Masonry Repair &amp; Restoration · Chicagoland
           </p>
 
           <h1
@@ -87,13 +87,13 @@ export default function Hero() {
           </h1>
 
           <p className="text-lg font-semibold text-white mb-2 leading-relaxed max-w-lg">
-            Tuckpointing, façade restoration and structural brick repair for
-            commercial and institutional buildings.
+            Tuckpointing, chimney repair and brick restoration for Chicagoland
+            homes — and the commercial buildings around them.
           </p>
           <p className="text-sm text-white/80 mb-10 leading-relaxed max-w-md">
-            Property managers, HOAs and condo associations, churches, schools,
-            general contractors, and insurance carriers across greater Chicago.
-            Licensed, bonded &amp; insured.
+            Homeowners, property managers, HOAs and condo associations, churches
+            and schools across Chicago and the suburbs. Licensed, bonded &amp;
+            insured.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
@@ -101,7 +101,7 @@ export default function Hero() {
               href="#contact"
               className="inline-flex items-center justify-center px-8 py-4 bg-[var(--color-emerald)] text-white text-[13px] font-bold tracking-widest uppercase hover:opacity-90 transition-opacity duration-300 shadow-lg"
             >
-              Request a Bid
+              Get a Free Estimate
             </a>
             <a
               href="tel:7082881696"

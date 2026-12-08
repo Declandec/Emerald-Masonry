@@ -135,7 +135,7 @@ We do not quote over the phone or by the linear foot before seeing the wall. Est
 
 Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential, and historic masonry restoration. Free on-site estimates — call **(708) 288-1696**.
 
-We work throughout New Lenox and neighbouring [Mokena](/locations/tuckpointing-mokena-il), [Frankfort](/locations/tuckpointing-contractor-frankfort-il), [Manhattan](/locations/tuckpointing-manhattan-il) and [Homer Glen](/locations/tuckpointing-homer-glen-il), for homeowners, property managers, HOAs, churches and insurance companies. $5,000 project minimum.
+We work throughout New Lenox and neighbouring [Mokena](/locations/tuckpointing-mokena-il), [Frankfort](/locations/tuckpointing-frankfort-il), [Manhattan](/services/tuckpointing) and [Homer Glen](/locations/tuckpointing-homer-glen-il), for homeowners, property managers, HOAs, churches and insurance companies. $5,000 project minimum.
 
 ## Get a Free New Lenox Tuckpointing Estimate
 

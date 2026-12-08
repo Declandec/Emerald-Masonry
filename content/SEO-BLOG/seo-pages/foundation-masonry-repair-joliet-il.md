@@ -109,7 +109,7 @@ Emerald Masonry gives free on-site estimates in Joliet with a written scope, so 
 
 ## Joliet Neighborhoods and Buildings We Serve
 
-We work throughout Joliet — the older east-side neighborhoods with their stone-foundation homes near the Cathedral Area and the historic districts, the brick two-flats and worker cottages near the downtown core and the Rialto, the post-war and modern subdivisions on the west side and toward Shorewood and Plainfield, and commercial and institutional buildings along the Route 30 and Jefferson Street corridors. We also serve neighboring [Shorewood](/locations/tuckpointing-shorewood-il), [Lockport](/locations/foundation-masonry-repair-lockport-il), [Crest Hill](/locations/cmu-block-repair-crest-hill-il) and [Plainfield](/locations/tuckpointing-plainfield-il).
+We work throughout Joliet — the older east-side neighborhoods with their stone-foundation homes near the Cathedral Area and the historic districts, the brick two-flats and worker cottages near the downtown core and the Rialto, the post-war and modern subdivisions on the west side and toward Shorewood and Plainfield, and commercial and institutional buildings along the Route 30 and Jefferson Street corridors. We also serve neighboring [Shorewood](/services/tuckpointing), [Lockport](/locations/foundation-masonry-repair-lockport-il), [Crest Hill](/locations/cmu-block-repair-crest-hill-il) and [Plainfield](/services/tuckpointing).
 
 Foundation work frequently connects to other masonry needs on the same building, and we handle them together: [tuckpointing](/services/tuckpointing), [brick repair](/services/brick-repair), [masonry sealing](/services/masonry-sealing) and [limestone and sill repair](/services/limestone-sill-repair).
 

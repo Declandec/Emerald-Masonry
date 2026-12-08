@@ -134,7 +134,7 @@ Naperville sits in DuPage County with a slice in Will, and its masonry takes a b
 
 Add irrigation. Naperville is a heavily irrigated town, and lawn systems that spray a brick wall several mornings a week will open the bottom courses faster than weather ever would. Mulch piled over the weep-hole course does the same thing more quietly.
 
-We work throughout Naperville and the surrounding DuPage and Will County communities, including neighboring [Downers Grove](/locations/tuckpointing-downers-grove-il), [Lisle](/locations/chimney-repair-lisle-il), [Plainfield](/locations/tuckpointing-plainfield-il) and [Wheaton](/locations/chimney-repair-wheaton-il).
+We work throughout Naperville and the surrounding DuPage and Will County communities, including neighboring [Downers Grove](/locations/tuckpointing-downers-grove-il), [Lisle](/locations/chimney-repair-lisle-il), [Plainfield](/services/tuckpointing) and [Wheaton](/services/chimney-repair).
 
 ## Why Homeowners and Boards Call Emerald
 

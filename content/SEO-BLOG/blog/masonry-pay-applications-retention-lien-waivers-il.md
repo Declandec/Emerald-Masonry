@@ -237,7 +237,7 @@ Two regional realities shape the payment picture here.
 - [Tuckpointing and repointing](/services/tuckpointing) — the most quantity-driven line on most schedules of values
 - [Parapet wall repair](/services/parapet-wall-repair) — typically its own line item
 - [Lintel repair](/services/lintel-repair) — natural unit-price work
-- Further reading: [what a masonry estimate should include](/blog/what-a-masonry-estimate-should-include), [how to write a masonry scope that gets comparable bids](/blog/how-to-write-masonry-scope-for-bid), and [what a masonry warranty should cover](/blog/what-a-masonry-warranty-should-cover)
+- Further reading: [what a masonry estimate should include](/blog/what-a-masonry-estimate-should-include), [how to write a masonry scope that gets comparable bids](/blog/how-to-write-masonry-scope-for-bid), and [what a masonry warranty should cover](/blog/what-a-masonry-estimate-should-include)
 
 ## The short version
 

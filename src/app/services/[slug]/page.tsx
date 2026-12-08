@@ -79,10 +79,10 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 {service.subtitle}
               </span>
             </div>
-            <h1 className="text-3xl md:text-5xl font-semibold tracking-tight text-foreground mb-4">
+            <h1 className="text-3xl md:text-5xl font-semibold tracking-tight text-white mb-4" style={{ textShadow: "0 2px 18px rgba(0,0,0,0.6)" }}>
               {service.title}
             </h1>
-            <p className="text-sm md:text-base text-white/60 max-w-xl leading-relaxed">
+            <p className="text-sm md:text-base text-white/85 max-w-xl leading-relaxed">
               {service.tagline}
             </p>
           </div>

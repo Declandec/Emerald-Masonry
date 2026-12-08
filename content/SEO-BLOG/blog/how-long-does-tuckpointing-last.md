@@ -72,7 +72,7 @@ If you're asking *how long does tuckpointing last* because you're weighing a bid
 
 **Tuckpointing is the process of grinding or raking out failed, crumbling mortar from between bricks down to sound depth, then packing the joints with fresh mortar and tooling them to shed water.** It restores the weatherproof seal that mortar joints are supposed to provide — the joints, not the bricks, are the part of a wall designed to wear out and be renewed.
 
-In everyday Chicago usage, "tuckpointing" and "repointing" are used interchangeably, and that's fine. Strictly speaking, **repointing** means replacing deteriorated mortar, while historic **tuckpointing** was a decorative technique using two mortar colors to fake crisp, fine joints. Most homeowners mean "fix my failing mortar joints," and that's what this article is about. If you want the terminology in more depth, see our explainer on [what repointing actually means](/blog/what-repointing-actually-means) and the difference between [tuckpointing and repointing](/services/tuckpointing).
+In everyday Chicago usage, "tuckpointing" and "repointing" are used interchangeably, and that's fine. Strictly speaking, **repointing** means replacing deteriorated mortar, while historic **tuckpointing** was a decorative technique using two mortar colors to fake crisp, fine joints. Most homeowners mean "fix my failing mortar joints," and that's what this article is about. If you want the terminology in more depth, see our explainer on [what repointing actually means](/blog/spot-repointing-vs-full-tuckpointing) and the difference between [tuckpointing and repointing](/services/tuckpointing).
 
 The key idea for lifespan: mortar is a **sacrificial element**. It's meant to be slightly softer than the brick so that moisture movement and freeze-thaw stress wear the *joint* rather than the *brick face*. That single principle explains almost everything about why one tuckpointing job lasts 30 years and another fails in three.
 
@@ -90,7 +90,7 @@ Matching means getting three things right:
 
 - **Compressive strength / hardness** — softer **lime mortar** or **Type N** for soft historic brick; harder **Type S** only where the masonry units are genuinely strong enough to take it.
 - **Lime content** — lime gives mortar flexibility and a mild self-healing quality that helps joints last.
-- **Color and texture** — so the repair blends and, on historic homes, so it looks original. (More on that in our guide to [mortar color matching](/blog/mortar-color-matching-tuckpointing).)
+- **Color and texture** — so the repair blends and, on historic homes, so it looks original. (More on that in our guide to [mortar color matching](/blog/how-to-spot-bad-tuckpointing-job-chicago).)
 
 Get the match right and the joint flexes with the wall for decades. Get it wrong and you've capped the lifespan on day one. Our deep-dive on [lime versus Portland mortar](/blog/lime-vs-portland-mortar) explains why this is the most consequential decision on the whole job.
 
@@ -113,7 +113,7 @@ Tuckpointing renews the joints — it can't fix a wall that has deeper problems.
 
 Mortar fails **unevenly**, and the most-exposed masonry always goes first:
 
-- **North- and weather-facing walls** stay damp longer and see more freeze-thaw. (See [why north-facing brick deteriorates faster](/blog/why-north-facing-brick-deteriorate-faster).)
+- **North- and weather-facing walls** stay damp longer and see more freeze-thaw. (See [why north-facing brick deteriorates faster](/blog/why-houses-on-same-block-age-differently-masonry).)
 - **Chimneys** are exposed on all four sides above the roof and take the worst of it — often needing [chimney tuckpointing or repair](/services/chimney-repair) years before the house walls do.
 - **Parapets and grade-level joints** are soaked from multiple directions and fail early.
 
@@ -157,7 +157,7 @@ Catch these early and **spot-repointing** the worst-exposed areas can extend the
 
 1. **Hire for mortar matching and workmanship, not the lowest bid.** The cheapest quote is frequently the one that skims joints and uses a one-size mix — the exact recipe for a few-year lifespan.
 2. **Fix the water first.** Clean and repair gutters and downspouts, correct [flashing](/blog/chimney-flashing-leaks-chicago), and grade soil away from the wall. This protects the joints from behind.
-3. **Consider a breathable sealer.** A vapor-permeable [masonry sealer](/services/masonry-sealing) sheds liquid water while letting the wall dry — reducing freeze-thaw stress. Avoid film-forming coatings, which trap moisture and cause spalling. (See [breathable vs. film-forming brick sealers](/blog/breathable-vs-film-forming-brick-sealers).)
+3. **Consider a breathable sealer.** A vapor-permeable [masonry sealer](/services/masonry-sealing) sheds liquid water while letting the wall dry — reducing freeze-thaw stress. Avoid film-forming coatings, which trap moisture and cause spalling. (See [breathable vs. film-forming brick sealers](/blog/how-often-should-you-seal-brick).)
 4. **Re-inspect periodically** and spot-repoint at the first signs, especially on chimneys, parapets, and north walls.
 
 ## DIY vs. hiring a pro
@@ -170,7 +170,7 @@ Our climate stress-tests mortar harder than most of the country. **Chicago's rep
 
 ## What it costs — and why the cheapest bid often lasts the shortest
 
-We don't quote flat prices, because the honest cost of tuckpointing depends on scope, wall height and access, scaffolding, how much grinding the joints need, and mortar matching and analysis. What's worth knowing for *lifespan*: the lowest bid on the street is frequently the one planning to skim joints and skip the mortar match — so it can be the most expensive choice per year of life. Judge a bid on grinding depth and mortar matching, not just the bottom line. For how the numbers break down, see [tuckpointing cost in Illinois](/blog/tuckpointing-cost-illinois), and for how often a whole building tends to need attention, our [tuckpointing frequency guide for Illinois](/blog/tuckpointing-frequency-guide-illinois). Either way, the real number comes from a free on-site look.
+We don't quote flat prices, because the honest cost of tuckpointing depends on scope, wall height and access, scaffolding, how much grinding the joints need, and mortar matching and analysis. What's worth knowing for *lifespan*: the lowest bid on the street is frequently the one planning to skim joints and skip the mortar match — so it can be the most expensive choice per year of life. Judge a bid on grinding depth and mortar matching, not just the bottom line. For how the numbers break down, see [tuckpointing cost in Illinois](/blog/tuckpointing-cost-illinois), and for how often a whole building tends to need attention, our tuckpointing frequency guide for Illinois. Either way, the real number comes from a free on-site look.
 
 ## Maintenance and prevention
 

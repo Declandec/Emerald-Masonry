@@ -149,7 +149,7 @@ Repainting or patching the plaster without fixing the water path just resets the
 5. **Water-test if it's unclear.** A controlled hose test on one area at a time, from the bottom up, with someone watching inside.
 6. **Repair the path.** Tuckpoint failed joints, replace damaged brick, reset or replace sills, reseal frames, rebuild the crown, repair flashing and open weeps.
 7. **Let the wall dry** — often weeks on a solid wall — before interior plaster and paint repairs.
-8. **Seal only if needed.** If one wall still absorbs too much water after repairs, a **breathable** silane/siloxane repellent can help. Read [breathable vs film-forming brick sealers](/blog/breathable-vs-film-forming-brick-sealers).
+8. **Seal only if needed.** If one wall still absorbs too much water after repairs, a **breathable** silane/siloxane repellent can help. Read [breathable vs film-forming brick sealers](/blog/how-often-should-you-seal-brick).
 
 ## Materials and techniques that matter
 

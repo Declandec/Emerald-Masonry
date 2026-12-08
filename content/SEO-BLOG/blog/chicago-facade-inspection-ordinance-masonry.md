@@ -126,18 +126,18 @@ This is where **Emerald Masonry** fits. We're the [commercial masonry restoratio
 
 Facade masonry restoration has no flat price, and any contractor who quotes one over the phone hasn't seen the wall. The real cost drivers are:
 
-- **Height and access.** Reaching an 80-foot-plus facade means a **swing stage, scaffolding, or a lift** — real equipment and rigging cost before a single joint is cut. Access is frequently a large share of a tall-building facade job. (See [scaffolding vs. lifts for commercial masonry](/blog/scaffolding-vs-lifts-commercial-masonry).)
+- **Height and access.** Reaching an 80-foot-plus facade means a **swing stage, scaffolding, or a lift** — real equipment and rigging cost before a single joint is cut. Access is frequently a large share of a tall-building facade job. (See [scaffolding vs. lifts for commercial masonry](/blog/access-agreements-scaffolding-neighboring-property-masonry).)
 - **Extent of deterioration.** Spot tuckpointing a few elevations is a different job than repointing an entire facade or rebuilding a parapet run.
 - **The engineer's specified scope.** The report defines what must be done; a "safe with maintenance" program is usually phaseable, while "unsafe" conditions demand immediate protection and repair.
 - **Material matching.** Matching historic brick, stone, terra cotta, and mortar color and strength adds care and sourcing time — but it's what makes the repair both durable and invisible.
 
-Because bids on this kind of work vary widely for legitimate reasons, it's worth understanding [why commercial masonry bids differ](/blog/why-commercial-masonry-bids-vary) before comparing numbers. Emerald provides a **free on-site consultation** and a written, itemized estimate tied to the actual scope. There is no cost to have us look.
+Because bids on this kind of work vary widely for legitimate reasons, it's worth understanding [why commercial masonry bids differ](/blog/how-to-evaluate-masonry-contractor-bid) before comparing numbers. Emerald provides a **free on-site consultation** and a written, itemized estimate tied to the actual scope. There is no cost to have us look.
 
 ## Why this matters more in Chicagoland
 
 Chicago's **freeze-thaw** climate is unusually hard on masonry. Between lake-effect moisture, wind-driven rain, road salt, and a winter of repeated freeze-thaw cycles, our facades take punishment that milder climates never see. Water finds the smallest opening — a hairline crack, an open joint, a failed sealant bead — soaks in, freezes, and levers the masonry apart. That's precisely why a facade can pass one cycle and develop hazardous conditions before the next, and why the ordinance's recurring examinations are more than bureaucratic box-checking here. Proactive maintenance isn't just compliance; in this climate it's the difference between a manageable repair and an emergency.
 
-For multi-family and mixed-use owners, the same logic extends beyond the tall-building threshold — [masonry maintenance on multi-family buildings](/blog/masonry-maintenance-multi-family-buildings) and watching for [the signs a commercial building needs tuckpointing](/blog/signs-commercial-building-needs-tuckpointing) and [parapet failure](/blog/parapet-wall-failure-signs-commercial-buildings) keeps small problems from becoming reportable ones.
+For multi-family and mixed-use owners, the same logic extends beyond the tall-building threshold — [masonry maintenance on multi-family buildings](/blog/courtyard-apartment-building-masonry-repair-chicago-il) and watching for [the signs a commercial building needs tuckpointing](/blog/mortar-joint-failure-property-managers) and [parapet failure](/services/parapet-wall-repair) keeps small problems from becoming reportable ones.
 
 ## The bottom line
 

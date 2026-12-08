@@ -105,11 +105,11 @@ Most Chicagoland medical office buildings were built between the 1970s and the 2
 
 ### Sealant joints at windows and expansion joints
 
-The most common and most neglected item. **Window perimeter sealant** and **vertical expansion joints** in the veneer have a service life far shorter than the brick, and on many buildings they are original or once-replaced. Failed sealant lets water straight into the wall cavity and can show up as stains around interior window returns. [Masonry sealants — silicone, urethane and hybrid](/blog/masonry-sealants-silicone-urethane-hybrid-caulk) and [why brick buildings need expansion joints](/blog/masonry-expansion-joints-why-brick-buildings-need-them) explain the materials and the movement.
+The most common and most neglected item. **Window perimeter sealant** and **vertical expansion joints** in the veneer have a service life far shorter than the brick, and on many buildings they are original or once-replaced. Failed sealant lets water straight into the wall cavity and can show up as stains around interior window returns. [Masonry sealants — silicone, urethane and hybrid](/blog/masonry-sealants-silicone-urethane-hybrid-caulk) and [why brick buildings need expansion joints](/blog/masonry-sealants-silicone-urethane-hybrid-caulk) explain the materials and the movement.
 
 ### Shelf angles and lintels
 
-Taller veneer is carried on **steel shelf angles** at floor lines and on **lintels** over openings. When flashing fails, that steel rusts, expands and cracks or displaces the brick above it — horizontal cracking at a floor line, or stepped cracks and rust stains at window heads. This is concealed-steel work with real demolition and the loudest noise profile. [Brick veneer ties, shelf angles and hidden steel](/blog/brick-veneer-ties-shelf-angles-hidden-steel) and [lintel replacement on commercial buildings](/blog/lintel-replacement-commercial-buildings) go deeper.
+Taller veneer is carried on **steel shelf angles** at floor lines and on **lintels** over openings. When flashing fails, that steel rusts, expands and cracks or displaces the brick above it — horizontal cracking at a floor line, or stepped cracks and rust stains at window heads. This is concealed-steel work with real demolition and the loudest noise profile. [Brick veneer ties, shelf angles and hidden steel](/blog/solid-masonry-vs-brick-veneer-repair) and [lintel replacement on commercial buildings](/services/lintel-repair) go deeper.
 
 ### Canopy and porte-cochère columns
 
@@ -117,11 +117,11 @@ Brick-clad columns at the drop-off take vehicle strikes, salt splash, ponding at
 
 ### CMU at mechanical rooms and service areas
 
-Exposed **concrete masonry units** at mechanical rooms, generator enclosures, dumpster enclosures and loading areas get impact damage, cracking and failed coatings. This work is usually off the patient path, which makes it a good daytime phase. [CMU versus brick repair](/blog/cmu-vs-brick-repair-differences) covers how the material differs.
+Exposed **concrete masonry units** at mechanical rooms, generator enclosures, dumpster enclosures and loading areas get impact damage, cracking and failed coatings. This work is usually off the patient path, which makes it a good daytime phase. [CMU versus brick repair](/services/brick-repair) covers how the material differs.
 
 ### Roof-edge parapets around rooftop units
 
-Rooftop units get replaced and re-curbed; roofs get redone. Each time, the parapet and coping can be disturbed, penetrated or left with open joints. Parapets near units also sit close to intakes, which makes dust control there more demanding. [Signs of parapet wall failure on commercial buildings](/blog/parapet-wall-failure-signs-commercial-buildings) lists what to look for.
+Rooftop units get replaced and re-curbed; roofs get redone. Each time, the parapet and coping can be disturbed, penetrated or left with open joints. Parapets near units also sit close to intakes, which makes dust control there more demanding. [Signs of parapet wall failure on commercial buildings](/services/parapet-wall-repair) lists what to look for.
 
 ### Salt-damaged entry walls and planters
 
@@ -168,14 +168,14 @@ The masonry itself is standard commercial practice, chosen for the building:
 We do not quote numbers in a blog post, but the factors behind a medical building's masonry price are consistent:
 
 - **Quantity** of each element — the biggest driver by far
-- **Access method** — lifts versus scaffold, and where they can stand without blocking patients ([scaffolding versus lifts](/blog/scaffolding-vs-lifts-commercial-masonry))
+- **Access method** — lifts versus scaffold, and where they can stand without blocking patients ([scaffolding versus lifts](/blog/access-agreements-scaffolding-neighboring-property-masonry))
 - **Share of after-hours and weekend work**, which carries premium labour and slower production
 - **Number of mobilisations** that the phasing creates
 - **Entrance and overhead protection**, signage and maintained accessible routes
 - **Dust control and any added precautions** from an ICRA or owner requirement
 - **Concealed conditions** at shelf angles and lintels, best handled with unit prices agreed in advance
 
-When three bids on the same MOB vary widely, the difference is usually in how much off-hours work each assumed. [Why commercial masonry bids vary](/blog/why-commercial-masonry-bids-vary) breaks this down.
+When three bids on the same MOB vary widely, the difference is usually in how much off-hours work each assumed. [Why commercial masonry bids vary](/blog/how-to-evaluate-masonry-contractor-bid) breaks this down.
 
 ## In-house maintenance versus a masonry contractor
 

@@ -108,7 +108,7 @@ You get told what we found in plain language, with the reasoning, not a list of 
 
 The neighbourhood's housing runs from **1920s and 1930s brick bungalows** through **postwar Georgians and ranches**, on tight city lots with gangways, detached masonry garages, and front porches and steps in brick and limestone. It sits on the far southwest side against Beverly's greystone stock, so we frequently work both sides of that line in the same week — and the two need genuinely different specifications.
 
-What they share is the climate: dozens of freeze-thaw cycles every Cook County winter, working on whichever masonry is wettest. Water in a joint or a tired brick freezes, expands about nine percent, and forces the masonry apart. Everything above is downstream of that one mechanism, explained further in [freeze-thaw masonry damage in Chicago](/blog/freeze-thaw-masonry-damage-chicago).
+What they share is the climate: dozens of freeze-thaw cycles every Cook County winter, working on whichever masonry is wettest. Water in a joint or a tired brick freezes, expands about nine percent, and forces the masonry apart. Everything above is downstream of that one mechanism, explained further in [freeze-thaw masonry damage in Chicago](/blog/chicago-freeze-thaw-vs-national-averages).
 
 ## What Drives the Cost
 
@@ -118,7 +118,7 @@ Phase-one scope versus the full plan · wall area and number of elevations · th
 
 ## Serving Mount Greenwood and Chicago's Southwest Side
 
-We restore residential masonry throughout Mount Greenwood's 60655 and the surrounding neighbourhoods. Depending on what the survey turns up, a plan may start with [tuckpointing in Mount Greenwood](/locations/tuckpointing-mount-greenwood-chicago-il), [chimney repair in Mount Greenwood](/locations/chimney-repair-mount-greenwood-chicago-il) or [limestone and sill repair in Beverly](/locations/limestone-sill-repair-beverly-chicago-il). We do the same work in Beverly, Evergreen Park, Oak Lawn and Palos Heights.
+We restore residential masonry throughout Mount Greenwood's 60655 and the surrounding neighbourhoods. Depending on what the survey turns up, a plan may start with [tuckpointing in Mount Greenwood](/locations/tuckpointing-chicago-il), [chimney repair in Mount Greenwood](/locations/chimney-repair-mount-greenwood-chicago-il) or [limestone and sill repair in Beverly](/locations/limestone-sill-repair-beverly-chicago-il). We do the same work in Beverly, Evergreen Park, Oak Lawn and Palos Heights.
 
 ## Why Mount Greenwood Homeowners Call Emerald
 

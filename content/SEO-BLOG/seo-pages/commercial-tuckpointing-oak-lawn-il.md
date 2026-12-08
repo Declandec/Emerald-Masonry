@@ -115,7 +115,7 @@ Elevation area and the real percentage of failed joints · cut-out depth and how
 
 ## Serving Oak Lawn and the Southwest Suburbs
 
-We repoint commercial masonry throughout Oak Lawn's 60453 — the 95th Street corridor, the multi-unit and condo blocks, the medical office buildings near the hospital campus, and the schools and churches between them — and across Cook, DuPage and Will County. Related scopes on the same building often include [lintel repair in Oak Lawn](/locations/lintel-repair-oak-lawn-il), [brick repair in Oak Lawn](/locations/brick-repair-oak-lawn-il) and [masonry sealing in Oak Lawn](/locations/masonry-sealing-oak-lawn-il). We do the same work in Evergreen Park, Chicago Ridge, Burbank and Worth, and across our [commercial masonry practice](/commercial).
+We repoint commercial masonry throughout Oak Lawn's 60453 — the 95th Street corridor, the multi-unit and condo blocks, the medical office buildings near the hospital campus, and the schools and churches between them — and across Cook, DuPage and Will County. Related scopes on the same building often include [lintel repair in Oak Lawn](/locations/lintel-repair-oak-lawn-il), [brick repair in Oak Lawn](/locations/brick-repair-oak-lawn-il) and [masonry sealing in Oak Lawn](/services/masonry-sealing). We do the same work in Evergreen Park, Chicago Ridge, Burbank and Worth, and across our [commercial masonry practice](/commercial).
 
 ## Why Oak Lawn Owners and Managers Call Emerald
 

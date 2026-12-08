@@ -109,7 +109,7 @@ Number of buildings in the phase · wall area and the real percentage of failed 
 
 ## Serving Orland Park Associations and the Southwest Suburbs
 
-We work with associations throughout Orland Park's 60462 and 60467 and across Cook, DuPage and Will County. Related scopes on the same property often include [brick repair in Orland Park](/locations/brick-repair-orland-park-il), [chimney repair in Orland Park](/locations/chimney-repair-orland-park-il) and [tuckpointing in Orland Park](/locations/tuckpointing-orland-park-il). We do the same work in Tinley Park, Homer Glen, Mokena and Palos Park. See our [HOA and condo association practice](/hoa-condo-associations) and our work with [property managers](/property-managers).
+We work with associations throughout Orland Park's 60462 and 60467 and across Cook, DuPage and Will County. Related scopes on the same property often include [brick repair in Orland Park](/locations/brick-repair-orland-park-il), [chimney repair in Orland Park](/locations/chimney-repair-orland-park-il) and [tuckpointing in Orland Park](/locations/commercial-tuckpointing-orland-park-il). We do the same work in Tinley Park, Homer Glen, Mokena and Palos Park. See our [HOA and condo association practice](/hoa-condo-associations) and our work with [property managers](/property-managers).
 
 ## Why Orland Park Boards Call Emerald
 

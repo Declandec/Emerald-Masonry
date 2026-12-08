@@ -104,7 +104,7 @@ That's why the honest answer to "how much does chimney repair cost in Palos Heig
 
 Being the masonry company headquartered in Palos Heights means more than a nearby address. The Palos area's leafy setting near Lake Katherine and the Cal-Sag forest preserves means a lot of shade and moisture holding against north-facing brick and chimneys. The mid-century brick ranches and split-levels here — plus the newer, larger brick homes — tend to show crown cracks, rusted caps, and spalling at the top of the stack as they age. We know this housing stock because it's our own hometown, and we stand behind the work long after the job is done.
 
-If your chimney needs attention, start with the [chimney repair service overview](/services/chimney-repair), and see our related work in [tuckpointing](/services/tuckpointing), [masonry sealing and waterproofing](/services/masonry-sealing), and [brick repair](/services/brick-repair). We also serve neighbors with [tuckpointing in Palos Heights](/locations/tuckpointing-palos-heights-il), [chimney repair in Palos Park](/locations/chimney-repair-palos-park-il), and [chimney repair in Oak Lawn](/locations/chimney-repair-oak-lawn-il).
+If your chimney needs attention, start with the [chimney repair service overview](/services/chimney-repair), and see our related work in [tuckpointing](/services/tuckpointing), [masonry sealing and waterproofing](/services/masonry-sealing), and [brick repair](/services/brick-repair). We also serve neighbors with [tuckpointing in Palos Heights](/services/tuckpointing), [chimney repair in Palos Park](/locations/chimney-repair-palos-park-il), and [chimney repair in Oak Lawn](/locations/chimney-repair-oak-lawn-il).
 
 ## Get a Free Chimney Estimate in Palos Heights
 

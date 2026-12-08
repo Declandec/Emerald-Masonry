@@ -52,7 +52,7 @@ Search for tuckpointing in Frankfort and you'll find lead-generation lists, roof
 
 ## What tuckpointing is
 
-Mortar is the sacrificial part of a brick wall. It's designed to be softer than the brick so it wears out first and can be renewed. **Tuckpointing** (also called **repointing**) is removing deteriorated mortar from the joints and replacing it with new mortar, then tooling it to match the original joint profile. Done on time, it keeps water out of the wall and stops freeze-thaw damage from moving into the brick itself. See [what repointing actually means](/blog/what-repointing-actually-means) for the terms.
+Mortar is the sacrificial part of a brick wall. It's designed to be softer than the brick so it wears out first and can be renewed. **Tuckpointing** (also called **repointing**) is removing deteriorated mortar from the joints and replacing it with new mortar, then tooling it to match the original joint profile. Done on time, it keeps water out of the wall and stops freeze-thaw damage from moving into the brick itself. See [what repointing actually means](/blog/spot-repointing-vs-full-tuckpointing) for the terms.
 
 ## Tuckpointing in Frankfort: where homes fail first
 
@@ -95,7 +95,7 @@ Once mortar joints are recessed or open, water gets into the wall every time it 
 
 ## Materials we use
 
-Type N mortar for most residential repointing, Type S only where the location calls for it, and mortar colored and sanded to match what's on your house. We don't put a harder mortar against softer brick, because that pushes the damage into the brick. See [Type N vs Type S mortar](/blog/type-n-vs-type-s-mortar-chicago) and [mortar color matching](/blog/mortar-color-matching-tuckpointing).
+Type N mortar for most residential repointing, Type S only where the location calls for it, and mortar colored and sanded to match what's on your house. We don't put a harder mortar against softer brick, because that pushes the damage into the brick. See [Type N vs Type S mortar](/blog/type-n-vs-type-s-mortar-chicago) and [mortar color matching](/blog/how-to-spot-bad-tuckpointing-job-chicago).
 
 ## What drives the cost of tuckpointing in Frankfort
 

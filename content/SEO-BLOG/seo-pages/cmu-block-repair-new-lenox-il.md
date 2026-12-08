@@ -125,7 +125,7 @@ Emerald Masonry LLC is family-owned, established 2024 and led by career masons w
 
 Related services: [commercial masonry restoration](/services/commercial-masonry-restoration), [caulking and joint sealant](/services/caulking), [masonry sealing](/services/masonry-sealing), [brick replacement](/services/brick-replacement), and [parapet wall repair](/services/parapet-wall-repair).
 
-For the material comparison, see [CMU versus brick repair differences](/blog/cmu-vs-brick-repair-differences).
+For the material comparison, see [CMU versus brick repair differences](/services/brick-repair).
 
 ## Check the joints before you recoat the roof
 

@@ -69,7 +69,7 @@ Emerald Masonry LLC assesses and restores masonry on vacant, transitional and st
 
 This one is underrated. In an occupied, heated building there is a drying gradient — warmth on the inside pushes moisture outward through the assembly. Turn the heat off and that gradient disappears. Masonry that gets wet stays wet longer, and it goes into each freeze **wetter**.
 
-That matters because freeze-thaw damage scales with saturation. Water in a joint or a unit freezes, expands roughly nine percent, and forces the masonry apart. Damp masonry survives that; saturated masonry does not. Chicagoland cycles through freezing and thawing dozens of times each winter, as covered in [freeze-thaw masonry damage in Chicago](/blog/freeze-thaw-masonry-damage-chicago).
+That matters because freeze-thaw damage scales with saturation. Water in a joint or a unit freezes, expands roughly nine percent, and forces the masonry apart. Damp masonry survives that; saturated masonry does not. Chicagoland cycles through freezing and thawing dozens of times each winter, as covered in [freeze-thaw masonry damage in Chicago](/blog/chicago-freeze-thaw-vs-national-averages).
 
 ### Nobody clears the gutters
 
@@ -135,7 +135,7 @@ The order matters more than the budget. Spending on the wrong item first is how 
 5. **Stop active water entry** — failed flashing, open coping joints, cracked crowns, breached lintels.
 6. **Ventilate.** A closed, unheated, unventilated masonry building is a condensation chamber.
 7. **Then repoint and rebuild**, once the wall is no longer being fed water.
-8. **Inspect on a schedule.** Twice a year and after major storms, using the [post-storm masonry inspection checklist](/blog/post-storm-masonry-inspection-checklist).
+8. **Inspect on a schedule.** Twice a year and after major storms, using the [post-storm masonry inspection checklist](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim).
 
 ## A Two-Winter Timeline
 

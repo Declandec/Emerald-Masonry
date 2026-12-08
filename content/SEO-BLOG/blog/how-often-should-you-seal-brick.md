@@ -90,7 +90,7 @@ So the correct order of operations is always:
 3. **Let it cure and dry.**
 4. **Then** apply a breathable repellent — but only if there's a real reason to.
 
-Sealing is a finishing step on **sound** masonry. It is never a substitute for **[tuckpointing](/services/tuckpointing)** or **[brick repair](/services/brick-repair)**. If a contractor offers to "just seal it" over visibly failing joints, that's a red flag — you can read more in our guide on **[what repointing actually means](/blog/what-repointing-actually-means)**.
+Sealing is a finishing step on **sound** masonry. It is never a substitute for **[tuckpointing](/services/tuckpointing)** or **[brick repair](/services/brick-repair)**. If a contractor offers to "just seal it" over visibly failing joints, that's a red flag — you can read more in our guide on **[what repointing actually means](/blog/spot-repointing-vs-full-tuckpointing)**.
 
 ## How long does brick sealer last?
 
@@ -192,7 +192,7 @@ Our climate is exactly why homeowners here ask about sealing more than in milder
 - **Lake-effect moisture and wind-driven rain** that drive water into south and west elevations.
 - **Old, soft, absorbent brick** on the region's century-old **bungalows, greystones, and two-flats**, alongside newer brick-veneer subdivisions. Different brick, different absorption, different sealing calculus.
 
-On the older, softer brick common across Chicago and its suburbs, a **film-forming sealer or paint is especially destructive**, because that brick needs to breathe even more than modern hard-fired brick. When in doubt on historic masonry, the answer is almost always "repair the mortar, skip the film coating." Our post on **[why painted brick traps moisture](/blog/painted-brick-traps-moisture-masonry-repair-chicagoland-il)** walks through what happens when that rule gets broken.
+On the older, softer brick common across Chicago and its suburbs, a **film-forming sealer or paint is especially destructive**, because that brick needs to breathe even more than modern hard-fired brick. When in doubt on historic masonry, the answer is almost always "repair the mortar, skip the film coating." Our post on **why painted brick traps moisture** walks through what happens when that rule gets broken.
 
 ## Maintenance and prevention: what actually protects brick
 
@@ -204,7 +204,7 @@ If you take one thing from this article, let it be this: **sealing is near the b
 - **Inspect annually**, and after big storms, from the ground.
 - **Then, if there's a real reason,** consider a breathable repellent on the sound, repaired wall — and note the water-drop test result so you know roughly when to check it again.
 
-If you sealed right after a repointing job, our post on **[waterproofing after tuckpointing](/blog/waterproofing-after-tuckpointing)** covers the timing, and if you're weighing products, **[breathable vs. film-forming brick sealers](/blog/breathable-vs-film-forming-brick-sealers)** explains why the breathable choice is non-negotiable here.
+If you sealed right after a repointing job, our post on **waterproofing after tuckpointing** covers the timing, and if you're weighing products, **breathable vs. film-forming brick sealers** explains why the breathable choice is non-negotiable here.
 
 ## The bottom line
 

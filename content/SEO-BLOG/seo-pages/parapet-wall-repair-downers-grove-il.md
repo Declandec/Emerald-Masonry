@@ -74,7 +74,7 @@ The practical result is consistent: **the top four feet of a masonry building is
 
 **Unit loss.** Spalled brick or block faces — and on a parapet, spalled material has somewhere to fall.
 
-Our guide to [parapet wall failure signs on commercial buildings](/blog/parapet-wall-failure-signs-commercial-buildings) covers what to look for from the roof.
+Our guide to [parapet wall failure signs on commercial buildings](/services/parapet-wall-repair) covers what to look for from the roof.
 
 ## Downers Grove, specifically
 
@@ -122,7 +122,7 @@ Emerald Masonry LLC is family-owned, established 2024 and led by career masons w
 
 Related services: [parapet wall repair](/services/parapet-wall-repair), [commercial masonry restoration](/services/commercial-masonry-restoration), [tuckpointing and repointing](/services/tuckpointing), [caulking and joint sealant](/services/caulking), and [brick replacement](/services/brick-replacement).
 
-For the coordination problem in detail, see [masonry sequencing with other trades](/blog/masonry-sequencing-with-other-trades) and [coping and roofline masonry leaks](/blog/coping-roofline-masonry-leaks).
+For the coordination problem in detail, see [masonry sequencing with other trades](/blog/masonry-sequencing-with-other-trades) and [coping and roofline masonry leaks](/blog/masonry-vs-roofing-sequencing-parapet-coping-membrane-il).
 
 ## Get on the roof before the next freeze
 

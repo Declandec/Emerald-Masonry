@@ -25,7 +25,7 @@ const projects: Project[] = [
     tag: "Commercial Block Repair",
     location: "Merrillville, IN",
     image: "/images/jobs/ulta-beauty-block-repair-merrillville/during-01.jpeg",
-    slug: "ulta-beauty-block-repair-merrillville",
+    // Case-study post merged 2026-12-08 (redirects to strip-center post), so no link.
   },
   {
     num: "03",

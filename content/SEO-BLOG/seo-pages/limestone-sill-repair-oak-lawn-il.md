@@ -101,7 +101,7 @@ We price after seeing the house and itemize each opening, so you can choose what
 
 The same failure shows up below the windows: the stone or cast caps on Oak Lawn's porch walls, stoop knee walls and front steps. A cap that has lost its slope or opened at the joints drives water into the brick beneath it, and the wall starts breaking up from the top. We repair and reset caps along with sills, often in the same visit.
 
-If your sills need attention, the mortar around them often does too. See our [tuckpointing work in nearby Evergreen Park](/locations/tuckpointing-evergreen-park-il), and for the full background read [why limestone sills and lintels fail](/blog/why-limestone-sills-and-lintels-fail-restoration).
+If your sills need attention, the mortar around them often does too. See our [tuckpointing work in nearby Evergreen Park](/locations/tuckpointing-evergreen-park-il), and for the full background read [why limestone sills and lintels fail](/services/limestone-sill-repair).
 
 ## Why Oak Lawn Homeowners Call Emerald Masonry
 

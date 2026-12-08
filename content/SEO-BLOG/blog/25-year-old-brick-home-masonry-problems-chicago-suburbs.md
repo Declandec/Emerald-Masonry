@@ -149,7 +149,7 @@ Builder mortar is generally adequate, but it was laid fast, often with inconsist
 - **Galvanized or primed and painted steel lintels**, with flashing extending past the opening and turned up at the ends.
 - **Weep vents** and drainage mat at the base of new or rebuilt sections.
 - **Urethane or hybrid sealants** at windows and penetrations — never a hard mortar joint against a window frame.
-- **Breathable masonry sealers** only where a wall actually needs one. Sealing a veneer wall that has blocked weeps traps the problem rather than solving it. See [breathable vs film-forming brick sealers](/blog/breathable-vs-film-forming-brick-sealers).
+- **Breathable masonry sealers** only where a wall actually needs one. Sealing a veneer wall that has blocked weeps traps the problem rather than solving it. See [breathable vs film-forming brick sealers](/blog/how-often-should-you-seal-brick).
 
 ## What drives the cost
 

@@ -160,7 +160,7 @@ Our post on [masonry work in occupied buildings and tenant communication](/blog/
 
 ## Permits, the public way and Chicago's façade ordinance
 
-Mixed-use buildings sit right on the property line, so most façade work happens **over the public sidewalk**. That usually means a permit for scaffolding or a canopy in the public way, and often a building permit for beam replacement or rebuilding. Requirements differ between the City of Chicago and each suburb — confirm with the local building department before mobilization. Our guide to [masonry repair permits in the Chicago suburbs](/blog/masonry-repair-permits-chicago-suburbs) covers the common cases.
+Mixed-use buildings sit right on the property line, so most façade work happens **over the public sidewalk**. That usually means a permit for scaffolding or a canopy in the public way, and often a building permit for beam replacement or rebuilding. Requirements differ between the City of Chicago and each suburb — confirm with the local building department before mobilization. Our guide to [masonry repair permits in the Chicago suburbs](/blog/how-long-do-masonry-repairs-take-timelines) covers the common cases.
 
 In Chicago, buildings above the ordinance height threshold are subject to periodic **façade inspection requirements**; many two- and three-storey corridor buildings fall below it, but taller mixed-use buildings do not. See [Chicago's façade inspection ordinance](/blog/chicago-facade-inspection-ordinance-masonry) for how it works. Separately, Illinois owners carry a general duty to keep their buildings from shedding onto the public — [falling masonry liability](/blog/falling-masonry-liability-owner-duty-to-inspect-il) is worth reading if your cornice overhangs a sidewalk.
 
@@ -185,7 +185,7 @@ No responsible contractor can price a mixed-use façade from the sidewalk, but t
 - **Rear elevation and porch interface.**
 - **Mortar and brick matching** on a visible front elevation.
 
-Ask every bidder to quote the same quantities so the numbers can be compared — [why commercial masonry bids vary](/blog/why-commercial-masonry-bids-vary) explains the usual gaps.
+Ask every bidder to quote the same quantities so the numbers can be compared — [why commercial masonry bids vary](/blog/how-to-evaluate-masonry-contractor-bid) explains the usual gaps.
 
 ### Who pays for it
 

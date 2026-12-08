@@ -94,7 +94,7 @@ Running bond, common bond with header courses at intervals, stack bond. A repair
 
 ### Mortar
 
-The most common reason a masonry repair looks like a patch is not the brick at all. **It is the mortar.** Colour, sand texture and joint profile all have to match, and the joint has to be tooled the same way. On older soft brick the mix also has to be *softer than the brick it holds* — a durability requirement rather than an aesthetic one, and one that a hard modern mix violates. [Mortar colour matching](/blog/mortar-color-matching-tuckpointing) and [lime versus Portland mortar](/blog/lime-vs-portland-mortar) cover both halves.
+The most common reason a masonry repair looks like a patch is not the brick at all. **It is the mortar.** Colour, sand texture and joint profile all have to match, and the joint has to be tooled the same way. On older soft brick the mix also has to be *softer than the brick it holds* — a durability requirement rather than an aesthetic one, and one that a hard modern mix violates. [Mortar colour matching](/blog/how-to-spot-bad-tuckpointing-job-chicago) and [lime versus Portland mortar](/blog/lime-vs-portland-mortar) cover both halves.
 
 ## The three matching routes, and what they cost
 
@@ -173,7 +173,7 @@ Emerald Masonry LLC is a family-owned commercial masonry contractor serving Chic
 
 On a claim we identify the unit and the mortar, price each available matching route separately, recommend one in writing with the visual trade-off stated plainly, and set a sample before the wall goes back. We do not make coverage determinations — that is between you and your carrier — but we make sure nobody is surprised at the end.
 
-For buyers: [insurance restoration](/insurance-restoration), [commercial masonry](/commercial) and [HOA and condo associations](/hoa-condo-associations). Also useful: [masonry insurance claims in Illinois](/blog/masonry-insurance-claims-illinois), the [post-storm masonry inspection checklist](/blog/post-storm-masonry-inspection-checklist) and [fire damage masonry restoration](/blog/fire-damage-masonry-restoration-chicago).
+For buyers: [insurance restoration](/insurance-restoration), [commercial masonry](/commercial) and [HOA and condo associations](/hoa-condo-associations). Also useful: [masonry insurance claims in Illinois](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim), the [post-storm masonry inspection checklist](/blog/storm-damage-vs-pre-existing-deterioration-masonry-claim) and [fire damage masonry restoration](/blog/fire-damage-masonry-restoration-chicago).
 
 ## Decide matching before the wall comes down
 

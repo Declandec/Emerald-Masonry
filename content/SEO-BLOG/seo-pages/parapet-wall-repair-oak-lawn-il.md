@@ -72,7 +72,7 @@ The result is that the parapet reaches the end of its service life well before t
 
 ### 1. Coping joints
 
-The coping is the cap — stone, precast, clay or metal — that sits on top of the wall. Its joints are the single most common water entry point on any flat-roofed Oak Lawn building. When the bed and head joints fail, water goes straight into the core of the wall. [Coping and roofline masonry leaks](/blog/coping-roofline-masonry-leaks) covers the mechanism.
+The coping is the cap — stone, precast, clay or metal — that sits on top of the wall. Its joints are the single most common water entry point on any flat-roofed Oak Lawn building. When the bed and head joints fail, water goes straight into the core of the wall. [Coping and roofline masonry leaks](/blog/masonry-vs-roofing-sequencing-parapet-coping-membrane-il) covers the mechanism.
 
 ### 2. Missing or unturned through-wall flashing
 
@@ -102,7 +102,7 @@ Medical and professional buildings carry a lot of rooftop mechanical. Units, cur
 | Through-wall flashing absent | | ✓ (the only way to install it) |
 | Repeat cracking in the same locations | Investigate movement first | Often, with joints provided |
 
-[Parapet wall failure signs on commercial buildings](/blog/parapet-wall-failure-signs-commercial-buildings) covers what to look for before it reaches a decision.
+[Parapet wall failure signs on commercial buildings](/services/parapet-wall-repair) covers what to look for before it reaches a decision.
 
 ## Our process on an occupied Oak Lawn building
 
@@ -118,7 +118,7 @@ Emerald Masonry LLC is a family-owned commercial masonry contractor serving Chic
 
 ## Oak Lawn and nearby
 
-We work the same building stock across the southwest suburbs: [parapet wall repair in Chicago Ridge](/locations/parapet-wall-repair-chicago-ridge-il), [parapet wall repair in Summit](/locations/parapet-wall-repair-summit-il), [commercial tuckpointing in Oak Lawn](/locations/commercial-tuckpointing-oak-lawn-il), [lintel repair in Oak Lawn](/locations/lintel-repair-oak-lawn-il), [masonry sealing in Oak Lawn](/locations/masonry-sealing-oak-lawn-il) and [school masonry repair in Oak Lawn](/locations/school-masonry-repair-oak-lawn-il). Related services: [parapet wall repair](/services/parapet-wall-repair), [commercial masonry restoration](/services/commercial-masonry-restoration), [tuckpointing and repointing](/services/tuckpointing), [caulking and joint sealant](/services/caulking) and [brick replacement](/services/brick-replacement). For owners and managers, our [commercial masonry](/commercial) and [property managers](/property-managers) pages set out how we scope, phase and document work.
+We work the same building stock across the southwest suburbs: [parapet wall repair in Chicago Ridge](/locations/parapet-wall-repair-chicago-ridge-il), [parapet wall repair in Summit](/locations/parapet-wall-repair-summit-il), [commercial tuckpointing in Oak Lawn](/locations/commercial-tuckpointing-oak-lawn-il), [lintel repair in Oak Lawn](/locations/lintel-repair-oak-lawn-il), [masonry sealing in Oak Lawn](/services/masonry-sealing) and [school masonry repair in Oak Lawn](/locations/school-masonry-repair-oak-lawn-il). Related services: [parapet wall repair](/services/parapet-wall-repair), [commercial masonry restoration](/services/commercial-masonry-restoration), [tuckpointing and repointing](/services/tuckpointing), [caulking and joint sealant](/services/caulking) and [brick replacement](/services/brick-replacement). For owners and managers, our [commercial masonry](/commercial) and [property managers](/property-managers) pages set out how we scope, phase and document work.
 
 ## Get on the roof before the ceiling tells you
 

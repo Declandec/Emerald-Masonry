@@ -190,7 +190,7 @@ Chicagoland's climate is hard on old brick. Winters bring dozens of **freeze-tha
 - [Chimney repair](/services/chimney-repair) for stacks, crowns and flashing.
 - [Limestone and sill repair](/services/limestone-sill-repair) for sills and water tables.
 - [Lintel repair](/services/lintel-repair) for rusted lintels and dropped arches.
-- Our guides to [brick steps and stoops: repair vs rebuild](/blog/brick-steps-stoops-repair-vs-rebuild), [why limestone sills and lintels fail](/blog/why-limestone-sills-and-lintels-fail-restoration) and [Chicago two-flat masonry repair](/blog/chicago-two-flat-masonry-repair-guide).
+- Our guides to [brick steps and stoops: repair vs rebuild](/blog/brick-patios-walkways-driveways-flatwork-repair), [why limestone sills and lintels fail](/services/limestone-sill-repair) and [Chicago two-flat masonry repair](/blog/chicago-two-flat-masonry-repair-guide).
 
 ## The bottom line on Foursquare masonry repair
 

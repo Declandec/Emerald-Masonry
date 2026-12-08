@@ -137,7 +137,7 @@ Elgin has an unusually deep stock of exactly these buildings — the **historic 
 
 Kane County has no lake moderation, so freeze-thaw cycling is aggressive — dozens of crossings of the freezing point each winter, each a load cycle on saturated masonry. River-corridor humidity keeps north elevations damp for long stretches.
 
-We also serve neighboring [Carpentersville](/locations/foundation-masonry-repair-carpentersville-il), [St. Charles](/locations/brick-repair-st-charles-il), [Bartlett](/locations/chimney-repair-bartlett-il) and [Geneva](/locations/parapet-wall-repair-geneva-il). Elgin owners frequently pair restoration with [parapet repair](/locations/parapet-wall-repair-elgin-il), [tuckpointing](/locations/tuckpointing-elgin-il) or [brick replacement](/locations/brick-replacement-elgin-il).
+We also serve neighboring [Carpentersville](/locations/foundation-masonry-repair-carpentersville-il), [St. Charles](/locations/brick-repair-st-charles-il), [Bartlett](/locations/chimney-repair-bartlett-il) and [Geneva](/locations/parapet-wall-repair-geneva-il). Elgin owners frequently pair restoration with [parapet repair](/services/parapet-wall-repair), [tuckpointing](/services/tuckpointing) or [brick replacement](/locations/brick-replacement-elgin-il).
 
 Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential and historic masonry restoration. Free on-site estimates — call (708) 288-1696.
 

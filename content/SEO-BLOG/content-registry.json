@@ -1,16 +1,6 @@
 {
   "seoPages": [
     {
-      "slug": "tuckpointing-orland-park-il",
-      "title": "Tuckpointing in Orland Park, IL",
-      "primaryKeyword": "tuckpointing Orland Park IL",
-      "city": "Orland Park, IL",
-      "service": "Tuckpointing & Repointing",
-      "publishDate": "2026-04-02",
-      "image": "/images/work-tuckpointing.webp",
-      "competitorInformed": false
-    },
-    {
       "slug": "brick-repair-oak-lawn-il",
       "title": "Brick Repair in Oak Lawn, IL",
       "primaryKeyword": "brick repair Oak Lawn IL",
@@ -18,16 +8,6 @@
       "service": "Brick Repair & Replacement",
       "publishDate": "2026-04-02",
       "image": "/images/work-brick-repair.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "commercial-masonry-tinley-park-il",
-      "title": "Commercial Masonry Contractor in Tinley Park, IL",
-      "primaryKeyword": "commercial masonry contractor Tinley Park IL",
-      "city": "Tinley Park, IL",
-      "service": "Commercial Masonry",
-      "publishDate": "2026-04-02",
-      "image": "/images/work-commercial.webp",
       "competitorInformed": false
     },
     {
@@ -51,16 +31,6 @@
       "competitorInformed": false
     },
     {
-      "slug": "tuckpointing-contractor-frankfort-il",
-      "title": "Tuckpointing Contractor in Frankfort, IL",
-      "primaryKeyword": "tuckpointing contractor Frankfort IL",
-      "city": "Frankfort, IL",
-      "service": "Tuckpointing & Repointing",
-      "publishDate": "2026-04-02",
-      "image": "/images/work-tuckpointing.webp",
-      "competitorInformed": true
-    },
-    {
       "slug": "masonry-restoration-mokena-il",
       "title": "Masonry Restoration in Mokena, IL",
       "primaryKeyword": "masonry restoration Mokena IL",
@@ -68,16 +38,6 @@
       "service": "Masonry Restoration",
       "publishDate": "2026-04-02",
       "image": "/images/restoration-facade.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "parapet-wall-repair-naperville-il",
-      "title": "Parapet Wall Repair in Naperville, IL",
-      "primaryKeyword": "parapet wall repair Naperville IL",
-      "city": "Naperville, IL",
-      "service": "Parapet Wall Repair",
-      "publishDate": "2026-04-08",
-      "image": "/images/work-commercial.webp",
       "competitorInformed": false
     },
     {
@@ -111,36 +71,6 @@
       "competitorInformed": true
     },
     {
-      "slug": "brick-repair-lemont-il",
-      "title": "Brick Repair in Lemont, IL",
-      "primaryKeyword": "brick repair Lemont IL",
-      "city": "Lemont, IL",
-      "service": "Brick Repair & Replacement",
-      "publishDate": "2026-04-09",
-      "image": "/images/work-brick-repair.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "tuckpointing-plainfield-il",
-      "title": "Tuckpointing in Plainfield, IL",
-      "primaryKeyword": "tuckpointing Plainfield IL",
-      "city": "Plainfield, IL",
-      "service": "Tuckpointing & Repointing",
-      "publishDate": "2026-04-09",
-      "image": "/images/work-tuckpointing.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "commercial-masonry-lockport-il",
-      "title": "Commercial Masonry Contractor in Lockport, IL",
-      "primaryKeyword": "commercial masonry contractor Lockport IL",
-      "city": "Lockport, IL",
-      "service": "Commercial & Industrial Masonry",
-      "publishDate": "2026-04-09",
-      "image": "/images/work-commercial.webp",
-      "competitorInformed": false
-    },
-    {
       "slug": "historic-masonry-restoration-westmont-il",
       "title": "Historic Masonry Restoration in Westmont, IL",
       "primaryKeyword": "historic masonry restoration Westmont IL",
@@ -161,26 +91,6 @@
       "competitorInformed": true
     },
     {
-      "slug": "efflorescence-waterproofing-burr-ridge-il",
-      "title": "Efflorescence & Masonry Waterproofing in Burr Ridge, IL",
-      "primaryKeyword": "efflorescence waterproofing Burr Ridge IL",
-      "city": "Burr Ridge, IL",
-      "service": "Efflorescence & Waterproofing",
-      "publishDate": "2026-04-12",
-      "image": "/images/work-efflorescence.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "chimney-repair-wheaton-il",
-      "title": "Chimney Repair in Wheaton, IL — Tuckpointing, Crown Repair & Masonry Restoration",
-      "primaryKeyword": "chimney repair Wheaton IL",
-      "city": "Wheaton, IL",
-      "service": "Chimney Repair",
-      "publishDate": "2026-04-12",
-      "image": "/images/work-chimney-rebuild.webp",
-      "competitorInformed": false
-    },
-    {
       "slug": "cmu-block-repair-romeoville-il",
       "title": "CMU Block Wall Repair in Romeoville, IL — Commercial & Industrial Masonry Contractor",
       "primaryKeyword": "CMU block repair Romeoville IL",
@@ -198,16 +108,6 @@
       "service": "Masonry Restoration",
       "publishDate": "2026-04-12",
       "image": "/images/restoration-facade.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "tuckpointing-lemont-il",
-      "title": "Tuckpointing in Lemont, IL — Mortar Joint Repair for Brick Homes and Buildings",
-      "primaryKeyword": "tuckpointing Lemont IL",
-      "city": "Lemont, IL",
-      "service": "Tuckpointing & Repointing",
-      "publishDate": "2026-04-12",
-      "image": "/images/after-commercial-2.webp",
       "competitorInformed": false
     },
     {
@@ -281,16 +181,6 @@
       "competitorInformed": true
     },
     {
-      "slug": "tuckpointing-elmhurst-il",
-      "title": "Tuckpointing in Elmhurst, IL — Mortar Joint Repair for Brick Homes and Commercial Buildings",
-      "primaryKeyword": "tuckpointing Elmhurst IL",
-      "city": "Elmhurst, IL",
-      "service": "Tuckpointing & Repointing",
-      "publishDate": "2026-04-13",
-      "image": "/images/after-commercial-2.webp",
-      "competitorInformed": false
-    },
-    {
       "slug": "masonry-restoration-berwyn-il",
       "title": "Masonry Restoration in Berwyn, IL — Brick and Mortar Repair for the City's Dense Older Housing Stock",
       "primaryKeyword": "masonry restoration Berwyn IL",
@@ -331,16 +221,6 @@
       "competitorInformed": true
     },
     {
-      "slug": "tuckpointing-glen-ellyn-il",
-      "title": "Tuckpointing in Glen Ellyn, IL — Mortar Joint Repair for DuPage County's Brick Homes and Buildings",
-      "primaryKeyword": "tuckpointing Glen Ellyn IL",
-      "city": "Glen Ellyn, IL",
-      "service": "Tuckpointing & Repointing",
-      "publishDate": "2026-04-24",
-      "image": "/images/after-commercial-2.webp",
-      "competitorInformed": false
-    },
-    {
       "slug": "chimney-repair-lisle-il",
       "title": "Chimney Repair in Lisle, IL — Masonry Inspection, Repointing, and Crown Repair for DuPage County",
       "primaryKeyword": "chimney repair Lisle IL",
@@ -349,36 +229,6 @@
       "publishDate": "2026-04-24",
       "image": "/images/after-chimney.webp",
       "competitorInformed": false
-    },
-    {
-      "slug": "commercial-masonry-alsip-il",
-      "title": "Commercial Masonry in Alsip, IL — Brick, Block, and Facade Repair for Cook County Industrial Properties",
-      "primaryKeyword": "commercial masonry Alsip IL",
-      "city": "Alsip, IL",
-      "service": "Commercial & Industrial Masonry",
-      "publishDate": "2026-04-24",
-      "image": "/images/after-commercial.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "efflorescence-waterproofing-palos-hills-il",
-      "title": "Efflorescence & Waterproofing in Palos Hills, IL — Stopping Moisture Infiltration in Brick Buildings",
-      "primaryKeyword": "efflorescence waterproofing Palos Hills IL",
-      "city": "Palos Hills, IL",
-      "service": "Efflorescence & Waterproofing",
-      "publishDate": "2026-04-24",
-      "image": "/images/after-residential-2.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "tuckpointing-cicero-il",
-      "title": "Tuckpointing in Cicero, IL — Mortar Joint Repair for One of Cook County's Densest Brick Communities",
-      "primaryKeyword": "tuckpointing Cicero IL",
-      "city": "Cicero, IL",
-      "service": "Tuckpointing & Repointing",
-      "publishDate": "2026-04-25",
-      "image": "/images/after-commercial-2.webp",
-      "competitorInformed": true
     },
     {
       "slug": "brick-repair-lombard-il",
@@ -411,16 +261,6 @@
       "competitorInformed": false
     },
     {
-      "slug": "parapet-wall-repair-elgin-il",
-      "title": "Parapet Wall Repair in Elgin, IL — Commercial Roof Edge Masonry for Kane County Properties",
-      "primaryKeyword": "parapet wall repair Elgin IL",
-      "city": "Elgin, IL",
-      "service": "Parapet Wall Repair",
-      "publishDate": "2026-04-25",
-      "image": "/images/after-commercial.webp",
-      "competitorInformed": false
-    },
-    {
       "slug": "historic-masonry-restoration-oak-park-il",
       "title": "Historic Masonry Restoration in Oak Park, IL — Lime Mortar Repointing and Landmark-Sensitive Brick Repair",
       "primaryKeyword": "historic masonry restoration Oak Park IL",
@@ -438,26 +278,6 @@
       "service": "CMU Block Repair",
       "publishDate": "2026-04-26",
       "image": "/images/after-commercial-3.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "tuckpointing-shorewood-il",
-      "title": "Tuckpointing in Shorewood, IL — Mortar Joint Repair for Will County's Newer Brick Subdivisions",
-      "primaryKeyword": "tuckpointing Shorewood IL",
-      "city": "Shorewood, IL",
-      "service": "Tuckpointing & Repointing",
-      "publishDate": "2026-04-26",
-      "image": "/images/after-commercial-2.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "chimney-repair-villa-park-il",
-      "title": "Chimney Repair in Villa Park, IL — Masonry Inspection, Crown Repair, and Repointing for DuPage County",
-      "primaryKeyword": "chimney repair Villa Park IL",
-      "city": "Villa Park, IL",
-      "service": "Chimney Repair",
-      "publishDate": "2026-04-26",
-      "image": "/images/after-chimney.webp",
       "competitorInformed": false
     },
     {
@@ -481,16 +301,6 @@
       "competitorInformed": true
     },
     {
-      "slug": "tuckpointing-willowbrook-il",
-      "title": "Tuckpointing in Willowbrook, IL — Mortar Joint Repair for DuPage County Brick Buildings",
-      "primaryKeyword": "tuckpointing Willowbrook IL",
-      "city": "Willowbrook, IL",
-      "service": "Tuckpointing & Repointing",
-      "publishDate": "2026-05-11",
-      "image": "/images/after-commercial-2.webp",
-      "competitorInformed": false
-    },
-    {
       "slug": "chimney-repair-bartlett-il",
       "title": "Chimney Repair in Bartlett, IL — Crown, Repointing, and Masonry Rebuilds for DuPage and Kane County",
       "primaryKeyword": "chimney repair Bartlett IL",
@@ -501,16 +311,6 @@
       "competitorInformed": false
     },
     {
-      "slug": "efflorescence-waterproofing-glendale-heights-il",
-      "title": "Efflorescence & Masonry Waterproofing in Glendale Heights, IL — Stopping Water Infiltration in Brick Buildings",
-      "primaryKeyword": "efflorescence waterproofing Glendale Heights IL",
-      "city": "Glendale Heights, IL",
-      "service": "Efflorescence & Waterproofing",
-      "publishDate": "2026-05-11",
-      "image": "/images/after-residential-2.webp",
-      "competitorInformed": false
-    },
-    {
       "slug": "parapet-wall-repair-oswego-il",
       "title": "Parapet Wall Repair in Oswego, IL — Commercial Roof Edge Masonry for Kendall County Properties",
       "primaryKeyword": "parapet wall repair Oswego IL",
@@ -518,16 +318,6 @@
       "service": "Parapet Wall Repair",
       "publishDate": "2026-05-11",
       "image": "/images/after-commercial-3.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "tuckpointing-bridgeview-il",
-      "title": "Tuckpointing in Bridgeview, IL — South Cook County Mortar Joint Repair Specialists",
-      "primaryKeyword": "tuckpointing Bridgeview IL",
-      "city": "Bridgeview, IL",
-      "service": "Tuckpointing & Repointing",
-      "publishDate": "2026-05-11",
-      "image": "/images/after-commercial-2.webp",
       "competitorInformed": false
     },
     {
@@ -581,36 +371,6 @@
       "competitorInformed": false
     },
     {
-      "slug": "tuckpointing-western-springs-il",
-      "title": "Tuckpointing in Western Springs, IL — Mortar Joint Repair for Tudor, Georgian, and Bungalow Brick Homes",
-      "primaryKeyword": "tuckpointing Western Springs IL",
-      "city": "Western Springs, IL",
-      "service": "Tuckpointing & Repointing",
-      "publishDate": "2026-06-03",
-      "image": "/images/after-commercial-2.webp",
-      "competitorInformed": true
-    },
-    {
-      "slug": "commercial-masonry-channahon-il",
-      "title": "Commercial & Industrial Masonry in Channahon, IL — Block, Brick, and Facade Repair for Will County Distribution and Industrial Properties",
-      "primaryKeyword": "commercial masonry contractor Channahon IL",
-      "city": "Channahon, IL",
-      "service": "Commercial & Industrial Masonry",
-      "publishDate": "2026-06-03",
-      "image": "/images/after-commercial.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "brick-repair-hanover-park-il",
-      "title": "Brick Repair in Hanover Park, IL — Spalling, Cracked, and Failing Brick Repair for 1970s–1990s Homes and Commercial Buildings",
-      "primaryKeyword": "brick repair Hanover Park IL",
-      "city": "Hanover Park, IL",
-      "service": "Brick Repair & Replacement",
-      "publishDate": "2026-06-03",
-      "image": "/images/after-brick-repair.webp",
-      "competitorInformed": false
-    },
-    {
       "slug": "chimney-repair-montgomery-il",
       "title": "Chimney Repair in Montgomery, IL — Crown Repair, Repointing, and Rebuilds for Kane and Kendall County Homes",
       "primaryKeyword": "chimney repair Montgomery IL",
@@ -628,26 +388,6 @@
       "service": "Masonry Restoration",
       "publishDate": "2026-06-03",
       "image": "/images/after-residential.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "commercial-masonry-harvey-il",
-      "title": "Commercial & Industrial Masonry in Harvey, IL — Brick, Block, and Facade Repair for South Cook County's Industrial and Institutional Buildings",
-      "primaryKeyword": "commercial masonry contractor Harvey IL",
-      "city": "Harvey, IL",
-      "service": "Commercial & Industrial Masonry",
-      "publishDate": "2026-06-06",
-      "image": "/images/after-commercial.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "tuckpointing-justice-il",
-      "title": "Tuckpointing in Justice, IL — Mortar Joint Repair for Post-War Brick Homes and Buildings",
-      "primaryKeyword": "tuckpointing Justice IL",
-      "city": "Justice, IL",
-      "service": "Tuckpointing & Repointing",
-      "publishDate": "2026-06-06",
-      "image": "/images/after-commercial-2.webp",
       "competitorInformed": false
     },
     {
@@ -671,16 +411,6 @@
       "competitorInformed": false
     },
     {
-      "slug": "masonry-restoration-yorkville-il",
-      "title": "Masonry Restoration in Yorkville, IL — Brick and Stone Repair for Historic Downtown Buildings and Newer Fox River Subdivisions",
-      "primaryKeyword": "masonry restoration Yorkville IL",
-      "city": "Yorkville, IL",
-      "service": "Masonry Restoration",
-      "publishDate": "2026-06-06",
-      "image": "/images/after-residential.webp",
-      "competitorInformed": true
-    },
-    {
       "slug": "parapet-wall-repair-joliet-il",
       "title": "Parapet Wall Repair in Joliet, IL — Commercial Roofline Masonry That Stops Leaks at the Source",
       "primaryKeyword": "parapet wall repair Joliet IL",
@@ -701,48 +431,6 @@
       "competitorInformed": false
     },
     {
-      "slug": "masonry-restoration-tinley-park-il",
-      "title": "Masonry Restoration in Tinley Park, IL — Full-Scope Brick and Mortar Repair for Commercial and Institutional Buildings",
-      "primaryKeyword": "masonry restoration Tinley Park IL",
-      "city": "Tinley Park, IL",
-      "service": "Masonry Restoration",
-      "publishDate": "2026-06-17",
-      "image": "/images/after-commercial.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "efflorescence-waterproofing-lockport-il",
-      "title": "Efflorescence & Masonry Waterproofing in Lockport, IL — Stopping Water Before It Wrecks Your Brick",
-      "primaryKeyword": "efflorescence waterproofing Lockport IL",
-      "city": "Lockport, IL",
-      "service": "Efflorescence & Waterproofing",
-      "publishDate": "2026-06-17",
-      "image": "/images/after-residential-2.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "tuckpointing-elgin-il",
-      "title": "Tuckpointing in Elgin, IL — Mortar Joint Repair for the Fox River Valley's Historic and Modern Brick",
-      "primaryKeyword": "tuckpointing Elgin IL",
-      "city": "Elgin, IL",
-      "service": "Tuckpointing & Repointing",
-      "publishDate": "2026-06-17",
-      "image": "/images/after-commercial-2.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "tuckpointing-beverly-chicago-il",
-      "title": "Tuckpointing in Beverly, Chicago, IL — Mortar Matching for Century-Old Brick Homes and Greystones",
-      "primaryKeyword": "tuckpointing Beverly Chicago IL",
-      "city": "Beverly, Chicago, IL",
-      "service": "Tuckpointing & Repointing",
-      "serviceSlug": "tuckpointing",
-      "pageType": "location",
-      "publishDate": "2026-06-18",
-      "image": "/images/after-residential-3.webp",
-      "competitorInformed": true
-    },
-    {
       "slug": "foundation-masonry-repair-oak-lawn-il",
       "title": "Foundation Masonry Repair in Oak Lawn, IL — Brick & Block Foundation Wall Repair",
       "primaryKeyword": "foundation masonry repair Oak Lawn IL",
@@ -753,78 +441,6 @@
       "publishDate": "2026-06-18",
       "image": "/images/after-residential-2.webp",
       "competitorInformed": false
-    },
-    {
-      "slug": "limestone-sill-repair-oak-park-il",
-      "title": "Limestone & Sill Repair in Oak Park, IL — Stone Restoration for Historic Homes & Greystones",
-      "primaryKeyword": "limestone sill repair Oak Park IL",
-      "city": "Oak Park, IL",
-      "service": "Limestone & Sill Repair",
-      "serviceSlug": "limestone-sill-repair",
-      "pageType": "location",
-      "publishDate": "2026-06-18",
-      "image": "/images/after-residential.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "lintel-repair-berwyn-il",
-      "title": "Lintel Repair in Berwyn, IL — Rusting Steel Lintel Repair for Bungalows & Two-Flats",
-      "primaryKeyword": "lintel repair Berwyn IL",
-      "city": "Berwyn, IL",
-      "service": "Lintel Repair",
-      "serviceSlug": "lintel-repair",
-      "pageType": "location",
-      "publishDate": "2026-06-18",
-      "image": "/images/after-commercial-3.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "tuckpointing-vs-brick-replacement",
-      "title": "Tuckpointing vs. Brick Replacement: Which Does Your Wall Actually Need?",
-      "primaryKeyword": "tuckpointing vs brick replacement",
-      "city": "Chicagoland, IL",
-      "service": "Tuckpointing vs Brick Replacement",
-      "serviceSlug": "tuckpointing",
-      "pageType": "comparison",
-      "publishDate": "2026-06-18",
-      "image": "/images/after-brick-repair.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "chimney-rebuild-vs-chimney-repair",
-      "title": "Chimney Rebuild vs. Repair: How to Tell Which One Your Chimney Needs",
-      "primaryKeyword": "chimney rebuild vs repair",
-      "city": "Chicagoland, IL",
-      "service": "Chimney Rebuild vs Repair",
-      "serviceSlug": "chimney-repair",
-      "pageType": "comparison",
-      "publishDate": "2026-06-18",
-      "image": "/images/after-chimney-2.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "when-masonry-repair-becomes-urgent",
-      "title": "When Masonry Repair Becomes Urgent: Signs You Shouldn't Wait Out",
-      "primaryKeyword": "when masonry repair is urgent",
-      "city": "Chicagoland, IL",
-      "service": "When Masonry Repair Is Urgent",
-      "serviceSlug": "masonry-restoration",
-      "pageType": "decision",
-      "publishDate": "2026-06-18",
-      "image": "/images/after-commercial.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "tuckpointing-mount-greenwood-chicago-il",
-      "title": "Tuckpointing in Mount Greenwood, Chicago, IL — Mortar Matching for the Bungalow Belt's Brick Homes",
-      "primaryKeyword": "tuckpointing Mount Greenwood Chicago IL",
-      "city": "Mount Greenwood, Chicago, IL",
-      "service": "Tuckpointing & Repointing",
-      "serviceSlug": "tuckpointing",
-      "pageType": "location",
-      "publishDate": "2026-06-18",
-      "image": "/images/after-residential.webp",
-      "competitorInformed": true
     },
     {
       "slug": "chimney-repair-burbank-il",
@@ -863,18 +479,6 @@
       "competitorInformed": false
     },
     {
-      "slug": "tuckpointing-palos-heights-il",
-      "title": "Tuckpointing in Palos Heights, IL — Mortar Joint Repair From Your Local Masonry Company",
-      "primaryKeyword": "tuckpointing Palos Heights IL",
-      "city": "Palos Heights, IL",
-      "service": "Tuckpointing & Repointing",
-      "serviceSlug": "tuckpointing",
-      "pageType": "location",
-      "publishDate": "2026-06-20",
-      "image": "/images/after-residential.webp",
-      "competitorInformed": true
-    },
-    {
       "slug": "chimney-repair-oak-forest-il",
       "title": "Chimney Repair in Oak Forest, IL — Crown Repair, Repointing, and Rebuilds",
       "primaryKeyword": "chimney repair Oak Forest IL",
@@ -899,18 +503,6 @@
       "competitorInformed": false
     },
     {
-      "slug": "caulking-carol-stream-il",
-      "title": "Masonry Caulking & Joint Sealant in Carol Stream, IL — Sealing Expansion Joints and Gaps That Let Water In",
-      "primaryKeyword": "masonry caulking Carol Stream IL",
-      "city": "Carol Stream, IL",
-      "service": "Caulking & Joint Sealant",
-      "serviceSlug": "caulking",
-      "pageType": "location",
-      "publishDate": "2026-06-20",
-      "image": "/images/after-commercial-3.webp",
-      "competitorInformed": false
-    },
-    {
       "slug": "historic-masonry-restoration-geneva-il",
       "title": "Historic Masonry Restoration in Geneva, IL — Lime Mortar Repointing and Landmark-Sensitive Brick & Stone Repair",
       "primaryKeyword": "historic masonry restoration Geneva IL",
@@ -921,18 +513,6 @@
       "publishDate": "2026-06-20",
       "image": "/images/after-residential-3.webp",
       "competitorInformed": false
-    },
-    {
-      "slug": "tuckpointing-tinley-park-il",
-      "title": "Tuckpointing in Tinley Park, IL — Mortar Joint Repair for Brick Homes and Buildings",
-      "primaryKeyword": "tuckpointing Tinley Park IL",
-      "city": "Tinley Park, IL",
-      "service": "Tuckpointing & Repointing",
-      "serviceSlug": "tuckpointing",
-      "pageType": "location",
-      "publishDate": "2026-06-21",
-      "image": "/images/after-residential.webp",
-      "competitorInformed": true
     },
     {
       "slug": "chimney-repair-orland-park-il",
@@ -959,18 +539,6 @@
       "competitorInformed": false
     },
     {
-      "slug": "commercial-masonry-restoration-plainfield-il",
-      "title": "Commercial Masonry Restoration in Plainfield, IL — Brick, Block & Facade Repair",
-      "primaryKeyword": "commercial masonry restoration Plainfield IL",
-      "city": "Plainfield, IL",
-      "service": "Commercial Masonry Restoration",
-      "serviceSlug": "commercial-masonry-restoration",
-      "pageType": "location",
-      "publishDate": "2026-06-21",
-      "image": "/images/after-commercial.webp",
-      "competitorInformed": false
-    },
-    {
       "slug": "brick-replacement-elgin-il",
       "title": "Brick Replacement in Elgin, IL — Replacing Spalled and Failed Brick the Right Way",
       "primaryKeyword": "brick replacement Elgin IL",
@@ -980,18 +548,6 @@
       "pageType": "location",
       "publishDate": "2026-06-21",
       "image": "/images/after-brick-repair.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "chimney-repair-crestwood-il",
-      "title": "Chimney Repair in Crestwood, IL — Crown Repair, Repointing, and Full Rebuilds",
-      "primaryKeyword": "chimney repair Crestwood IL",
-      "city": "Crestwood, IL",
-      "service": "Chimney Repair",
-      "serviceSlug": "chimney-repair",
-      "pageType": "location",
-      "publishDate": "2026-06-22",
-      "image": "/images/after-chimney.webp",
       "competitorInformed": false
     },
     {
@@ -1005,18 +561,6 @@
       "publishDate": "2026-06-22",
       "image": "/images/after-brick-repair.webp",
       "competitorInformed": true
-    },
-    {
-      "slug": "tuckpointing-manhattan-il",
-      "title": "Tuckpointing in Manhattan, IL — Mortar Joint Repair for Will County Brick Homes and Buildings",
-      "primaryKeyword": "tuckpointing Manhattan IL",
-      "city": "Manhattan, IL",
-      "service": "Tuckpointing & Repointing",
-      "serviceSlug": "tuckpointing",
-      "pageType": "location",
-      "publishDate": "2026-06-22",
-      "image": "/images/after-residential.webp",
-      "competitorInformed": false
     },
     {
       "slug": "lintel-repair-bensenville-il",
@@ -1039,42 +583,6 @@
       "serviceSlug": "masonry-sealing",
       "pageType": "location",
       "publishDate": "2026-06-22",
-      "image": "/images/after-residential-2.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "tuckpointing-brookfield-il",
-      "title": "Tuckpointing in Brookfield, IL — Mortar Joint Repair for the Village's Older Brick Homes",
-      "primaryKeyword": "tuckpointing Brookfield IL",
-      "city": "Brookfield, IL",
-      "service": "Tuckpointing & Repointing",
-      "serviceSlug": "tuckpointing",
-      "pageType": "location",
-      "publishDate": "2026-06-23",
-      "image": "/images/after-residential.webp",
-      "competitorInformed": true
-    },
-    {
-      "slug": "chimney-repair-west-chicago-il",
-      "title": "Chimney Repair in West Chicago, IL — Crown Repair, Repointing, Flashing, and Rebuilds",
-      "primaryKeyword": "chimney repair West Chicago IL",
-      "city": "West Chicago, IL",
-      "service": "Chimney Repair",
-      "serviceSlug": "chimney-repair",
-      "pageType": "location",
-      "publishDate": "2026-06-23",
-      "image": "/images/after-chimney-2.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "foundation-masonry-repair-minooka-il",
-      "title": "Foundation Masonry Repair in Minooka, IL — Brick & Block Foundation Wall Repair",
-      "primaryKeyword": "foundation masonry repair Minooka IL",
-      "city": "Minooka, IL",
-      "service": "Foundation Masonry Repair",
-      "serviceSlug": "foundation-masonry-repair",
-      "pageType": "location",
-      "publishDate": "2026-06-23",
       "image": "/images/after-residential-2.webp",
       "competitorInformed": false
     },
@@ -1103,18 +611,6 @@
       "competitorInformed": false
     },
     {
-      "slug": "masonry-sealing-oak-lawn-il",
-      "title": "Masonry Sealing & Waterproofing in Oak Lawn, IL — Stop Water Before It Cracks Your Brick",
-      "primaryKeyword": "masonry sealing Oak Lawn IL",
-      "city": "Oak Lawn, IL",
-      "service": "Masonry Sealing / Waterproofing",
-      "serviceSlug": "masonry-sealing",
-      "pageType": "location",
-      "publishDate": "2026-06-28",
-      "image": "/images/after-residential.webp",
-      "competitorInformed": false
-    },
-    {
       "slug": "chimney-repair-lombard-il",
       "title": "Chimney Repair in Lombard, IL — Crowns, Flashing & Crumbling Brick Fixed Right",
       "primaryKeyword": "chimney repair Lombard IL",
@@ -1125,18 +621,6 @@
       "publishDate": "2026-06-28",
       "image": "/images/after-chimney.webp",
       "competitorInformed": false
-    },
-    {
-      "slug": "tuckpointing-joliet-il",
-      "title": "Tuckpointing in Joliet, IL — Repointing for Will County's Older Brick & Limestone",
-      "primaryKeyword": "tuckpointing Joliet IL",
-      "city": "Joliet, IL",
-      "service": "Tuckpointing & Repointing",
-      "serviceSlug": "tuckpointing",
-      "pageType": "location",
-      "publishDate": "2026-06-28",
-      "image": "/images/after-residential-2.webp",
-      "competitorInformed": true
     },
     {
       "slug": "brick-repair-geneva-il",
@@ -1175,18 +659,6 @@
       "competitorInformed": true
     },
     {
-      "slug": "tuckpointing-clarendon-hills-il",
-      "title": "Tuckpointing in Clarendon Hills, IL — Restoring Failing Mortar Joints on Older Brick & Stone Homes",
-      "primaryKeyword": "tuckpointing Clarendon Hills IL",
-      "city": "Clarendon Hills, IL",
-      "service": "Tuckpointing & Repointing",
-      "serviceSlug": "tuckpointing",
-      "pageType": "location",
-      "publishDate": "2026-06-29",
-      "image": "/images/after-residential.webp",
-      "competitorInformed": false
-    },
-    {
       "slug": "brick-replacement-south-holland-il",
       "title": "Brick Replacement in South Holland, IL — Matched, Lasting Repairs for Spalled and Failing Brick",
       "primaryKeyword": "brick replacement South Holland IL",
@@ -1223,18 +695,6 @@
       "competitorInformed": false
     },
     {
-      "slug": "brick-repair-westchester-il",
-      "title": "Brick Repair in Westchester, IL — Color-Matched Repairs That Last on Mid-Century Homes",
-      "primaryKeyword": "brick repair Westchester IL",
-      "city": "Westchester, IL",
-      "service": "Brick Repair",
-      "serviceSlug": "brick-repair",
-      "pageType": "location",
-      "publishDate": "2026-07-02",
-      "image": "/images/after-brick-repair.webp",
-      "competitorInformed": true
-    },
-    {
       "slug": "chimney-repair-hazel-crest-il",
       "title": "Chimney Repair in Hazel Crest, IL — Rebuilds, Tuckpointing & Crown Repair That Last",
       "primaryKeyword": "chimney repair Hazel Crest IL",
@@ -1244,30 +704,6 @@
       "pageType": "location",
       "publishDate": "2026-07-02",
       "image": "/images/after-chimney-2.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "parapet-wall-repair-wood-dale-il",
-      "title": "Parapet Wall Repair in Wood Dale, IL — Stopping Leaks, Leaning Walls & Falling Brick Above the Roofline",
-      "primaryKeyword": "parapet wall repair Wood Dale IL",
-      "city": "Wood Dale, IL",
-      "service": "Parapet Wall Repair",
-      "serviceSlug": "parapet-wall-repair",
-      "pageType": "location",
-      "publishDate": "2026-07-02",
-      "image": "/images/after-commercial.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "masonry-sealing-wilmington-il",
-      "title": "Masonry Sealing & Waterproofing in Wilmington, IL — Keep River-Town Moisture Out of Your Brick",
-      "primaryKeyword": "masonry sealing Wilmington IL",
-      "city": "Wilmington, IL",
-      "service": "Masonry Sealing / Waterproofing",
-      "serviceSlug": "masonry-sealing",
-      "pageType": "location",
-      "publishDate": "2026-07-02",
-      "image": "/images/after-residential.webp",
       "competitorInformed": false
     },
     {
@@ -1281,18 +717,6 @@
       "publishDate": "2026-07-02",
       "image": "/images/after-residential-2.webp",
       "competitorInformed": false
-    },
-    {
-      "slug": "tuckpointing-hickory-hills-il",
-      "title": "Tuckpointing in Hickory Hills, IL",
-      "primaryKeyword": "tuckpointing Hickory Hills IL",
-      "city": "Hickory Hills, IL",
-      "service": "Tuckpointing & Repointing",
-      "serviceSlug": "tuckpointing",
-      "pageType": "location",
-      "publishDate": "2026-07-04",
-      "image": "/images/after-residential.webp",
-      "competitorInformed": true
     },
     {
       "slug": "chimney-repair-country-club-hills-il",
@@ -1328,78 +752,6 @@
       "pageType": "location",
       "publishDate": "2026-07-04",
       "image": "/images/after-residential-2.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "lintel-repair-batavia-il",
-      "title": "Lintel Repair in Batavia, IL — Steel Lintel Replacement & Rust Jacking Fixes",
-      "primaryKeyword": "lintel repair Batavia IL",
-      "city": "Batavia, IL",
-      "service": "Lintel Repair",
-      "serviceSlug": "lintel-repair",
-      "pageType": "location",
-      "publishDate": "2026-07-04",
-      "image": "/images/after-commercial.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "why-choose-emerald-masonry",
-      "title": "Why Choose Emerald Masonry LLC? A Chicagoland Homeowner's Guide",
-      "primaryKeyword": "why choose Emerald Masonry",
-      "city": "Chicagoland, IL",
-      "service": "Masonry Restoration",
-      "serviceSlug": "masonry-restoration",
-      "pageType": "decision",
-      "publishDate": "2026-07-04",
-      "image": "/images/after-residential.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "professional-mason-vs-handyman-masonry",
-      "title": "Professional Mason vs Handyman for Masonry Repair: Which Should You Hire?",
-      "primaryKeyword": "professional mason vs handyman masonry repair",
-      "city": "Chicagoland, IL",
-      "service": "Masonry Restoration",
-      "serviceSlug": "masonry-restoration",
-      "pageType": "comparison",
-      "publishDate": "2026-07-04",
-      "image": "/images/after-brick-repair.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "masonry-repair-vs-full-restoration",
-      "title": "Masonry Repair vs. Full Restoration: Which Does Your Building Need?",
-      "primaryKeyword": "masonry repair vs full restoration",
-      "city": "Chicagoland, IL",
-      "service": "Masonry Restoration",
-      "serviceSlug": "masonry-restoration",
-      "pageType": "comparison",
-      "publishDate": "2026-07-04",
-      "image": "/images/after-commercial.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "what-professional-masonry-estimate-should-include",
-      "title": "What a Professional Masonry Estimate Should Include",
-      "primaryKeyword": "what a professional masonry estimate should include",
-      "city": "Chicagoland, IL",
-      "service": "Masonry Restoration",
-      "serviceSlug": "masonry-restoration",
-      "pageType": "decision",
-      "publishDate": "2026-07-04",
-      "image": "/images/after-residential-2.webp",
-      "competitorInformed": false
-    },
-    {
-      "slug": "do-you-need-waterproofing-after-tuckpointing",
-      "title": "Do You Need Waterproofing After Tuckpointing? A Straight Answer",
-      "primaryKeyword": "do you need waterproofing after tuckpointing",
-      "city": "Chicagoland, IL",
-      "service": "Masonry Sealing / Waterproofing",
-      "serviceSlug": "masonry-sealing",
-      "pageType": "decision",
-      "publishDate": "2026-07-04",
-      "image": "/images/after-chimney-2.webp",
       "competitorInformed": false
     },
     {
@@ -3808,34 +3160,6 @@
   ],
   "blogPosts": [
     {
-      "slug": "ulta-beauty-block-repair-merrillville",
-      "title": "Commercial CMU Block Repair at a Retail Property — Merrillville, IN",
-      "service": "Commercial Block Repair",
-      "location": "Merrillville, IN",
-      "publishDate": "2026-03-31"
-    },
-    {
-      "slug": "church-tuckpointing-chicago-example",
-      "title": "Full Tuckpointing Restoration: Historic Church Façade — Chicagoland",
-      "service": "Commercial Tuckpointing",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-03-31"
-    },
-    {
-      "slug": "freeze-thaw-masonry-damage-chicago",
-      "title": "How Chicago's Freeze-Thaw Cycle Destroys Masonry — And What To Do About It",
-      "service": "Masonry Restoration",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-02"
-    },
-    {
-      "slug": "signs-commercial-building-needs-tuckpointing",
-      "title": "7 Signs Your Commercial Building Needs Tuckpointing — A Property Manager's Guide",
-      "service": "Tuckpointing & Repointing",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-02"
-    },
-    {
       "slug": "mortar-joint-failure-property-managers",
       "title": "Mortar Joint Failure: What Every Property Manager Needs to Know",
       "service": "Tuckpointing & Repointing",
@@ -3846,20 +3170,6 @@
       "slug": "how-to-evaluate-masonry-contractor-bid",
       "title": "How to Evaluate a Masonry Contractor Bid — What Property Managers Should Look For",
       "service": "Tuckpointing & Repointing",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-02"
-    },
-    {
-      "slug": "parapet-wall-failure-signs-commercial-buildings",
-      "title": "Parapet Wall Failure: Signs Every Commercial Property Manager Should Know",
-      "service": "Parapet Wall Repair",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-02"
-    },
-    {
-      "slug": "waterproofing-after-tuckpointing",
-      "title": "Waterproofing After Tuckpointing: Sequence, Products, and What Actually Works",
-      "service": "Efflorescence & Waterproofing",
       "location": "Chicagoland, IL",
       "publishDate": "2026-04-02"
     },
@@ -3878,48 +3188,6 @@
       "publishDate": "2026-04-09"
     },
     {
-      "slug": "scaffolding-vs-lifts-commercial-masonry",
-      "title": "Scaffolding vs. Aerial Lifts for Commercial Masonry Work — What's the Difference and Why It Affects Your Project",
-      "service": "Commercial & Industrial Masonry",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-09"
-    },
-    {
-      "slug": "when-tuckpointing-is-not-enough",
-      "title": "When Tuckpointing Is Not Enough — What Full Masonry Restoration Actually Involves",
-      "service": "Masonry Restoration",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-12"
-    },
-    {
-      "slug": "hoa-masonry-maintenance-budgets",
-      "title": "What HOA Boards Get Wrong About Masonry Maintenance Budgets",
-      "service": "Tuckpointing & Repointing",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-12"
-    },
-    {
-      "slug": "post-storm-masonry-inspection-checklist",
-      "title": "Post-Storm Masonry Inspection Checklist for Commercial Property Managers",
-      "service": "Masonry Restoration",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-12"
-    },
-    {
-      "slug": "masonry-insurance-claims-illinois",
-      "title": "How Insurance Claims for Masonry Damage Work in Illinois — A Property Owner's Guide",
-      "service": "Masonry Restoration",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-12"
-    },
-    {
-      "slug": "lintel-replacement-commercial-buildings",
-      "title": "Lintel Replacement: What Commercial Building Owners Need to Know",
-      "service": "Brick Repair & Replacement",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-12"
-    },
-    {
       "slug": "brick-matching-replacement-material",
       "title": "Brick Matching: How Contractors Source Replacement Material and Why It Matters",
       "service": "Brick Repair & Replacement",
@@ -3934,109 +3202,11 @@
       "publishDate": "2026-04-13"
     },
     {
-      "slug": "tuckpointing-church-institutional-masonry",
-      "title": "Tuckpointing a Church: What Makes Institutional Masonry Different",
-      "service": "Tuckpointing & Repointing",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-13"
-    },
-    {
-      "slug": "cmu-vs-brick-repair-differences",
-      "title": "CMU vs. Brick: Repair Differences Property Managers Should Understand",
-      "service": "Commercial & Industrial Masonry",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-13"
-    },
-    {
-      "slug": "how-to-read-masonry-assessment-report",
-      "title": "How to Read a Masonry Assessment Report — What Property Owners and Managers Actually Need to Know",
-      "service": "Masonry Restoration",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-24"
-    },
-    {
-      "slug": "historic-masonry-preservation-what-makes-it-different",
-      "title": "Historic Masonry Preservation — What Makes It Different from Standard Repair",
-      "service": "Historic Masonry Restoration",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-24"
-    },
-    {
-      "slug": "why-commercial-masonry-bids-vary",
-      "title": "Why Commercial Masonry Bids Vary So Much — What's Actually Different Between Them",
-      "service": "Commercial & Industrial Masonry",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-24"
-    },
-    {
-      "slug": "what-a-masonry-warranty-should-cover",
-      "title": "What a Masonry Warranty Should Cover — And What Most of Them Don't",
-      "service": "Tuckpointing & Repointing",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-25"
-    },
-    {
       "slug": "cold-weather-masonry-repair-illinois",
       "title": "Cold-Weather Masonry Work in Illinois — What Can Be Done and What Should Wait",
       "service": "Masonry Restoration",
       "location": "Chicagoland, IL",
       "publishDate": "2026-04-25"
-    },
-    {
-      "slug": "tuckpointing-frequency-guide-illinois",
-      "title": "How Often Does Brick Need Tuckpointing in Illinois? A Property Manager's Frequency Guide",
-      "service": "Tuckpointing & Repointing",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-25"
-    },
-    {
-      "slug": "why-brick-walls-bow-and-bulge",
-      "title": "Why Brick Walls Bow and Bulge — Causes, Risk Assessment, and Repair Options",
-      "service": "Masonry Restoration",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-26"
-    },
-    {
-      "slug": "masonry-maintenance-multi-family-buildings",
-      "title": "Masonry Maintenance for Multi-Family Buildings — What Two-Flats, Six-Flats, and Condo Associations Need to Know",
-      "service": "Tuckpointing & Repointing",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-26"
-    },
-    {
-      "slug": "tuckpointing-vs-caulking-masonry",
-      "title": "Tuckpointing vs. Caulking in Masonry — Why the Distinction Matters More Than You'd Think",
-      "service": "Tuckpointing & Repointing",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-04-26"
-    },
-    {
-      "slug": "why-north-facing-brick-deteriorate-faster",
-      "title": "Why North-Facing Brick Walls Deteriorate Faster — And What to Do About It",
-      "service": "Masonry Restoration",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-05-11"
-    },
-    {
-      "slug": "post-wwii-brick-bungalows-masonry-problems",
-      "title": "Masonry Problems in Post-WWII Brick Bungalows — What to Expect and What It Costs to Fix",
-      "service": "Brick Repair & Replacement",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-05-11"
-    },
-    {
-      "slug": "what-repointing-actually-means",
-      "title": "What 'Repointing' Actually Means — And How to Tell If It Was Done Right",
-      "service": "Tuckpointing & Repointing",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-05-11"
-    },
-    {
-      "slug": "seasonal-masonry-maintenance-calendar-illinois",
-      "title": "A Seasonal Masonry Maintenance Calendar for Illinois Property Managers",
-      "service": "Masonry Restoration",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-05-20"
     },
     {
       "slug": "why-efflorescence-keeps-coming-back",
@@ -4067,13 +3237,6 @@
       "publishDate": "2026-06-03"
     },
     {
-      "slug": "mortar-color-matching-tuckpointing",
-      "title": "Mortar Color Matching in Tuckpointing — Why Your Repair Looks Wrong, and How It's Supposed to Be Done",
-      "service": "Tuckpointing & Repointing",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-03"
-    },
-    {
       "slug": "why-sandblasting-damages-brick",
       "title": "Why Sandblasting and Power-Washing Ruin Brick — And How Masonry Should Actually Be Cleaned",
       "service": "Historic Masonry Restoration",
@@ -4081,37 +3244,9 @@
       "publishDate": "2026-06-06"
     },
     {
-      "slug": "brick-veneer-ties-shelf-angles-hidden-steel",
-      "title": "Brick Veneer Ties and Shelf Angles — The Hidden Steel That Holds Your Wall Up",
-      "service": "Masonry Restoration",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-06"
-    },
-    {
-      "slug": "hairline-vs-structural-cracks-brick",
-      "title": "Hairline Cracks vs. Structural Cracks in Brick — A Property Manager's Guide to What's Urgent",
-      "service": "Brick Repair & Replacement",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-06"
-    },
-    {
-      "slug": "coping-roofline-masonry-leaks",
-      "title": "Why So Many Brick Buildings Leak From the Top Down — Coping, Caps, and Roofline Masonry",
-      "service": "Parapet Wall Repair",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-17"
-    },
-    {
       "slug": "spot-repointing-vs-full-tuckpointing",
       "title": "Spot Repointing vs. Full Tuckpointing — When Patching Saves Money and When It Wastes It",
       "service": "Tuckpointing & Repointing",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-17"
-    },
-    {
-      "slug": "efflorescence-spalling-staining-brick-diagnosis",
-      "title": "Efflorescence, Spalling, or Staining? A Property Manager's Guide to Reading Your Brick",
-      "service": "Brick Repair & Replacement",
       "location": "Chicagoland, IL",
       "publishDate": "2026-06-17"
     },
@@ -4123,74 +3258,11 @@
       "publishDate": "2026-06-18"
     },
     {
-      "slug": "signs-of-chimney-damage-chicago",
-      "title": "Signs of Chimney Damage Every Chicago Homeowner Should Know",
-      "service": "Chimney Repair",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-18"
-    },
-    {
-      "slug": "choosing-masonry-contractor-older-brick-home",
-      "title": "How to Choose a Masonry Contractor for an Older Brick Home Near Chicago",
-      "service": "Historic Masonry Restoration",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-18"
-    },
-    {
       "slug": "road-salt-deicer-brick-damage-illinois",
       "title": "How Road Salt and De-Icers Destroy Brick Steps, Stoops, and Foundations in Illinois",
       "service": "Brick Repair & Replacement",
       "location": "Chicagoland, IL",
       "publishDate": "2026-06-18"
-    },
-    {
-      "slug": "masonry-repair-permits-chicago-suburbs",
-      "title": "Do You Need a Permit for Masonry Repair in Chicago and the Suburbs?",
-      "service": "Masonry Restoration",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-18"
-    },
-    {
-      "slug": "what-to-expect-residential-masonry-repair-project",
-      "title": "What to Expect During a Residential Masonry Repair Project — From Estimate to Final Cleanup",
-      "service": "Residential Masonry Restoration",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-18"
-    },
-    {
-      "slug": "brick-foundation-vs-block-foundation-masonry-repair",
-      "title": "Brick Foundation vs. Block Foundation: How Masonry Repair Differs for Chicago Homes",
-      "service": "Foundation Masonry Repair",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-20"
-    },
-    {
-      "slug": "why-limestone-sills-and-lintels-fail-restoration",
-      "title": "Why Limestone Sills and Lintels Fail — and How Stone Trim Is Restored",
-      "service": "Limestone & Sill Repair",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-20"
-    },
-    {
-      "slug": "trees-roots-masonry-foundation-chimney-damage",
-      "title": "How Trees and Their Roots Damage Masonry Foundations, Chimneys, and Walls",
-      "service": "Foundation Masonry Repair",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-21"
-    },
-    {
-      "slug": "brick-steps-stoops-repair-vs-rebuild",
-      "title": "Brick Steps and Stoops: When to Repair and When to Rebuild",
-      "service": "Brick Repair & Replacement",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-21"
-    },
-    {
-      "slug": "glass-block-window-masonry-leaks-repair",
-      "title": "Glass Block Windows and Masonry: Why They Leak and How They're Repaired",
-      "service": "Masonry Restoration",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-21"
     },
     {
       "slug": "why-brick-chimneys-lean-pull-away-from-house",
@@ -4207,34 +3279,6 @@
       "publishDate": "2026-06-22"
     },
     {
-      "slug": "breathable-vs-film-forming-brick-sealers",
-      "title": "Breathable vs. Film-Forming Brick Sealers: Which One Your Masonry Actually Needs",
-      "service": "Masonry Sealing / Waterproofing",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-22"
-    },
-    {
-      "slug": "mortar-joint-profiles-concave-v-weathered",
-      "title": "Mortar Joint Profiles Explained — Concave, V, Weathered, and Why the Shape of Your Joints Matters",
-      "service": "Tuckpointing & Repointing",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-23"
-    },
-    {
-      "slug": "spring-rain-saturated-soil-masonry-foundation-cracks",
-      "title": "How Spring Rain and Saturated Soil Crack Masonry Foundations in Chicagoland",
-      "service": "Foundation Masonry Repair",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-23"
-    },
-    {
-      "slug": "masonry-expansion-joints-why-brick-buildings-need-them",
-      "title": "Masonry Expansion Joints — Why Brick Buildings Crack Without Room to Move",
-      "service": "Caulking & Joint Sealant",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-23"
-    },
-    {
       "slug": "lintel-rust-stains-orange-streaks-brick",
       "title": "Orange Rust Stains Below Your Windows? What Failing Lintels Mean",
       "service": "Lintel Repair",
@@ -4247,45 +3291,6 @@
       "service": "Chimney Repair",
       "location": "Chicagoland, IL",
       "publishDate": "2026-06-28"
-    },
-    {
-      "slug": "brick-retaining-garden-wall-failure-signs",
-      "title": "Is Your Brick Retaining or Garden Wall Failing? 7 Warning Signs",
-      "service": "Brick Repair",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-28"
-    },
-    {
-      "slug": "painted-brick-traps-moisture-masonry-repair-chicagoland-il",
-      "title": "Painted Brick: Why Paint Traps Moisture — and How Masonry Repair Differs on Painted Walls",
-      "service": "Tuckpointing & Repointing",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-29",
-      "intent": "informational"
-    },
-    {
-      "slug": "stone-greystone-foundation-repair-chicago-il",
-      "title": "Stone Foundation Repair: Caring for Chicago's Greystone and Rubble-Stone Foundations",
-      "service": "Foundation Masonry Repair",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-29",
-      "intent": "informational"
-    },
-    {
-      "slug": "how-masonry-condition-affects-home-resale-value-chicagoland-il",
-      "title": "How Brick and Masonry Condition Affects Your Home's Resale Value in Chicagoland",
-      "service": "Tuckpointing & Repointing",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-06-29",
-      "intent": "commercial"
-    },
-    {
-      "slug": "concrete-vs-masonry-difference-who-fixes-what-chicagoland-il",
-      "title": "Concrete vs. Masonry: What's the Difference — and Who Fixes What?",
-      "service": "Brick Repair",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-07-02",
-      "intent": "informational"
     },
     {
       "slug": "brick-fireplace-firebox-crumbling-vs-chimney-repair-chicago-il",
@@ -4302,27 +3307,6 @@
       "location": "Chicagoland, IL",
       "publishDate": "2026-07-02",
       "intent": "commercial"
-    },
-    {
-      "slug": "why-masonry-repairs-fail-contractor-shortcuts",
-      "title": "Why Masonry Repairs Fail: 6 Contractor Shortcuts That Ruin the Job",
-      "service": "Masonry Restoration",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-07-04"
-    },
-    {
-      "slug": "failing-brick-retaining-walls-planters-chicago",
-      "title": "Failing Brick Retaining Walls & Planters in Chicago: Warning Signs, Causes, and How to Fix Them",
-      "service": "Brick Repair",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-07-04"
-    },
-    {
-      "slug": "garage-shed-detached-masonry-repair-chicago",
-      "title": "Detached Garage & Shed Masonry Repair in Chicago: Why Your Brick Outbuildings Fail First",
-      "service": "Brick Repair",
-      "location": "Chicagoland, IL",
-      "publishDate": "2026-07-04"
     },
     {
       "slug": "how-to-spot-bad-tuckpointing-job-chicago",
@@ -9045,5 +8029,119 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-07"
+  "lastUpdated": "2026-12-07",
+  "retiredSlugs": [
+    "breathable-vs-film-forming-brick-sealers",
+    "brick-foundation-vs-block-foundation-masonry-repair",
+    "brick-repair-hanover-park-il",
+    "brick-repair-lemont-il",
+    "brick-repair-westchester-il",
+    "brick-retaining-garden-wall-failure-signs",
+    "brick-steps-stoops-repair-vs-rebuild",
+    "brick-veneer-ties-shelf-angles-hidden-steel",
+    "caulking-carol-stream-il",
+    "chimney-rebuild-vs-chimney-repair",
+    "chimney-repair-crestwood-il",
+    "chimney-repair-villa-park-il",
+    "chimney-repair-west-chicago-il",
+    "chimney-repair-wheaton-il",
+    "choosing-masonry-contractor-older-brick-home",
+    "church-tuckpointing-chicago-example",
+    "cmu-vs-brick-repair-differences",
+    "commercial-masonry-alsip-il",
+    "commercial-masonry-channahon-il",
+    "commercial-masonry-harvey-il",
+    "commercial-masonry-lockport-il",
+    "commercial-masonry-restoration-plainfield-il",
+    "commercial-masonry-tinley-park-il",
+    "concrete-vs-masonry-difference-who-fixes-what-chicagoland-il",
+    "coping-roofline-masonry-leaks",
+    "do-you-need-waterproofing-after-tuckpointing",
+    "efflorescence-spalling-staining-brick-diagnosis",
+    "efflorescence-waterproofing-burr-ridge-il",
+    "efflorescence-waterproofing-glendale-heights-il",
+    "efflorescence-waterproofing-lockport-il",
+    "efflorescence-waterproofing-palos-hills-il",
+    "failing-brick-retaining-walls-planters-chicago",
+    "foundation-masonry-repair-minooka-il",
+    "freeze-thaw-masonry-damage-chicago",
+    "garage-shed-detached-masonry-repair-chicago",
+    "glass-block-window-masonry-leaks-repair",
+    "hairline-vs-structural-cracks-brick",
+    "historic-masonry-preservation-what-makes-it-different",
+    "hoa-masonry-maintenance-budgets",
+    "how-masonry-condition-affects-home-resale-value-chicagoland-il",
+    "how-to-read-masonry-assessment-report",
+    "limestone-sill-repair-oak-park-il",
+    "lintel-repair-batavia-il",
+    "lintel-repair-berwyn-il",
+    "lintel-replacement-commercial-buildings",
+    "masonry-expansion-joints-why-brick-buildings-need-them",
+    "masonry-insurance-claims-illinois",
+    "masonry-maintenance-multi-family-buildings",
+    "masonry-repair-permits-chicago-suburbs",
+    "masonry-repair-vs-full-restoration",
+    "masonry-restoration-tinley-park-il",
+    "masonry-restoration-yorkville-il",
+    "masonry-sealing-oak-lawn-il",
+    "masonry-sealing-wilmington-il",
+    "mortar-color-matching-tuckpointing",
+    "mortar-joint-profiles-concave-v-weathered",
+    "painted-brick-traps-moisture-masonry-repair-chicagoland-il",
+    "parapet-wall-failure-signs-commercial-buildings",
+    "parapet-wall-repair-elgin-il",
+    "parapet-wall-repair-naperville-il",
+    "parapet-wall-repair-wood-dale-il",
+    "post-storm-masonry-inspection-checklist",
+    "post-wwii-brick-bungalows-masonry-problems",
+    "power-washing-vs-soft-washing-brick",
+    "professional-mason-vs-handyman-masonry",
+    "scaffolding-vs-lifts-commercial-masonry",
+    "seasonal-masonry-maintenance-calendar-illinois",
+    "signs-commercial-building-needs-tuckpointing",
+    "signs-of-chimney-damage-chicago",
+    "spring-rain-saturated-soil-masonry-foundation-cracks",
+    "stone-greystone-foundation-repair-chicago-il",
+    "trees-roots-masonry-foundation-chimney-damage",
+    "tuckpointing-beverly-chicago-il",
+    "tuckpointing-bridgeview-il",
+    "tuckpointing-brookfield-il",
+    "tuckpointing-church-institutional-masonry",
+    "tuckpointing-cicero-il",
+    "tuckpointing-clarendon-hills-il",
+    "tuckpointing-contractor-frankfort-il",
+    "tuckpointing-elgin-il",
+    "tuckpointing-elmhurst-il",
+    "tuckpointing-frequency-guide-illinois",
+    "tuckpointing-glen-ellyn-il",
+    "tuckpointing-hickory-hills-il",
+    "tuckpointing-joliet-il",
+    "tuckpointing-justice-il",
+    "tuckpointing-lemont-il",
+    "tuckpointing-manhattan-il",
+    "tuckpointing-mount-greenwood-chicago-il",
+    "tuckpointing-orland-park-il",
+    "tuckpointing-palos-heights-il",
+    "tuckpointing-plainfield-il",
+    "tuckpointing-shorewood-il",
+    "tuckpointing-tinley-park-il",
+    "tuckpointing-vs-brick-replacement",
+    "tuckpointing-vs-caulking-masonry",
+    "tuckpointing-western-springs-il",
+    "tuckpointing-willowbrook-il",
+    "ulta-beauty-block-repair-merrillville",
+    "waterproofing-after-tuckpointing",
+    "what-a-masonry-warranty-should-cover",
+    "what-professional-masonry-estimate-should-include",
+    "what-repointing-actually-means",
+    "what-to-expect-residential-masonry-repair-project",
+    "when-masonry-repair-becomes-urgent",
+    "when-tuckpointing-is-not-enough",
+    "why-brick-walls-bow-and-bulge",
+    "why-choose-emerald-masonry",
+    "why-commercial-masonry-bids-vary",
+    "why-limestone-sills-and-lintels-fail-restoration",
+    "why-masonry-repairs-fail-contractor-shortcuts",
+    "why-north-facing-brick-deteriorate-faster"
+  ]
 }

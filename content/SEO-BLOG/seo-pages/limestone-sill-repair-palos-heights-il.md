@@ -113,7 +113,7 @@ We are based in Palos Heights and work throughout it and the surrounding southwe
 
 Related services: [limestone and sill repair](/services/limestone-sill-repair), [brick repair](/services/brick-repair), [tuckpointing and repointing](/services/tuckpointing), [residential masonry restoration](/services/residential-masonry-restoration), and [masonry sealing](/services/masonry-sealing).
 
-For the wider material picture, see [why limestone sills and lintels fail](/blog/why-limestone-sills-and-lintels-fail-restoration) and [terra cotta and cast stone façade repair](/blog/terra-cotta-cast-stone-facade-repair-chicago).
+For the wider material picture, see [why limestone sills and lintels fail](/services/limestone-sill-repair) and [terra cotta and cast stone façade repair](/blog/terra-cotta-cast-stone-facade-repair-chicago).
 
 ## Fix the sill, and the wall below stops losing ground
 

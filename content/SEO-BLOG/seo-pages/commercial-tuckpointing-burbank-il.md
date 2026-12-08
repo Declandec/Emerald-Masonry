@@ -59,7 +59,7 @@ That changes what a useful masonry scope looks like. It is not a twenty-page con
 
 **Tuckpointing** — properly, repointing — is the removal of deteriorated mortar from the joints and the placement of new mortar in its place. The joint is the sacrificial, replaceable part of a masonry wall; the brick is not. When the joints go and are left, water gets past them, and the damage moves from something replaceable into something that is not.
 
-It is not a surface treatment. Done correctly the old mortar is ground or raked out to a real depth — typically two to two and a half times the joint width — the joint is cleaned, new mortar is packed in lifts, and the joint is tooled to match the existing profile. [What repointing actually means](/blog/what-repointing-actually-means) covers the method; [how to spot a bad tuckpointing job](/blog/how-to-spot-bad-tuckpointing-job-chicago) covers what it looks like when somebody skipped the grinding and smeared a skim coat over the face.
+It is not a surface treatment. Done correctly the old mortar is ground or raked out to a real depth — typically two to two and a half times the joint width — the joint is cleaned, new mortar is packed in lifts, and the joint is tooled to match the existing profile. [What repointing actually means](/blog/spot-repointing-vs-full-tuckpointing) covers the method; [how to spot a bad tuckpointing job](/blog/how-to-spot-bad-tuckpointing-job-chicago) covers what it looks like when somebody skipped the grinding and smeared a skim coat over the face.
 
 ## Your building is probably two different walls
 
@@ -92,7 +92,7 @@ Every owner asks this, and most contractors answer it in whichever direction is 
 - **Rust staining below a lintel** over a storefront or window — that is steel, not mortar
 - **Step cracks** through the joints — a movement or settlement question first
 
-[Signs a commercial building needs tuckpointing](/blog/signs-commercial-building-needs-tuckpointing) covers what each one actually indicates.
+[Signs a commercial building needs tuckpointing](/blog/mortar-joint-failure-property-managers) covers what each one actually indicates.
 
 ## What waiting costs
 
@@ -112,11 +112,11 @@ On a Burbank building that means:
 6. **Plan the tenants in** — written notice, protected entries, staged by elevation
 7. **Provide the paperwork** — COI, W-9, lien waivers on request
 
-[Masonry maintenance on multi-family buildings](/blog/masonry-maintenance-multi-family-buildings) and [rental property masonry — what to fix first](/blog/rental-property-masonry-what-to-fix-first) are written for exactly this owner.
+[Masonry maintenance on multi-family buildings](/blog/courtyard-apartment-building-masonry-repair-chicago-il) and [rental property masonry — what to fix first](/blog/rental-property-masonry-what-to-fix-first) are written for exactly this owner.
 
 ## Burbank and the nearby suburbs
 
-We work the same stock across the southwest side: [tuckpointing in Burbank](/locations/tuckpointing-burbank-il), [brick repair in Burbank](/locations/brick-repair-burbank-il), [residential masonry restoration in Burbank](/locations/residential-masonry-restoration-burbank-il), [commercial tuckpointing in Oak Lawn](/locations/commercial-tuckpointing-oak-lawn-il), [tuckpointing in Bridgeview](/locations/tuckpointing-bridgeview-il) and [CMU block repair in Bridgeview](/locations/cmu-block-repair-bridgeview-il). Related services: [tuckpointing and repointing](/services/tuckpointing), [brick repair](/services/brick-repair), [lintel repair](/services/lintel-repair), [masonry sealing](/services/masonry-sealing) and [commercial masonry restoration](/services/commercial-masonry-restoration). For owners and managers, our [commercial masonry](/commercial) and [property managers](/property-managers) pages set out how we scope and document work.
+We work the same stock across the southwest side: [tuckpointing in Burbank](/locations/tuckpointing-burbank-il), [brick repair in Burbank](/locations/brick-repair-burbank-il), [residential masonry restoration in Burbank](/locations/residential-masonry-restoration-burbank-il), [commercial tuckpointing in Oak Lawn](/locations/commercial-tuckpointing-oak-lawn-il), [tuckpointing in Bridgeview](/locations/commercial-tuckpointing-bridgeview-il) and [CMU block repair in Bridgeview](/locations/cmu-block-repair-bridgeview-il). Related services: [tuckpointing and repointing](/services/tuckpointing), [brick repair](/services/brick-repair), [lintel repair](/services/lintel-repair), [masonry sealing](/services/masonry-sealing) and [commercial masonry restoration](/services/commercial-masonry-restoration). For owners and managers, our [commercial masonry](/commercial) and [property managers](/property-managers) pages set out how we scope and document work.
 
 ## A straight answer, free
 

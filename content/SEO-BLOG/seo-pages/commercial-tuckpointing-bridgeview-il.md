@@ -83,7 +83,7 @@ That last line is what keeps a commercial tuckpointing job honest. A [unit-price
 - Daylight or drafts at the top of block walls in unheated areas.
 - Cracked mortar stepping up from the corners of dock and overhead-door openings.
 
-Our guide to [signs a commercial building needs tuckpointing](/blog/signs-commercial-building-needs-tuckpointing) covers these with photos.
+Our guide to [signs a commercial building needs tuckpointing](/blog/mortar-joint-failure-property-managers) covers these with photos.
 
 ## The Risk of Waiting
 
@@ -119,7 +119,7 @@ We do not quote exact prices without seeing the wall. We do give you a scope det
 
 **Property managers** get a phased, documented scope they can take to an owner — see our [property managers](/property-managers) page. **General contractors** get a masonry sub who shows up with a COI, keeps the schedule and closes out cleanly — see [general contractors](/general-contractors). **Owners** get a priority list instead of a single big number. Our [commercial masonry](/commercial) page covers the wider scope.
 
-Nearby, we tuckpoint and repair commercial masonry in [Burbank](/locations/commercial-tuckpointing-burbank-il) and Oak Lawn, and on Bridgeview's industrial walls we also handle [CMU block repair](/locations/cmu-block-repair-bridgeview-il) and [lintel repair](/locations/lintel-repair-bridgeview-il). For homes in the village, see [tuckpointing in Bridgeview](/locations/tuckpointing-bridgeview-il). The service itself is detailed on our [tuckpointing](/services/tuckpointing) page.
+Nearby, we tuckpoint and repair commercial masonry in [Burbank](/locations/commercial-tuckpointing-burbank-il) and Oak Lawn, and on Bridgeview's industrial walls we also handle [CMU block repair](/locations/cmu-block-repair-bridgeview-il) and [lintel repair](/locations/lintel-repair-bridgeview-il). For homes in the village, see tuckpointing in Bridgeview. The service itself is detailed on our [tuckpointing](/services/tuckpointing) page.
 
 ## Why Bridgeview Commercial Clients Call Emerald
 

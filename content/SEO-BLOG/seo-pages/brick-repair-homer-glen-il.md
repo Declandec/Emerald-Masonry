@@ -103,7 +103,7 @@ We itemize the work after seeing it, so you can separate what needs doing now fr
 
 Brick mailbox posts, planter walls and seat walls get hit by plows and soaked from the top. We rebuild damaged sections, reset caps with a proper slope and match the brick to the house.
 
-When the brick is sound but the mortar is wearing, [tuckpointing](/services/tuckpointing) is the better fix. We also do this in nearby [Oak Forest](/locations/tuckpointing-oak-forest-il). For a deeper look at white stains and flaking, read our guide to [diagnosing efflorescence, spalling and staining](/blog/efflorescence-spalling-staining-brick-diagnosis). When bricks are past saving, see [brick replacement](/services/brick-replacement).
+When the brick is sound but the mortar is wearing, [tuckpointing](/services/tuckpointing) is the better fix. We also do this in nearby [Oak Forest](/locations/tuckpointing-oak-forest-il). For a deeper look at white stains and flaking, read our guide to [diagnosing efflorescence, spalling and staining](/blog/why-efflorescence-keeps-coming-back). When bricks are past saving, see [brick replacement](/services/brick-replacement).
 
 ## Why Homer Glen Homeowners Call Emerald Masonry
 
