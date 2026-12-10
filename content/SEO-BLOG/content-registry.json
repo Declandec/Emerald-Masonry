@@ -3156,6 +3156,30 @@
       "publishDate": "2026-12-07",
       "image": "/images/after-residential.jpg",
       "competitorInformed": false
+    },
+    {
+      "slug": "brick-replacement-evergreen-park-il",
+      "title": "Brick Replacement in Evergreen Park, IL — Face Brick Fronts, Common Brick Sides",
+      "primaryKeyword": "brick replacement Evergreen Park IL",
+      "city": "Evergreen Park, IL",
+      "service": "Brick Replacement",
+      "serviceSlug": "brick-replacement",
+      "pageType": "location",
+      "publishDate": "2026-12-10",
+      "image": "/images/after-brick-repair.jpg",
+      "competitorInformed": true
+    },
+    {
+      "slug": "foundation-masonry-repair-hickory-hills-il",
+      "title": "Foundation Masonry Repair in Hickory Hills, IL — Block Walls, Cracks and the Brick Above Them",
+      "primaryKeyword": "foundation masonry repair Hickory Hills IL",
+      "city": "Hickory Hills, IL",
+      "service": "Foundation Masonry Repair",
+      "serviceSlug": "foundation-masonry-repair",
+      "pageType": "location",
+      "publishDate": "2026-12-10",
+      "image": "/images/after-residential-3.jpg",
+      "competitorInformed": false
     }
   ],
   "blogPosts": [
@@ -4417,6 +4441,16 @@
       "publishDate": "2026-12-07",
       "image": "/images/after-residential-2.jpg",
       "intent": "informational"
+    },
+    {
+      "slug": "detached-brick-garage-masonry-repair-chicago",
+      "title": "Detached Brick Garage Repair: Cracks, Sagging Door Headers, Crumbling Bases and When to Rebuild",
+      "primaryKeyword": "detached brick garage repair",
+      "service": "Brick Repair",
+      "serviceSlug": "brick-repair",
+      "publishDate": "2026-12-10",
+      "image": "/images/after-residential-3.jpg",
+      "intent": "informational"
     }
   ],
   "coveredCities": [
@@ -4559,10 +4593,6 @@
   ],
   "competitorIntentsUsed": [
     {
-      "intent": "commercial tuckpointing Oak Lawn IL / apartment and multi-unit repointing — the local field is residential-configured: two Oak Lawn tuckpointing firms plus regional Chicago restoration companies. The strongest local page is genuinely educational (what tuckpointing is, freeze-thaw mechanism, cold-weather temperature limits and 72-hour cure) and even carries informal FAQs, but commercial content is a single passing phrase about 'much larger commercial projects'. Across the field there is no written-scope deliverable, no cost drivers, no phasing or tenant-occupancy planning, no overhead protection or staging discussion, no COI/W-9/lien-waiver documentation, no board or property-manager approval workflow, no quantity or cut-out-depth specification, and no bid-comparability framing — which is the entire buying process for the association and multi-tenant work Emerald targets",
-      "date": "2026-08-27"
-    },
-    {
       "intent": "parapet wall repair Tinley Park IL / commercial roof-edge masonry — the ranking set is Chicago restoration firms and regional tuckpointing companies with parapet service pages. The better ones do define a parapet, list the four sub-scopes (repointing, waterproofing, coping replacement, rebuilding), give warning signs, and one states a repair-vs-rebuild criterion ('minor cracking without brick movement' vs 'severe cracking, bulging, shifted brick'). Universally absent: FAQs and FAQPage schema, cost drivers, project timelines, phasing or tenant-occupancy planning, overhead protection over sidewalks, staging/roof-access discussion, COI/lien-waiver and written-scope documentation, through-wall flashing specifics — and, most usefully, any treatment of the masonry/roofing trade boundary (counterflashing, base flashing, membrane termination), which is where a large share of parapet leaks actually originate and which no competitor page assigns responsibility for",
       "date": "2026-08-29"
     },
@@ -4677,6 +4707,10 @@
     {
       "intent": "brick repair Palos Hills IL (residential, Cook) — SERP is Thumbtack/Angi/HomeGuide directories, MapQest/Blue Book listings, a preservation resource directory and cost averages borrowed from other towns; nothing explains Palos Hills house types. Beat with a raised-ranch/split-level failure-location table (garage-door lintel, downhill-corner settlement, under-sill, brick ledge, chimney, steps), cause-first repair process, brick matching incl. harvesting, hillside-lot context, 6 FAQs. Emerald anchors: established 2024, career masons, (708) 288-1696.",
       "date": "2026-12-07"
+    },
+    {
+      "intent": "brick replacement Evergreen Park IL (residential, Cook) — SERP is Angi/BBB/YellowPages/Best Pros directories and HomeAdvisor brick-siding tloc pages for other towns; nobody explains that Evergreen Park bungalows/Georgians use hard face brick in front and soft Chicago common brick on the sides/back, which fail and are matched differently. Beat with a face-vs-common brick table (failure, location, sourcing, mortar), salvaged common brick sourcing, gangway access/cost factor, scattered vs section rebuild FAQ, 1920s-50s housing context, 6 FAQs. Emerald anchors: established 2024, career masons, (708) 288-1696.",
+      "date": "2026-12-10"
     }
   ],
   "coveredKeywords": [
@@ -7781,7 +7815,21 @@
     "where brick meets siding",
     "brick wainscot flashing",
     "brick return corner leak",
-    "water behind brick veneer"
+    "water behind brick veneer",
+    "brick replacement Evergreen Park IL",
+    "Chicago common brick replacement",
+    "salvaged Chicago common brick",
+    "gangway wall brick repair",
+    "foundation masonry repair Hickory Hills IL",
+    "cracked block foundation Hickory Hills",
+    "horizontal crack basement wall",
+    "foundation parging repair",
+    "detached brick garage repair",
+    "garage door lintel replacement",
+    "sagging brick over garage door",
+    "garage parapet repair flat roof",
+    "repair vs rebuild brick garage",
+    "alley garage masonry repair"
   ],
   "visibilityRuns": [
     {
@@ -8029,7 +8077,7 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-10",
   "retiredSlugs": [
     "breathable-vs-film-forming-brick-sealers",
     "brick-foundation-vs-block-foundation-masonry-repair",
@@ -8143,5 +8191,13 @@
     "why-limestone-sills-and-lintels-fail-restoration",
     "why-masonry-repairs-fail-contractor-shortcuts",
     "why-north-facing-brick-deteriorate-faster"
+  ],
+  "upgradedPages": [
+    {
+      "slug": "/locations/chimney-repair-palos-heights-il",
+      "date": "2026-12-10",
+      "source": "prune-plan watch (no GSC data)",
+      "changes": "sharper aiSummary + metaDescription, crown/flashing/cap section linking sub-service hubs, 4 new FAQs, grammar + established-2024 boilerplate"
+    }
   ]
 }

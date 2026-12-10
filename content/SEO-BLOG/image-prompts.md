@@ -3534,3 +3534,24 @@ Photorealistic photograph composed to contain both methods at once: a small surv
 
 **Prompt:**
 > Documentary close-up of the front corner of a suburban brick-front house where the brick veneer returns about two feet and meets vinyl siding at a white corner trim board, a strip of new black through-wall flashing with a metal drip edge at the base of the brick, small weep vents in the bottom course, mulch pulled back below the weeps, clean sealant at the trim, overcast daylight, photorealistic, no people, no text, no logos, no CGI.
+
+## Brick Replacement in Evergreen Park, IL — 2026-12-10
+**Intended path:** `public/images/locations/brick-replacement-evergreen-park-il.jpg`
+**Alt text:** Mason replacing spalled Chicago common brick on the gangway side wall of a brick bungalow in Evergreen Park, Illinois
+
+**Prompt:**
+> Documentary photo of a mason in safety glasses and gloves setting salvaged salmon-and-buff Chicago common brick into a side wall of a 1920s brick bungalow, a narrow concrete gangway, a patch of cut-out spalled bricks on a tarp, the red face-brick front corner of the house visible at the edge of frame, mortar board and trowel, overcast daylight, photorealistic, no text, no logos, no CGI.
+
+## Foundation Masonry Repair in Hickory Hills, IL — 2026-12-10
+**Intended path:** `public/images/locations/foundation-masonry-repair-hickory-hills-il.jpg`
+**Alt text:** Repaired concrete block foundation with fresh parging below the brick of a raised ranch in Hickory Hills, Illinois
+
+**Prompt:**
+> Documentary photo of the foundation of a 1960s brick raised ranch in the southwest Chicago suburbs, freshly re-parged concrete block between the soil line and the bottom brick course, a rebuilt basement window opening with a new masonry sill and a clean gravel window well, a downspout extension leading away from the wall, late-autumn overcast light, photorealistic, no people, no text, no logos, no CGI.
+
+## Detached Brick Garage Repair (blog) — 2026-12-10
+**Intended path:** `public/images/blog/detached-brick-garage-masonry-repair-chicago.jpg`
+**Alt text:** Rebuilt brick header over the overhead door of a detached alley garage behind a Chicago bungalow
+
+**Prompt:**
+> Documentary photo of an old detached Chicago common-brick garage facing a paved alley, a freshly rebuilt brick header above a wide overhead door with a new dark steel lintel edge and clean mortar joints, replaced bottom courses along the alley, temporary wood shoring posts leaning against the wall, overcast winter daylight with a light dusting of snow, photorealistic, no people, no text, no logos, no CGI.

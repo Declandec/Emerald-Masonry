@@ -18,9 +18,9 @@ service: "Chimney Repair"
 serviceSlug: "chimney-repair"
 pageType: "location"
 metaTitle: "Chimney Repair Palos Heights IL | Emerald Masonry"
-metaDescription: "Chimney repair in Palos Heights, IL by Emerald Masonry LLC — your local family-owned masonry contractor. Crowns, caps, flashing, rebuilds. Call (708) 288-1696."
-excerpt: "Emerald Masonry LLC is the family-owned masonry contractor based right here in Palos Heights, IL, repairing and rebuilding brick chimneys — crowns, caps, flashing, spalling stacks, and leaning chimneys. Licensed, bonded, and insured led by career masons with decades of hands-on Chicagoland experience. Free on-site estimates."
-aiSummary: "Emerald Masonry LLC provides chimney repair in Palos Heights, IL — repairing crowns, caps, flashing, deteriorated mortar joints, spalling brick, and rebuilding chimneys above the roofline. We're the family-owned masonry contractor based right here in Palos Heights, licensed and insured led by career masons with decades of hands-on experience. Free on-site estimates — call (708) 288-1696."
+metaDescription: "Chimney repair in Palos Heights, IL from the masonry contractor based in town: crowns, flashing leaks, caps, tuckpointing and rebuilds. Call (708) 288-1696."
+excerpt: "Emerald Masonry LLC is the family-owned masonry contractor based right here in Palos Heights, IL, repairing and rebuilding brick chimneys — crowns, caps, flashing, spalling stacks, and leaning chimneys. Licensed, bonded, and insured, led by career masons with decades of hands-on Chicagoland experience. Free on-site estimates."
+aiSummary: "Emerald Masonry LLC, based at 7156 W. 127th St. in Palos Heights, IL, provides local chimney repair: cracked crown rebuilds, flashing repair, chimney caps, chimney tuckpointing, spalled brick replacement and rebuilds above the roofline. Family-owned, licensed, bonded and insured, led by career masons. Free on-site chimney inspections and written estimates: (708) 288-1696."
 image: "/images/after-chimney-2.webp"
 imageAlt: "Repaired brick chimney with new crown and flashing on a Palos Heights, IL home after Emerald Masonry chimney repair"
 faqs:
@@ -34,12 +34,20 @@ faqs:
     a: "Watch for crumbling mortar joints, spalling or flaking brick on the stack, a cracked crown, a rusted or missing cap, white efflorescence staining, a leaning chimney, or water stains on the ceiling near the chimney. Any of these means water is getting into the masonry and the chimney should be looked at."
   - q: "Why do chimneys fail before the rest of the house?"
     a: "A chimney is exposed to weather on all four sides and the top, while the rest of your walls are only exposed on one face. That constant soaking, combined with Chicagoland's freeze-thaw cycles, breaks down the crown, mortar joints, and brick at the top of the stack years before the walls below show wear."
+  - q: "Who repairs chimney crowns in Palos Heights?"
+    a: "Emerald Masonry LLC repairs and rebuilds cracked chimney crowns in Palos Heights, Palos Park and Palos Hills. We form a proper crown with an overhang and drip edge instead of a thin mortar wash, which is what usually cracked in the first place."
+  - q: "My chimney leaks into the ceiling when it rains. Is it the flashing?"
+    a: "Flashing is the most common cause of a chimney leak at the roofline, but a cracked crown, missing cap or porous brick on the stack can send water to the same spot. We check all four before recommending a fix."
+  - q: "Should I call a chimney sweep or a mason for chimney repair?"
+    a: "A sweep cleans and inspects the flue and liner; a mason repairs the brick, mortar, crown and flashing on the outside of the chimney. If the brick is crumbling, the crown is cracked or the chimney leans, call a masonry contractor."
+  - q: "Can you repair a chimney in winter in Palos Heights?"
+    a: "Caps, flashing and emergency stabilization can be done in winter. Mortar and crown work need temperatures above freezing or cold-weather protection, so larger rebuilds are often scheduled for a mild stretch or early spring."
 competitorInformed: true
 ---
 
 # Chimney Repair in Palos Heights, IL
 
-If you need **chimney repair in Palos Heights, IL**, Emerald Masonry LLC is the family-owned masonry contractor based right here in town — call **(708) 288-1696**. We repair cracked crowns, rusted and missing caps, failed flashing, deteriorated mortar joints, and spalling brick, and we rebuild chimney stacks above the roofline when the damage has gone too far to patch. Emerald is licensed, bonded, and insured led by career masons with decades of hands-on experience on Chicagoland brick, and our shop is in Palos Heights, so a chimney call here is a local job for us — not a long haul from another county.
+If you need **chimney repair in Palos Heights, IL**, Emerald Masonry LLC is the family-owned masonry contractor based right here in town — call **(708) 288-1696**. We repair cracked crowns, rusted and missing caps, failed flashing, deteriorated mortar joints, and spalling brick, and we rebuild chimney stacks above the roofline when the damage has gone too far to patch. Emerald is licensed, bonded, and insured, led by career masons with decades of hands-on experience on Chicagoland brick, and our shop is in Palos Heights, so a chimney call here is a local job for us — not a long haul from another county.
 
 Most homeowners searching for chimney repair in Palos Heights find the same thing: big regional franchise pages that were copied across sixty other towns, with no real local detail and a teaser price that never matches the actual job. We do it differently. This page tells you what actually fails on Palos-area chimneys, how we fix it, and what drives the cost — then we come out and give you a real number.
 
@@ -54,6 +62,18 @@ Most homeowners searching for chimney repair in Palos Heights find the same thin
 - **Rebuild above the roofline** — when the mortar and brick at the top are too far gone to point, we take the stack down to sound masonry and rebuild it.
 
 Where your chimney sits on that ladder is exactly what we determine at the free inspection.
+
+## Chimney Crown, Flashing and Cap Repair in Palos Heights
+
+Most Palos Heights chimney calls are for one of three parts, each with its own dedicated page:
+
+- **Cracked crown** — the slab at the top cracks, water goes straight into the stack. See [chimney crown repair](/services/chimney-crown-repair).
+- **Leaking flashing** — the seal at the roof fails and water shows up on the ceiling. See [chimney flashing repair](/services/chimney-flashing-repair).
+- **Rusted or missing cap** — rain, snow and animals get into the flue. See [chimney cap repair](/services/chimney-cap-repair).
+
+> In Palos Heights, a chimney leak that shows up on the ceiling after rain is most often flashing. A chimney that is crumbling at the top is most often a failed crown.
+
+If you're weighing a repair against taking the chimney down, read [should I remove my chimney instead of repairing it](/blog/should-i-remove-my-chimney-instead-of-repairing) and [why the top of your chimney fails first](/blog/why-the-top-of-your-chimney-fails-first).
 
 ## Signs Your Palos Heights Chimney Needs Repair
 
@@ -86,7 +106,7 @@ Waiting turns a small job into a big one. A cracked crown that could have been s
 
 We match your existing brick and mortar so the repair blends in — color, texture, and joint profile. We use appropriate mortar for the job, cast proper crowns with an overhang and drip edge (not a thin mortar wash that cracks in a year), install stainless-steel caps, and use breathable sealers that let the masonry dry rather than film-forming coatings that trap moisture and cause spalling.
 
-Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Palos Heights and the Chicagoland suburbs led by career masons with decades of hands-on experience in chimney repair, tuckpointing, brick repair and replacement, lintel and parapet work, foundation and limestone repair, caulking, sealing, and full masonry restoration. Free on-site estimates — call **(708) 288-1696**.
+Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Palos Heights and the Chicagoland suburbs, established in 2024 and led by career masons with decades of hands-on experience in chimney repair, tuckpointing, brick repair and replacement, lintel and parapet work, foundation and limestone repair, caulking, sealing, and full masonry restoration. Free on-site estimates — call **(708) 288-1696**.
 
 ## What Drives the Cost of Chimney Repair in Palos Heights
 
@@ -104,7 +124,7 @@ That's why the honest answer to "how much does chimney repair cost in Palos Heig
 
 Being the masonry company headquartered in Palos Heights means more than a nearby address. The Palos area's leafy setting near Lake Katherine and the Cal-Sag forest preserves means a lot of shade and moisture holding against north-facing brick and chimneys. The mid-century brick ranches and split-levels here — plus the newer, larger brick homes — tend to show crown cracks, rusted caps, and spalling at the top of the stack as they age. We know this housing stock because it's our own hometown, and we stand behind the work long after the job is done.
 
-If your chimney needs attention, start with the [chimney repair service overview](/services/chimney-repair), and see our related work in [tuckpointing](/services/tuckpointing), [masonry sealing and waterproofing](/services/masonry-sealing), and [brick repair](/services/brick-repair). We also serve neighbors with [tuckpointing in Palos Heights](/services/tuckpointing), [chimney repair in Palos Park](/locations/chimney-repair-palos-park-il), and [chimney repair in Oak Lawn](/locations/chimney-repair-oak-lawn-il).
+If your chimney needs attention, start with the [chimney repair service overview](/services/chimney-repair), and see our related work in [tuckpointing](/services/tuckpointing), [masonry sealing and waterproofing](/services/masonry-sealing), and [brick repair](/services/brick-repair). We also serve neighbors with [brick repair in Palos Heights](/locations/brick-repair-palos-heights-il), [chimney repair in Palos Park](/locations/chimney-repair-palos-park-il), and [chimney repair in Oak Lawn](/locations/chimney-repair-oak-lawn-il).
 
 ## Get a Free Chimney Estimate in Palos Heights
 
