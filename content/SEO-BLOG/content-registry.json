@@ -3180,6 +3180,30 @@
       "publishDate": "2026-12-10",
       "image": "/images/after-residential-3.jpg",
       "competitorInformed": false
+    },
+    {
+      "slug": "tuckpointing-chicago-ridge-il",
+      "title": "Tuckpointing in Chicago Ridge, IL — Repointing Postwar Brick Ranches, Raised Ranches and Georgians",
+      "primaryKeyword": "tuckpointing Chicago Ridge IL",
+      "city": "Chicago Ridge, IL",
+      "service": "Tuckpointing",
+      "serviceSlug": "tuckpointing",
+      "pageType": "location",
+      "publishDate": "2026-12-14",
+      "image": "/images/after-residential-2.jpg",
+      "competitorInformed": true
+    },
+    {
+      "slug": "brick-replacement-mokena-il",
+      "title": "Brick Replacement in Mokena, IL — Matching Blended Brick on Brick-Front and Full-Brick Homes",
+      "primaryKeyword": "brick replacement Mokena IL",
+      "city": "Mokena, IL",
+      "service": "Brick Replacement",
+      "serviceSlug": "brick-replacement",
+      "pageType": "location",
+      "publishDate": "2026-12-14",
+      "image": "/images/after-residential-3.jpg",
+      "competitorInformed": false
     }
   ],
   "blogPosts": [
@@ -4451,6 +4475,19 @@
       "publishDate": "2026-12-10",
       "image": "/images/after-residential-3.jpg",
       "intent": "informational"
+    },
+    {
+      "slug": "what-to-expect-after-tuckpointing-new-mortar-color-curing-chicago",
+      "title": "What to Expect After Tuckpointing: New Mortar Color, Curing, Haze, Hairline Cracks and the First Year",
+      "primaryKeyword": "what to expect after tuckpointing",
+      "city": "Chicagoland, IL",
+      "service": "Tuckpointing",
+      "serviceSlug": "tuckpointing",
+      "pageType": "blog",
+      "category": "Homeowner Education",
+      "publishDate": "2026-12-14",
+      "image": "/images/after-residential.jpg",
+      "competitorInformed": false
     }
   ],
   "coveredCities": [
@@ -4593,10 +4630,6 @@
   ],
   "competitorIntentsUsed": [
     {
-      "intent": "parapet wall repair Tinley Park IL / commercial roof-edge masonry — the ranking set is Chicago restoration firms and regional tuckpointing companies with parapet service pages. The better ones do define a parapet, list the four sub-scopes (repointing, waterproofing, coping replacement, rebuilding), give warning signs, and one states a repair-vs-rebuild criterion ('minor cracking without brick movement' vs 'severe cracking, bulging, shifted brick'). Universally absent: FAQs and FAQPage schema, cost drivers, project timelines, phasing or tenant-occupancy planning, overhead protection over sidewalks, staging/roof-access discussion, COI/lien-waiver and written-scope documentation, through-wall flashing specifics — and, most usefully, any treatment of the masonry/roofing trade boundary (counterflashing, base flashing, membrane termination), which is where a large share of parapet leaks actually originate and which no competitor page assigns responsibility for",
-      "date": "2026-08-29"
-    },
-    {
       "intent": "commercial tuckpointing Palos Hills IL / apartment and condo building repointing — this SERP has no commercial layer at all. The entire ranking set is residential-configured: directory aggregators (Yelp 'Top 10 Tuck Pointing', BBB category, Nextdoor), two Palos Hills-based chimney-and-tuckpointing shops leading on years in business and free estimates, a regional tuckpointing firm running a templated per-suburb page, a roofing-and-siding generalist with a masonry sub-page, and a competing masonry contractor's own location page. Across all of them: no scope documentation, no COI/W-9/lien-waiver language, no phasing, no unit pricing, no tenant or resident notification, and nothing addressed to a property manager or association board. But the decisive gap is technical, not commercial, and no one in the field touches it: the multi-unit stock that dominates Palos Hills is BRICK VENEER OVER CONCRETE BLOCK, i.e. a drained cavity assembly, and every page in this SERP writes about repointing as though the brick were the water barrier. On these buildings it never was — water is designed to pass the veneer and return through through-wall flashing and weep holes, so the failures that generate the actual resident complaints live behind the face: shelf angles corroding and rust-jacking a horizontal crack along each floor line (readable from the parking lot, and routinely misattributed to settlement), through-wall flashing missing or unturned at floor lines, weep holes mortared shut by a prior repointing crew or buried under raised mulch, and corroded wall ties letting the veneer bow. We publish that, plus the second thing nobody scopes: exterior BALCONIES AND OPEN STAIR TOWERS, which penetrate a drained wall at dozens of points and whose sealant is decades past a 15-20 year service life — which is why complexes tuckpoint an elevation and the leaks continue. We add the pilot-building calibration method (scope one building fully, price the balance as unit work) so an owner or board can phase across budget years on real opened-wall quantities. Deliberately distinct from the Oak Lawn commercial tuckpointing page, which leads on written scopes and tenant logistics, and from the Orland Park HOA page, which leads on board governance and reserve schedules.",
       "date": "2026-08-31"
     },
@@ -4711,6 +4744,10 @@
     {
       "intent": "brick replacement Evergreen Park IL (residential, Cook) — SERP is Angi/BBB/YellowPages/Best Pros directories and HomeAdvisor brick-siding tloc pages for other towns; nobody explains that Evergreen Park bungalows/Georgians use hard face brick in front and soft Chicago common brick on the sides/back, which fail and are matched differently. Beat with a face-vs-common brick table (failure, location, sourcing, mortar), salvaged common brick sourcing, gangway access/cost factor, scattered vs section rebuild FAQ, 1920s-50s housing context, 6 FAQs. Emerald anchors: established 2024, career masons, (708) 288-1696.",
       "date": "2026-12-10"
+    },
+    {
+      "intent": "tuckpointing Chicago Ridge IL (residential, Cook) — SERP is BBB tuckpointing category pages for other towns, Angi/HomeAdvisor tloc lead-gen, a pages.dev cloned doorway page and Yahoo local; nothing about Chicago Ridge housing or partial vs whole-house scope. Beat with a where-it-fails-first table for postwar ranches/raised ranches (chimney, sills, garage corners, weather wall, bottom courses, brick ledge), wall-by-wall scope, mortar matched dry, how-to-vet-a-directory-listing FAQ, winter + permit FAQs, 7 FAQs. Emerald anchors: established 2024, career masons, (708) 288-1696.",
+      "date": "2026-12-14"
     }
   ],
   "coveredKeywords": [
@@ -7829,7 +7866,15 @@
     "sagging brick over garage door",
     "garage parapet repair flat roof",
     "repair vs rebuild brick garage",
-    "alley garage masonry repair"
+    "alley garage masonry repair",
+    "tuckpointing Chicago Ridge IL",
+    "brick replacement Mokena IL",
+    "what to expect after tuckpointing",
+    "new mortar color after tuckpointing",
+    "mortar curing time",
+    "efflorescence after tuckpointing",
+    "hairline cracks in new mortar",
+    "matching blended brick"
   ],
   "visibilityRuns": [
     {
@@ -8077,7 +8122,7 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-14",
   "retiredSlugs": [
     "breathable-vs-film-forming-brick-sealers",
     "brick-foundation-vs-block-foundation-masonry-repair",
@@ -8198,6 +8243,12 @@
       "date": "2026-12-10",
       "source": "prune-plan watch (no GSC data)",
       "changes": "sharper aiSummary + metaDescription, crown/flashing/cap section linking sub-service hubs, 4 new FAQs, grammar + established-2024 boilerplate"
+    },
+    {
+      "slug": "/locations/chimney-repair-tinley-park-il",
+      "date": "2026-12-14",
+      "source": "prune-plan watch (no GSC data)",
+      "changes": "sharper aiSummary + metaDescription, crown/flashing/cap section linking sub-service hubs, pull-quote, 4 new FAQs (who repairs, sweep vs mason, winter, unused chimney), established-2024 boilerplate"
     }
   ]
 }

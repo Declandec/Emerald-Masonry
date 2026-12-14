@@ -3555,3 +3555,24 @@ Photorealistic photograph composed to contain both methods at once: a small surv
 
 **Prompt:**
 > Documentary photo of an old detached Chicago common-brick garage facing a paved alley, a freshly rebuilt brick header above a wide overhead door with a new dark steel lintel edge and clean mortar joints, replaced bottom courses along the alley, temporary wood shoring posts leaning against the wall, overcast winter daylight with a light dusting of snow, photorealistic, no people, no text, no logos, no CGI.
+
+## Tuckpointing in Chicago Ridge, IL — 2026-12-14
+**Intended path:** `public/images/locations/tuckpointing-chicago-ridge-il.jpg`
+**Alt text:** Mason repointing ground-out mortar joints on the side wall of a postwar brick ranch in Chicago Ridge, Illinois
+
+**Prompt:**
+> Documentary photo of a mason in safety glasses, dust mask and gloves pressing fresh tan mortar into ground-out joints with a tuck-pointing trowel and hawk on the side wall of a 1950s red-brown brick ranch house, a clear boundary between new full joints and old receded joints, a drop cloth over shrubs below, overcast autumn daylight, photorealistic, no text, no logos, no CGI.
+
+## Brick Replacement in Mokena, IL — 2026-12-14
+**Intended path:** `public/images/locations/brick-replacement-mokena-il.jpg`
+**Alt text:** Newly replaced blended brick at the corner beside a garage door on a brick-front home in Mokena, Illinois
+
+**Prompt:**
+> Documentary photo of the brick return beside an overhead garage door on a 1990s two-storey suburban home with a multicolor blended brick veneer front in reds, browns and buff, a freshly replaced section of brick at the corner laid in the same shade mix with clean new mortar joints, a few spare bricks of each shade on a pallet in the driveway, overcast daylight, photorealistic, no people, no text, no logos, no CGI.
+
+## What to Expect After Tuckpointing (blog) — 2026-12-14
+**Intended path:** `public/images/blog/what-to-expect-after-tuckpointing-new-mortar-color-curing-chicago.jpg`
+**Alt text:** Close-up of freshly tuckpointed brick joints beside older weathered mortar on a Chicago-area bungalow wall
+
+**Prompt:**
+> Documentary close-up of a Chicago bungalow brick wall where freshly repointed concave mortar joints, slightly lighter and still faintly damp, sit beside older weathered gray joints, a light white efflorescence bloom on a few bricks near the bottom, a soft-bristle brush resting on the limestone sill below, overcast daylight, photorealistic, no people, no text, no logos, no CGI.
