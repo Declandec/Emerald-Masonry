@@ -3576,3 +3576,24 @@ Photorealistic photograph composed to contain both methods at once: a small surv
 
 **Prompt:**
 > Documentary close-up of a Chicago bungalow brick wall where freshly repointed concave mortar joints, slightly lighter and still faintly damp, sit beside older weathered gray joints, a light white efflorescence bloom on a few bricks near the bottom, a soft-bristle brush resting on the limestone sill below, overcast daylight, photorealistic, no people, no text, no logos, no CGI.
+
+## Brick Repair in Worth, IL — 2026-12-18
+**Intended path:** `public/images/locations/brick-repair-worth-il.jpg`
+**Alt text:** Mason setting a replacement brick low on a driveway-side wall of a brick home in Worth, Illinois
+
+**Prompt:**
+> Documentary photo of a mason in safety glasses and gloves setting a matched red-brown replacement brick into a cut-out opening low on the driveway-side wall of a modest postwar brick home, a few flaking bricks still visible nearby, hand tools on a drop cloth, overcast daylight, photorealistic, no text, no logos, no CGI.
+
+## Residential Masonry Restoration in Downers Grove, IL — 2026-12-18
+**Intended path:** `public/images/locations/residential-masonry-restoration-downers-grove-il.jpg`
+**Alt text:** Restored brick chimney and porch piers on an older frame home in Downers Grove, Illinois
+
+**Prompt:**
+> Documentary photo of a 1920s frame kit-style house on a leafy suburban street with a freshly repointed brick chimney and rebuilt brick porch piers with limestone caps, stone foundation visible, soft autumn daylight, photorealistic, no people, no text, no logos, no CGI.
+
+## Brick Porch and Front Steps Repair (blog) — 2026-12-18
+**Intended path:** `public/images/blog/brick-porch-front-steps-repair-rebuild-chicago.jpg`
+**Alt text:** Rebuilt brick front steps with limestone caps on a Chicago bungalow
+
+**Prompt:**
+> Documentary photo of rebuilt brick front steps on a 1920s Chicago brick bungalow, low brick side walls with limestone caps, even treads and clean mortar joints, simple black steel handrail, light winter daylight with a dusting of snow on the lawn, photorealistic, no people, no text, no logos, no CGI.

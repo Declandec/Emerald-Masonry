@@ -3204,6 +3204,30 @@
       "publishDate": "2026-12-14",
       "image": "/images/after-residential-3.jpg",
       "competitorInformed": false
+    },
+    {
+      "slug": "brick-repair-worth-il",
+      "title": "Brick Repair in Worth, IL — Spalled, Cracked and Loose Brick on Village Homes",
+      "primaryKeyword": "brick repair Worth IL",
+      "city": "Worth, IL",
+      "service": "Brick Repair",
+      "serviceSlug": "brick-repair",
+      "pageType": "location",
+      "publishDate": "2026-12-18",
+      "image": "/images/after-brick-repair.jpg",
+      "competitorInformed": true
+    },
+    {
+      "slug": "residential-masonry-restoration-downers-grove-il",
+      "title": "Residential Masonry Restoration in Downers Grove, IL — One Plan for an Older Home's Brick, Stone and Chimney",
+      "primaryKeyword": "residential masonry restoration Downers Grove IL",
+      "city": "Downers Grove, IL",
+      "service": "Residential Masonry Restoration",
+      "serviceSlug": "residential-masonry-restoration",
+      "pageType": "location",
+      "publishDate": "2026-12-18",
+      "image": "/images/after-residential.jpg",
+      "competitorInformed": false
     }
   ],
   "blogPosts": [
@@ -4488,6 +4512,19 @@
       "publishDate": "2026-12-14",
       "image": "/images/after-residential.jpg",
       "competitorInformed": false
+    },
+    {
+      "slug": "brick-porch-front-steps-repair-rebuild-chicago",
+      "title": "Brick Porch and Front Steps Repair in Chicago: Loose Bricks, Sinking Stairs and When to Rebuild",
+      "primaryKeyword": "brick porch and front steps repair",
+      "city": "Chicagoland, IL",
+      "service": "Brick Repair",
+      "serviceSlug": "brick-repair",
+      "pageType": "blog",
+      "category": "Homeowner Education",
+      "publishDate": "2026-12-18",
+      "image": "/images/after-residential-3.jpg",
+      "competitorInformed": false
     }
   ],
   "coveredCities": [
@@ -4630,10 +4667,6 @@
   ],
   "competitorIntentsUsed": [
     {
-      "intent": "commercial tuckpointing Palos Hills IL / apartment and condo building repointing — this SERP has no commercial layer at all. The entire ranking set is residential-configured: directory aggregators (Yelp 'Top 10 Tuck Pointing', BBB category, Nextdoor), two Palos Hills-based chimney-and-tuckpointing shops leading on years in business and free estimates, a regional tuckpointing firm running a templated per-suburb page, a roofing-and-siding generalist with a masonry sub-page, and a competing masonry contractor's own location page. Across all of them: no scope documentation, no COI/W-9/lien-waiver language, no phasing, no unit pricing, no tenant or resident notification, and nothing addressed to a property manager or association board. But the decisive gap is technical, not commercial, and no one in the field touches it: the multi-unit stock that dominates Palos Hills is BRICK VENEER OVER CONCRETE BLOCK, i.e. a drained cavity assembly, and every page in this SERP writes about repointing as though the brick were the water barrier. On these buildings it never was — water is designed to pass the veneer and return through through-wall flashing and weep holes, so the failures that generate the actual resident complaints live behind the face: shelf angles corroding and rust-jacking a horizontal crack along each floor line (readable from the parking lot, and routinely misattributed to settlement), through-wall flashing missing or unturned at floor lines, weep holes mortared shut by a prior repointing crew or buried under raised mulch, and corroded wall ties letting the veneer bow. We publish that, plus the second thing nobody scopes: exterior BALCONIES AND OPEN STAIR TOWERS, which penetrate a drained wall at dozens of points and whose sealant is decades past a 15-20 year service life — which is why complexes tuckpoint an elevation and the leaks continue. We add the pilot-building calibration method (scope one building fully, price the balance as unit work) so an owner or board can phase across budget years on real opened-wall quantities. Deliberately distinct from the Oak Lawn commercial tuckpointing page, which leads on written scopes and tenant logistics, and from the Orland Park HOA page, which leads on board governance and reserve schedules.",
-      "date": "2026-08-31"
-    },
-    {
       "intent": "commercial masonry restoration Chicago IL / facade repair Chicago — the SERP is owned by large-scale and landmark restoration firms (RestoreWorks, Central, Soumar est. 1938, Corona Craft, BRAL, Fortune, Krisbud) plus a Landmarks Illinois contractor directory. These are strong companies and several pages do open answer-first with real FAQs, material coverage (brick, stone, terra cotta) and impressive portfolios — Navy Pier, the Civic Opera House, the Marquette Building, a 58-story tower. What every one of them omits is the operating content a mid-market owner needs: NO cost drivers, NO timelines, NO phasing or staged-implementation strategy, NO tenant or occupancy planning, NO repair-versus-rebuild decision criteria beyond a single sentence, and — most tellingly for a market whose buyers are property managers and boards — NO procurement documentation whatsoever: no COI, no W-9, no lien waivers, no payment-application or sworn-statement language, despite testimonials on those same sites from condominium association presidents and building managers. Their pages are credential-and-portfolio instruments optimized for enterprise pursuit, not for procurement or due-diligence workflow. Our angle is twofold and neither half is contested in this SERP. First, we name the MID-MARKET GAP explicitly and position for it honestly: the owner of a four-story mixed-use building on a commercial corridor, a courtyard apartment property, a corner storefront with flats above, or a small office or industrial building is too commercial for the residential tuckpointing shops and too small to interest the landmark firms, and that owner cannot currently get a straight answer from anyone ranking. Second, we make the Chicago-specific point that converts this from a budget decision into a deadline: in the City of Chicago deferred facade condition is a COMPLIANCE matter, enforced by the Department of Buildings, escalating from citation toward administrative hearings and accumulating penalties, with periodic exterior wall examination obligations on buildings above certain heights and construction types — so the masonry scope has to produce a documented RECORD (dated pre-existing-condition photography, quantities by elevation, documented methods, completion record), not merely a repaired wall. We pair that with the risk-ranked four-phase table, separately priced phases with quantities carried forward, occupancy and public-way staging planning, and the concealed-failure content (shelf angle rust jacking drawing a level line and being misread as settlement, coping joints opening into the parapet core, blocked weeps, wall-tie bowing). Deliberately distinct from the Oak Brook page (suburban corporate campus), Cicero (industrial), Joliet and Melrose Park.",
       "date": "2026-09-08"
     },
@@ -4748,6 +4781,10 @@
     {
       "intent": "tuckpointing Chicago Ridge IL (residential, Cook) — SERP is BBB tuckpointing category pages for other towns, Angi/HomeAdvisor tloc lead-gen, a pages.dev cloned doorway page and Yahoo local; nothing about Chicago Ridge housing or partial vs whole-house scope. Beat with a where-it-fails-first table for postwar ranches/raised ranches (chimney, sills, garage corners, weather wall, bottom courses, brick ledge), wall-by-wall scope, mortar matched dry, how-to-vet-a-directory-listing FAQ, winter + permit FAQs, 7 FAQs. Emerald anchors: established 2024, career masons, (708) 288-1696.",
       "date": "2026-12-14"
+    },
+    {
+      "intent": "brick repair Worth IL (residential, Cook) — SERP is BBB/Angi/HomeAdvisor/Thumbtack directories; the BBB brick category page read for this run is a contractor list with no Worth housing, diagnosis, process, matching or cost content. Beat with a damage-type triage table (cause, repair, urgency), where-to-look-first list, matching and before-we-arrive advice, 7 FAQs.",
+      "date": "2026-12-18"
     }
   ],
   "coveredKeywords": [
@@ -7874,7 +7911,13 @@
     "mortar curing time",
     "efflorescence after tuckpointing",
     "hairline cracks in new mortar",
-    "matching blended brick"
+    "matching blended brick",
+    "brick repair Worth IL",
+    "residential masonry restoration Downers Grove IL",
+    "brick porch and front steps repair",
+    "brick steps repair",
+    "brick steps pulling away from house",
+    "rebuild brick steps"
   ],
   "visibilityRuns": [
     {
@@ -8122,7 +8165,7 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-18",
   "retiredSlugs": [
     "breathable-vs-film-forming-brick-sealers",
     "brick-foundation-vs-block-foundation-masonry-repair",
@@ -8249,6 +8292,12 @@
       "date": "2026-12-14",
       "source": "prune-plan watch (no GSC data)",
       "changes": "sharper aiSummary + metaDescription, crown/flashing/cap section linking sub-service hubs, pull-quote, 4 new FAQs (who repairs, sweep vs mason, winter, unused chimney), established-2024 boilerplate"
+    },
+    {
+      "slug": "/locations/tuckpointing-oak-lawn-il",
+      "date": "2026-12-18",
+      "source": "prune-plan watch (no GSC data)",
+      "changes": "sharper aiSummary + metaDescription, spot/chimney/wall/whole-house scope table, sub-service hub links, nearby-town links, 4 new FAQs, fixed garbled company sentence"
     }
   ]
 }
