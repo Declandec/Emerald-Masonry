@@ -3597,3 +3597,24 @@ Photorealistic photograph composed to contain both methods at once: a small surv
 
 **Prompt:**
 > Documentary photo of rebuilt brick front steps on a 1920s Chicago brick bungalow, low brick side walls with limestone caps, even treads and clean mortar joints, simple black steel handrail, light winter daylight with a dusting of snow on the lawn, photorealistic, no people, no text, no logos, no CGI.
+
+## Lintel Repair in Orland Park, IL — 2026-12-22
+**Intended path:** `public/images/locations/lintel-repair-orland-park-il.jpg`
+**Alt text:** Mason resetting brick above a new steel lintel over a garage door in Orland Park, Illinois
+
+**Prompt:**
+> Documentary photo of a mason in a hard hat, safety glasses and gloves relaying brick above a new primed steel lintel over a wide two-car garage door on a 1980s brick-front suburban home, flashing visible behind the brick, low scaffold, overcast daylight, photorealistic, no text, no logos, no CGI.
+
+## Brick Repair in Bridgeview, IL — 2026-12-22
+**Intended path:** `public/images/locations/brick-repair-bridgeview-il.jpg`
+**Alt text:** Newly replaced brick at the corner of a detached brick garage in Bridgeview, Illinois
+
+**Prompt:**
+> Documentary photo of a repaired corner on a modest detached brick garage beside a postwar brick ranch, a small patch of slightly cleaner matched brick and fresh mortar joints near the door opening, concrete driveway, soft daylight, photorealistic, no people, no text, no logos, no CGI.
+
+## Lannon Stone and Natural Stone House Repair (blog) — 2026-12-22
+**Intended path:** `public/images/blog/lannon-stone-natural-stone-house-repair-chicago.jpg`
+**Alt text:** Repointed Lannon stone front wall and chimney on a mid-century ranch home near Chicago
+
+**Prompt:**
+> Documentary photo of a 1950s suburban ranch house with a buff-gray Lannon stone front wall and wide stone chimney, freshly repointed irregular joints, long picture window, light winter daylight, photorealistic, no people, no text, no logos, no CGI.
