@@ -3264,6 +3264,30 @@
       "publishDate": "2026-04-12",
       "image": "/images/work-tuckpointing.webp",
       "competitorInformed": false
+    },
+    {
+      "slug": "chimney-repair-chicago-il",
+      "title": "Chimney Repair in Chicago, IL — Bungalow, Two-Flat and Greystone Chimneys",
+      "primaryKeyword": "chimney repair Chicago IL",
+      "city": "Chicago, IL",
+      "service": "Chimney Repair",
+      "serviceSlug": "chimney-repair",
+      "pageType": "location",
+      "publishDate": "2026-12-27",
+      "image": "/images/after-chimney.jpg",
+      "competitorInformed": true
+    },
+    {
+      "slug": "limestone-sill-repair-evergreen-park-il",
+      "title": "Limestone Sill Repair in Evergreen Park, IL — Cracked Window Sills on Brick Homes",
+      "primaryKeyword": "limestone sill repair Evergreen Park IL",
+      "city": "Evergreen Park, IL",
+      "service": "Limestone / Sill Repair",
+      "serviceSlug": "limestone-sill-repair",
+      "pageType": "location",
+      "publishDate": "2026-12-27",
+      "image": "/images/after-residential.jpg",
+      "competitorInformed": false
     }
   ],
   "blogPosts": [
@@ -4574,6 +4598,19 @@
       "publishDate": "2026-12-22",
       "image": "/images/after-residential.jpg",
       "competitorInformed": false
+    },
+    {
+      "slug": "chicago-workers-cottage-brick-masonry-repair-guide",
+      "title": "Chicago Workers Cottage Masonry Repair: A Guide for Brick Cottage Owners",
+      "primaryKeyword": "Chicago workers cottage masonry repair",
+      "city": "Chicagoland, IL",
+      "service": "Residential Masonry Restoration",
+      "serviceSlug": "residential-masonry-restoration",
+      "pageType": "blog",
+      "category": "Homeowner Education",
+      "publishDate": "2026-12-27",
+      "image": "/images/after-residential-3.jpg",
+      "competitorInformed": false
     }
   ],
   "coveredCities": [
@@ -4716,10 +4753,6 @@
   ],
   "competitorIntentsUsed": [
     {
-      "intent": "church masonry restoration / institutional masonry Naperville IL — a SERP shape not previously targeted (prior intents covered commercial restoration, commercial tuckpointing and parapet). The page ranking hardest for the church query is a church-restoration GENERAL CONTRACTOR: ~2,300 words covering steeples, stained glass, interior renovation, electrical and plumbing remodeling, roofing and altar restoration, with a section heading naming Naperville — and zero masonry technical content. No mortar type, no tuckpointing definition, no lintel, parapet or limestone detail, a two-question FAQ ('Why is [company] so popular?'), no discussion of how a church board or building committee procures, sequences or phases work, no COI, W-9, lien waiver or prevailing-wage language, and clear template reuse across Chicago, Evanston, Oak Park, Naperville, Skokie, Hinsdale and Cook County. The strongest genuine masonry competitor is a 50-year commercial tuckpointing firm whose Naperville page (~1,200 words) does name churches, schools, townhome and condo associations as served markets — but has no FAQ at all, gives no institutional-specific content, and says nothing about phasing, board communication, scope management, COI, lien waivers or prevailing wage. Beat with the angle neither supplies: masonry written FOR the building committee — how a congregation actually funds and phases work (raised rather than budgeted, committee decision, occupied every weekend), a defensible priority order, elevation-by-elevation scoping grouped by access, the five places institutional buildings actually fail (weather-elevation joints, towers and belfries, limestone, parapets on the education wing, additions cold joints), Naperville's three distinct institutional building eras, the soft-mortar rule on historic fabric, no sandblasting, prevailing wage determined by funding source not building type, and COI/W-9/lien waivers before work begins. Emerald anchors used throughout: established 2024, career masons, (708) 288-1696, /churches-schools hub.",
-      "date": "2026-09-09"
-    },
-    {
       "intent": "HOA / condo association masonry repair Downers Grove IL (DuPage) — a buyer-segment SERP shape not previously targeted (prior intents covered commercial restoration, commercial tuckpointing, parapet, and church/institutional). The strongest result is a 50-year commercial tuckpointing firm whose Downers Grove page runs ~1,200-1,400 words and genuinely does name Townhome Associations, Condo Associations and Multi-Unit Communities — and even references correcting municipal and Downers Grove code violations — but carries NO FAQ, and says nothing whatsoever about how an association actually decides: no board approval process, no reserve fund or phasing guidance, no unit-owner versus association responsibility, no resident communication, and no mention of a certificate of insurance, W-9 or lien waivers anywhere on the page. Behind it sits a lead-generation template (SolidPoint) with stock imagery, unverifiable testimonials, boilerplate copy ('elite tier', 'landmark for the next generation'), a four-step process with no differentiation, no FAQ, and no mention of condo or HOA work at all — despite ranking for the query. The remainder of page one is residential-configured tuckpointing firms. Beat with the governance and documentation layer nobody supplies: common element versus limited common element responsibility and reading the declaration first, board approval and change-order authority thresholds, unit prices fixed during the bid, a mock-up as the acceptance standard, phasing grouped by access but sequenced by priority, an honest treatment of why reserve-study masonry lines are planning placeholders rather than bids, resident communication planned in, and COI/W-9/lien waivers before mobilisation. Plus real Downers Grove association stock (1960s-80s condo and townhome along Finley/Butterfield/63rd, garden-style courtyard buildings near downtown and the BNSF line, newer rowhome developments, mixed-use on Ogden). Emerald anchors: established 2024, career masons, (708) 288-1696, /hoa-condo-associations hub.",
       "date": "2026-09-20"
     },
@@ -4834,6 +4867,10 @@
     {
       "intent": "lintel repair Orland Park IL (residential) — three Chicago lintel pages read for this run (two contractor pages, one directory) cover rust symptoms and treat-vs-replace but none explain brick veneer, wide garage openings, end dams or header movement. Beat with a treat-or-replace table, garage-span section, flashing/weep detail, bid questions, 7 FAQs.",
       "date": "2026-12-22"
+    },
+    {
+      "intent": "chimney repair Chicago IL (residential) — SERP is Angi/BBB/HomeGuide directories; only the BBB category page could be read this run (Angi and HomeGuide returned 403) and it is a contractor list with no diagnosis, repair-vs-rebuild criteria, building types, permits or flue content. Beat with a repair-or-rebuild list, building-type section (bungalow, two-flat, greystone, cottage, row house), orphaned-flue note, sweep-vs-mason and shared-chimney FAQs, 7 FAQs.",
+      "date": "2026-12-27"
     }
   ],
   "coveredKeywords": [
@@ -7975,7 +8012,15 @@
     "natural stone house repair",
     "stone house tuckpointing",
     "loose stone on house",
-    "brick repair La Grange IL"
+    "brick repair La Grange IL",
+    "chimney repair Chicago IL",
+    "two-flat chimney repair",
+    "Chicago bungalow chimney repair",
+    "limestone sill repair Evergreen Park IL",
+    "cracked limestone window sill",
+    "Chicago workers cottage masonry repair",
+    "workers cottage brick repair",
+    "workers cottage restoration"
   ],
   "visibilityRuns": [
     {
@@ -8223,7 +8268,7 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-27",
   "retiredSlugs": [
     "breathable-vs-film-forming-brick-sealers",
     "brick-foundation-vs-block-foundation-masonry-repair",
@@ -8362,6 +8407,12 @@
       "date": "2026-12-22",
       "source": "prune-plan watch (no GSC data)",
       "changes": "sharper aiSummary + metaDescription, scope table with sub-service hub links, 4 new FAQs, city/village fix, real nearby-town links, established-2024 boilerplate"
+    },
+    {
+      "slug": "/locations/tuckpointing-chicago-il",
+      "date": "2026-12-27",
+      "source": "prune-plan watch (no GSC data)",
+      "changes": "sharper aiSummary + metaDescription, spot/partial/full scope list, 4 new FAQs, links to chimney Chicago + cottage guide + nearby towns, fixed two garbled career-mason sentences, established-2024 boilerplate"
     }
   ]
 }

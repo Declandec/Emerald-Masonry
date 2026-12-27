@@ -3618,3 +3618,24 @@ Photorealistic photograph composed to contain both methods at once: a small surv
 
 **Prompt:**
 > Documentary photo of a 1950s suburban ranch house with a buff-gray Lannon stone front wall and wide stone chimney, freshly repointed irregular joints, long picture window, light winter daylight, photorealistic, no people, no text, no logos, no CGI.
+
+## Chimney Repair in Chicago, IL — 2026-12-27
+**Intended path:** `public/images/locations/chimney-repair-chicago-il.jpg`
+**Alt text:** Mason rebuilding the top courses of a brick chimney on a Chicago two-flat
+
+**Prompt:**
+> Documentary photo of a mason in a hard hat, safety glasses, gloves and fall protection rebuilding the upper courses of a common-brick chimney on the flat roof of a Chicago two-flat, neighboring brick buildings behind, overcast daylight, photorealistic, no text, no logos, no CGI.
+
+## Limestone Sill Repair in Evergreen Park, IL — 2026-12-27
+**Intended path:** `public/images/locations/limestone-sill-repair-evergreen-park-il.jpg`
+**Alt text:** New limestone window sill on a red brick Georgian home in Evergreen Park, Illinois
+
+**Prompt:**
+> Documentary close photo of a newly set limestone window sill with a clean sloped top and projecting front edge on a red brick 1940s Georgian home, fresh matching mortar joints below, soft daylight, photorealistic, no people, no text, no logos, no CGI.
+
+## Chicago Workers Cottage Masonry Repair (blog) — 2026-12-27
+**Intended path:** `public/images/blog/chicago-workers-cottage-brick-masonry-repair-guide.jpg`
+**Alt text:** Restored brick workers cottage with a front gable and raised basement in Chicago
+
+**Prompt:**
+> Documentary photo of a narrow late-1800s Chicago brick workers cottage, front-facing gable, raised basement, wooden front stair, shallow brick arches above tall windows, limestone sills, neatly repointed soft red brick, light winter daylight, photorealistic, no people, no text, no logos, no CGI.
