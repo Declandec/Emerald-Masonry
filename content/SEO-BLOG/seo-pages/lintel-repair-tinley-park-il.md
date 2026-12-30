@@ -16,11 +16,11 @@ service: "Lintel Repair"
 serviceSlug: "lintel-repair"
 pageType: "location"
 metaTitle: "Lintel Repair in Tinley Park, IL | Emerald Masonry LLC"
-metaDescription: "Lintel repair in Tinley Park, IL — rusted steel lintel repair and replacement above windows and doors. Family-owned, licensed and insured. Free estimates: (708) 288-1696."
+metaDescription: "Lintel repair in Tinley Park, IL: rusted steel over windows, doors and garages treated or replaced, with brick rebuilt to match. Call (708) 288-1696."
 excerpt: "Rusting steel lintels above windows and doors are one of the most common — and most overlooked — masonry problems on Tinley Park brick homes. Emerald Masonry LLC repairs and replaces failing lintels before rust-jacking cracks the brick course above the opening."
-aiSummary: "Emerald Masonry LLC provides lintel repair in Tinley Park, IL — repairing and replacing rusted steel lintels above windows and doors before oxidation lifts and cracks the brick course. Family-owned, led by career masons with decades of hands-on Chicagoland experience, licensed and insured, free on-site estimates. Call (708) 288-1696."
-image: "/images/after-residential-2.webp"
-imageAlt: "Repaired steel lintel and rebuilt brick course above a window on a Tinley Park, IL brick home"
+aiSummary: "Emerald Masonry LLC provides lintel repair in Tinley Park, IL, treating or replacing rusted steel over windows, doors and garage openings and rebuilding the cracked brick above. Surface rust can sometimes be cleaned and coated, while swollen, flaking or sagging steel usually needs replacement. Call (708) 288-1696 for a free on-site assessment."
+image: "/images/after-residential.jpg"
+imageAlt: "Rebuilt brick and stone column between two garage doors with steel lintels over the openings, similar to lintel repair work on Tinley Park, Illinois homes"
 faqs:
   - q: "How do I know if my lintel needs repair in Tinley Park, IL?"
     a: "The clearest signs are orange rust stains streaking down the brick below a window or door, a cracked or lifted brick course directly above the opening, and gaps opening at the corners of the lintel. If the steel angle looks swollen, flaking, or is sagging in the middle, it needs attention before the brick above it fails."
@@ -32,6 +32,14 @@ faqs:
     a: "Cost depends on the size of the opening, how much brick has to be removed and rebuilt, access and height, and whether the steel can be treated or must be replaced. Because those factors vary house to house, we give a firm number after a free on-site estimate — call (708) 288-1696."
   - q: "Do you match the existing brick when rebuilding the course above a lintel?"
     a: "Yes. We salvage sound existing brick where possible and source the closest available match for any that can't be reused, then repoint with mortar matched to your home's joints. On Tinley Park homes from the 1960s–80s that matters, because a mismatched patch above a window is exactly what the eye is drawn to."
+  - q: "Who repairs rusted lintels in Tinley Park, IL?"
+    a: "Emerald Masonry LLC, based in nearby Palos Heights, repairs and replaces steel lintels over windows, doors and garage openings in Tinley Park. The same crew rebuilds and repoints the brick above. Call (708) 288-1696 for a free on-site assessment."
+  - q: "Is a cracked lintel over a garage door more serious than one over a window?"
+    a: "It can be, because a garage opening is much wider and the steel carries more brick. Look for a dip in the middle, stepped cracks at the corners or a door that starts to bind. If you see any of those, have it checked before using that door much."
+  - q: "Do I have to replace my windows when a lintel is replaced?"
+    a: "Usually not. The window is protected while the brick and steel above it are removed. If you're already planning new windows, do the lintel first or at the same time so the new trim and sealant aren't disturbed."
+  - q: "Should the gap between the lintel and the brick be caulked?"
+    a: "Usually not along the full length. On brick veneer, water behind the wall needs to drain out above the steel, and sealing that line can trap it. Seal the joint between the window frame and the brick instead."
 competitorInformed: false
 ---
 
@@ -62,11 +70,27 @@ Most homeowners spot a lintel problem from the ground once they know what to loo
 
 If you're seeing rust stains but no cracking yet, that's the ideal time to call — the steel is telling you it's corroding before it has done structural damage to the brick.
 
+## Treat It or Replace It?
+
+- **Light surface rust, straight steel, sound brick:** clean, prime and coat the exposed steel, then keep an eye on it.
+- **Flaking rust with open joints at the ends:** open the wall enough to see the hidden leg of the steel before deciding.
+- **Swollen steel and a horizontal crack above it:** replace the lintel and rebuild the lifted brick.
+- **A visible sag:** replace it, and have the size of the new steel checked for the span.
+- **Rust on several windows on the same wall:** look for a shared cause, such as missing flashing, before replacing them one by one.
+
+Paint alone won't fix a lintel that has already moved the brick. The rust you can see at the front edge is often lighter than the rust on the leg inside the wall.
+
+## Garage Door Lintels
+
+The widest lintel on most suburban homes is over the garage. It carries a long run of brick, and it sits above a door that shakes the wall every day. Stand across the driveway and compare the bottom line of the brick with the top of the door. If the brick line dips, or if cracks climb from the upper corners, call for an assessment.
+
+Garage repairs need more temporary support than a window does, and the door may be out of use while the work is done. Ask any contractor how they'll support the brick and when you'll be able to use the garage again.
+
 ## The Risk of Waiting
 
 A lintel doesn't get better on its own; rust-jacking is a one-way process. What starts as a cosmetic rust stain becomes a hairline crack, then an open crack, then loose brick. Once the course above the opening loses its support and its bond, individual bricks can shift and eventually fall — which is both a safety hazard and a much larger repair than the lintel alone.
 
-There's a water problem riding alongside the structural one. The cracks that rust-jacking opens let water into the wall, and that water reaches the *back* of the steel and the surrounding brick, accelerating corrosion and setting up freeze-thaw damage every Chicago winter. Addressing the lintel early breaks that cycle. Waiting compounds it.
+There's a water problem riding alongside the structural one. The cracks that rust-jacking opens let water into the wall, and that water reaches the back of the steel and the surrounding brick, accelerating corrosion and setting up freeze-thaw damage every Chicago winter. Addressing the lintel early breaks that cycle. Waiting compounds it.
 
 ## Our Lintel Repair Process
 
@@ -85,7 +109,7 @@ Good lintel work is invisible when it's done right. The goal is a window head th
 
 We repair lintels with **galvanized or shop-coated steel** sized to the span, set to shed water rather than trap it. Brick is matched from salvaged units and the closest available replacements. Joints are repointed with **Type N or Type S mortar** chosen to suit your wall and matched for color and texture. Where the detail calls for it, we address flashing and drainage so the new steel isn't set up to fail the same way the old one did.
 
-Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential, and historic masonry restoration. Free on-site estimates — call **(708) 288-1696**.
+Emerald Masonry LLC is a family-owned, licensed and insured masonry contractor serving Chicago and the Chicagoland suburbs. Established in 2024, it is led by career masons with decades of hands-on experience in tuckpointing, chimney repair, brick repair and replacement, lintel and parapet repair, foundation and limestone/sill repair, caulking, sealing, and commercial, residential, and historic masonry restoration. Free on-site estimates — call **(708) 288-1696**.
 
 ## What Drives the Cost of Lintel Repair
 
@@ -101,12 +125,12 @@ That's exactly what a **free on-site estimate** sorts out. We look at the real c
 
 ## Lintel Repair for Tinley Park Homes
 
-Tinley Park's housing stock is a natural candidate for lintel work. Much of the village filled in through the **1960s, '70s, and '80s** — brick and brick-veneer split-levels, ranches, and two-stories across the Cook and Will County sides of town — and the steel lintels set over their windows and doors back then are now well into the age where corrosion shows. Add the region's hard **freeze-thaw cycles**, which drive moisture into masonry and speed up hidden rust, and it's no surprise that rust-streaked window heads are one of the most common calls we get from the south suburbs.
+Tinley Park's housing stock is a natural candidate for lintel work. Much of the village filled in through the **1960s, '70s, and '80s** — brick and brick-veneer split-levels, ranches, and two-stories across the Cook and Will County sides of town — and the steel lintels set over their windows and doors back then are now well into the age where corrosion shows. Add the region's hard **freeze-thaw cycles**, which drive moisture into masonry and speed up hidden rust, and rust-streaked window heads are a common sight on homes of this age.
 
-We repair lintels throughout Tinley Park and the neighboring communities, including nearby **Orland Park, Mokena, and Oak Forest**. If a rusted lintel has also disturbed the surrounding masonry, we handle the related [brick repair](/services/brick-repair) and [tuckpointing](/services/tuckpointing) at the same time, and full [lintel repair and replacement](/services/lintel-repair) when the steel is beyond saving — so the whole opening gets put right in one visit.
+We repair lintels throughout Tinley Park and the neighboring communities, including [lintel repair in Orland Park](/locations/lintel-repair-orland-park-il), [lintel repair in Homer Glen](/locations/lintel-repair-homer-glen-il) and [brick repair in Oak Forest](/locations/brick-repair-oak-forest-il). For other work in town, see [brick repair in Tinley Park](/locations/brick-repair-tinley-park-il) and [chimney repair in Tinley Park](/locations/chimney-repair-tinley-park-il). If a rusted lintel has also disturbed the surrounding masonry, we handle the related [brick repair](/services/brick-repair) and [tuckpointing](/services/tuckpointing) at the same time, and full [lintel repair and replacement](/services/lintel-repair) when the steel is beyond saving, so the steel and the brick around it are repaired as one job. Our article on [why brick cracks around windows and doors](/blog/why-brick-cracks-around-windows-doors) explains other causes to rule out.
 
 ## Get a Free Lintel Repair Estimate in Tinley Park
 
 If you've noticed rust stains under a window or cracked brick above a door, don't wait for the course to loosen. Emerald Masonry LLC will inspect the lintel, tell you honestly whether it can be treated or needs replacement, and give you a clear, no-pressure estimate.
 
-Call **(708) 288-1696** or reach us through the [contact form](/#contact) to schedule your free on-site estimate. Family-owned, licensed and insured, and repairing Tinley Park masonry the right way for decades.
+Call **(708) 288-1696** or reach us through the [contact form](/#contact) to schedule your free on-site estimate. Family-owned, licensed, bonded and insured, established in 2024 and led by career masons with decades of hands-on Chicagoland experience.

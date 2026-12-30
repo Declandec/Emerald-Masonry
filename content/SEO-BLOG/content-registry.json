@@ -3288,6 +3288,30 @@
       "publishDate": "2026-12-27",
       "image": "/images/after-residential.jpg",
       "competitorInformed": false
+    },
+    {
+      "slug": "brick-repair-chicago-il",
+      "title": "Brick Repair in Chicago, IL — Fronts, Gangway Walls, Rear Walls and Rooflines",
+      "primaryKeyword": "brick repair Chicago IL",
+      "city": "Chicago, IL",
+      "service": "Brick Repair",
+      "serviceSlug": "brick-repair",
+      "pageType": "location",
+      "publishDate": "2026-12-30",
+      "image": "/images/after-residential-3.jpg",
+      "competitorInformed": true
+    },
+    {
+      "slug": "foundation-masonry-repair-palos-heights-il",
+      "title": "Foundation Masonry Repair in Palos Heights, IL — Where the House Meets the Ground",
+      "primaryKeyword": "foundation masonry repair Palos Heights IL",
+      "city": "Palos Heights, IL",
+      "service": "Foundation Masonry Repair",
+      "serviceSlug": "foundation-masonry-repair",
+      "pageType": "location",
+      "publishDate": "2026-12-30",
+      "image": "/images/after-commercial.jpg",
+      "competitorInformed": false
     }
   ],
   "blogPosts": [
@@ -4611,6 +4635,19 @@
       "publishDate": "2026-12-27",
       "image": "/images/after-residential-3.jpg",
       "competitorInformed": false
+    },
+    {
+      "slug": "split-face-block-condo-leaks-repair-chicago",
+      "title": "Split-Face Block Condo Leaks in Chicago: Causes, Repairs and What to Ask",
+      "primaryKeyword": "split-face block condo leaks Chicago",
+      "city": "Chicagoland, IL",
+      "service": "Masonry Sealing / Waterproofing",
+      "serviceSlug": "masonry-sealing",
+      "pageType": "blog",
+      "category": "Homeowner Education",
+      "publishDate": "2026-12-30",
+      "image": "/images/after-commercial-3.jpg",
+      "competitorInformed": false
     }
   ],
   "coveredCities": [
@@ -4753,10 +4790,6 @@
   ],
   "competitorIntentsUsed": [
     {
-      "intent": "HOA / condo association masonry repair Downers Grove IL (DuPage) — a buyer-segment SERP shape not previously targeted (prior intents covered commercial restoration, commercial tuckpointing, parapet, and church/institutional). The strongest result is a 50-year commercial tuckpointing firm whose Downers Grove page runs ~1,200-1,400 words and genuinely does name Townhome Associations, Condo Associations and Multi-Unit Communities — and even references correcting municipal and Downers Grove code violations — but carries NO FAQ, and says nothing whatsoever about how an association actually decides: no board approval process, no reserve fund or phasing guidance, no unit-owner versus association responsibility, no resident communication, and no mention of a certificate of insurance, W-9 or lien waivers anywhere on the page. Behind it sits a lead-generation template (SolidPoint) with stock imagery, unverifiable testimonials, boilerplate copy ('elite tier', 'landmark for the next generation'), a four-step process with no differentiation, no FAQ, and no mention of condo or HOA work at all — despite ranking for the query. The remainder of page one is residential-configured tuckpointing firms. Beat with the governance and documentation layer nobody supplies: common element versus limited common element responsibility and reading the declaration first, board approval and change-order authority thresholds, unit prices fixed during the bid, a mock-up as the acceptance standard, phasing grouped by access but sequenced by priority, an honest treatment of why reserve-study masonry lines are planning placeholders rather than bids, resident communication planned in, and COI/W-9/lien waivers before mobilisation. Plus real Downers Grove association stock (1960s-80s condo and townhome along Finley/Butterfield/63rd, garden-style courtyard buildings near downtown and the BNSF line, newer rowhome developments, mixed-use on Ogden). Emerald anchors: established 2024, career masons, (708) 288-1696, /hoa-condo-associations hub.",
-      "date": "2026-09-20"
-    },
-    {
       "intent": "commercial facade repair Tinley Park IL — the field splits between a local generalist and a regional specialist, and neither serves a property manager's decision. The Tinley Park-based masonry company runs ~650 words of service marketing (six-item menu, three testimonials, a four-step 'we make masonry simple' workflow, three value props) with NO commercial content whatsoever: no phasing, no tenant occupancy, no staging or overhead protection, no COI or lien waivers, no written scope, no facade inspection, no mortar spec, no insurance statement, no FAQ, no cost drivers, no timelines, no repair-vs-rebuild framework. The regional facade specialist is stronger on capability — explicitly a commercial facade/sealant contractor, references suspended platforms, boom lifts and drone inspection — but names no suburb at all (service area stated as four states) and likewise carries no FAQ, no mortar spec, no insurance statement, no COI/lien-waiver language, no written-scope deliverable, no cost drivers, no phasing and no tenant-occupancy planning. Beat with what a facade assessment must PRODUCE as a document (mapped condition record, located photographs, quantities with stated assumptions, priority ranking, defensible can-wait list), inspection from the wall rather than the parking lot with sounding and joint-depth probing, a risk-ranked phasing table fundable across budget years, the real water-infiltration paths, explicit COI/W-9/lien-waiver availability, and genuine Tinley Park commercial geography (Oak Park Ave and 80th Ave Metra districts, 159th/LaGrange retail, I-80 flex, condo stock).",
       "date": "2026-09-23"
     },
@@ -4871,6 +4904,10 @@
     {
       "intent": "chimney repair Chicago IL (residential) — SERP is Angi/BBB/HomeGuide directories; only the BBB category page could be read this run (Angi and HomeGuide returned 403) and it is a contractor list with no diagnosis, repair-vs-rebuild criteria, building types, permits or flue content. Beat with a repair-or-rebuild list, building-type section (bungalow, two-flat, greystone, cottage, row house), orphaned-flue note, sweep-vs-mason and shared-chimney FAQs, 7 FAQs.",
       "date": "2026-12-27"
+    },
+    {
+      "intent": "brick repair Chicago IL (residential) — SERP is Thumbtack/Angi/HomeAdvisor/BuildZoom/Yext profiles and an Angi citywide cost average; judged from search results only this run (Angi and HomeAdvisor returned 403 or redirects, page contents not read). Beat with a wall-by-wall guide (street front, gangway, rear, roofline), face brick vs common brick, brick/mortar/structure triage, three-question bid comparison, 7 FAQs.",
+      "date": "2026-12-30"
     }
   ],
   "coveredKeywords": [
@@ -8020,7 +8057,52 @@
     "cracked limestone window sill",
     "Chicago workers cottage masonry repair",
     "workers cottage brick repair",
-    "workers cottage restoration"
+    "workers cottage restoration",
+    "brick repair Chicago IL",
+    "brick wall repair Chicago",
+    "two-flat brick repair",
+    "bungalow brick repair Chicago",
+    "loose brick repair Chicago",
+    "cracked brick repair",
+    "gangway wall repair",
+    "masonry repair near me Chicago",
+    "residential brick contractor Chicago",
+    "foundation masonry repair Palos Heights IL",
+    "foundation repair Palos Heights",
+    "block foundation repair Palos Heights IL",
+    "crumbling foundation mortar",
+    "foundation brick repair",
+    "crawl space masonry repair",
+    "parging repair Palos Heights",
+    "settled stoop brick damage",
+    "foundation crack repair 60463",
+    "masonry contractor Palos Heights",
+    "brick below grade repair",
+    "split-face block condo leaks Chicago",
+    "split face block repair Chicago",
+    "split-face block water problems",
+    "concrete block condo leaking",
+    "split face block sealer",
+    "CMU block repair",
+    "single-wythe block wall",
+    "block wall water infiltration",
+    "parapet wall repair Chicago",
+    "through-wall flashing",
+    "weep holes",
+    "tuckpointing block walls",
+    "cracked mortar joints",
+    "elastomeric coating on block",
+    "efflorescence on concrete block",
+    "lintel leaks above windows",
+    "control joint sealant",
+    "masonry caulking",
+    "condo association masonry repair",
+    "buying a split-face block condo",
+    "water stains on condo ceiling",
+    "three-flat masonry repair",
+    "rain screen over block",
+    "masonry contractor Chicago",
+    "spalling concrete block"
   ],
   "visibilityRuns": [
     {
@@ -8268,7 +8350,7 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-27",
+  "lastUpdated": "2026-12-30",
   "retiredSlugs": [
     "breathable-vs-film-forming-brick-sealers",
     "brick-foundation-vs-block-foundation-masonry-repair",
@@ -8413,6 +8495,12 @@
       "date": "2026-12-27",
       "source": "prune-plan watch (no GSC data)",
       "changes": "sharper aiSummary + metaDescription, spot/partial/full scope list, 4 new FAQs, links to chimney Chicago + cottage guide + nearby towns, fixed two garbled career-mason sentences, established-2024 boilerplate"
+    },
+    {
+      "slug": "/locations/lintel-repair-tinley-park-il",
+      "date": "2026-12-30",
+      "source": "prune-plan watch (no GSC data)",
+      "changes": "sharper aiSummary + metaDescription, treat-or-replace list, garage lintel section, 4 new FAQs, nearby links, replaced mismatched chimney photo, removed false 'for decades' company claim, established-2024 boilerplate"
     }
   ]
 }

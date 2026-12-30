@@ -3639,3 +3639,24 @@ Photorealistic photograph composed to contain both methods at once: a small surv
 
 **Prompt:**
 > Documentary photo of a narrow late-1800s Chicago brick workers cottage, front-facing gable, raised basement, wooden front stair, shallow brick arches above tall windows, limestone sills, neatly repointed soft red brick, light winter daylight, photorealistic, no people, no text, no logos, no CGI.
+
+## Brick Repair in Chicago, IL — 2026-12-30
+**Intended path:** `public/images/locations/brick-repair-chicago-il.jpg`
+**Alt text:** Mason replacing common brick in the side wall of a Chicago two-flat
+
+**Prompt:**
+> Documentary photo of a mason in a hard hat, safety glasses and gloves setting a salvaged common brick into the side wall of an older Chicago two-flat, narrow concrete gangway, worn salmon and buff brick, overcast daylight, photorealistic, no text, no logos, no CGI.
+
+## Foundation Masonry Repair in Palos Heights, IL — 2026-12-30
+**Intended path:** `public/images/locations/foundation-masonry-repair-palos-heights-il.jpg`
+**Alt text:** Repaired block foundation and brick near ground level on a mid-century home in Palos Heights, Illinois
+
+**Prompt:**
+> Documentary close photo of the base of a 1950s red brick ranch home, freshly parged concrete block below the brick, clean repointed lower courses, soil sloped away, downspout extension, mature trees behind, soft daylight, photorealistic, no people, no text, no logos, no CGI.
+
+## Split-Face Block Condo Leaks (blog) — 2026-12-30
+**Intended path:** `public/images/blog/split-face-block-condo-leaks-repair-chicago.jpg`
+**Alt text:** Split-face concrete block side wall of a Chicago three-story condo building with damp patches after rain
+
+**Prompt:**
+> Documentary photo of the side wall of a three-story early-2000s Chicago condo building built of tan split-face concrete block with a red brick front, a few darker damp patches below the parapet, light overcast sky, photorealistic, no people, no text, no logos, no CGI.
